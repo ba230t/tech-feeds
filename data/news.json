@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T16:33:37.896343+00:00",
+  "updated_at": "2026-11-28T17:04:11.766684+00:00",
   "count": 500,
   "items": [
     {
@@ -6727,13 +6727,13 @@
       "sub_source": "Zenn",
       "title": "1時間で作るPerlOS: Yet Another Perl Computer",
       "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 15,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 15
+      "hatena_count": 17
     },
     {
       "id": "zenn-8711019395",
@@ -6741,13 +6741,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 37,
+      "score": 47,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 37
+      "hatena_count": 47
     },
     {
       "id": "zenn-d2fbce973d",
@@ -6769,14 +6769,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 89,
+      "score": 92,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 89
+      "hatena_count": 92
     },
     {
       "id": "zenn-7b78597240",
@@ -6868,13 +6868,13 @@
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 94,
+      "score": 97,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 94
+      "hatena_count": 97
     },
     {
       "id": "zenn-93700ffb17",
