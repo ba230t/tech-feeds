@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:04:06.013219+00:00",
+  "updated_at": "2026-11-28T19:33:27.067541+00:00",
   "count": 500,
   "items": [
     {
@@ -6685,13 +6685,13 @@
       "sub_source": "Zenn",
       "title": "1時間で作るPerlOS: Yet Another Perl Computer",
       "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-8711019395",
@@ -6699,13 +6699,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 56,
+      "score": 66,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 56
+      "hatena_count": 66
     },
     {
       "id": "zenn-890eef02e6",
@@ -6713,14 +6713,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 93,
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 93
+      "hatena_count": 96
     },
     {
       "id": "zenn-7b78597240",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 64,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 64
+      "hatena_count": 65
     },
     {
       "id": "zenn-a46e3fe0e4",
@@ -6812,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 101,
+      "score": 104,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 101
+      "hatena_count": 104
     },
     {
       "id": "zenn-93700ffb17",
