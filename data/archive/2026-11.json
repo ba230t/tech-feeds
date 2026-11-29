@@ -130,6 +130,20 @@
       "hatena_count": 49
     },
     {
+      "id": "zenn-4ab8a1658a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
+      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
+      "hatena_count": 47
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -143,20 +157,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-4ab8a1658a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 45
     },
     {
       "id": "zenn-fcbb3f70ae",
