@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T01:05:30.715953+00:00",
+  "updated_at": "2026-11-29T01:34:14.819423+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,18 +6680,32 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-2a181b3770",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
+      "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 02:37:47 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-897a380800",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "1時間で作るPerlOS: Yet Another Perl Computer",
       "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
     },
     {
       "id": "zenn-8711019395",
@@ -6699,13 +6713,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 142,
+      "score": 151,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 142
+      "hatena_count": 151
     },
     {
       "id": "zenn-890eef02e6",
@@ -6713,14 +6727,28 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 99,
+      "score": 100,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 99
+      "hatena_count": 100
+    },
+    {
+      "id": "zenn-4042a906d9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
+      "url": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 27 Nov 2026 06:44:56 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-7b78597240",
@@ -6770,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "zenn-a46e3fe0e4",
@@ -6793,32 +6821,18 @@
       "hatena_count": 122
     },
     {
-      "id": "zenn-f6c54e8dc7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
-      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
-      "score": 66,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 26 Nov 2026 13:22:44 GMT",
-      "hatena_count": 66
-    },
-    {
       "id": "zenn-1bd1cb88ba",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 108,
+      "score": 109,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 108
+      "hatena_count": 109
     },
     {
       "id": "zenn-93700ffb17",
@@ -6889,20 +6903,6 @@
       ],
       "date": "Tue, 24 Nov 2026 22:30:05 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-cd67c8ba18",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "モデルの性能が出ないのは AI ゲートウェイのせいかもしれない",
-      "url": "https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 24 Nov 2026 22:22:23 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-34af77c367",
