@@ -1,7 +1,63 @@
 {
-  "updated_at": "2026-11-29T08:06:22.004088+00:00",
+  "updated_at": "2026-11-29T08:33:10.851162+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-c8c7af008d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Docker入門】Nginxコンテナを起動してWindowsからWebページにアクセスする",
+      "url": "https://qiita.com/NoguchiHikaru/items/2de25296eb5af3b88e3b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-29T13:49:17+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-cbfe612add",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【VIVANT×AWS・前編】1000万ドルのつもりが1億ドル！誤送金システムを作ってみた",
+      "url": "https://qiita.com/KyoyaNishida/items/6a6bbfefabd8b40cd5a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-29T13:40:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-12db414c60",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "GASエディタに Gemini が来ない。聞いたら、とっくに来てた ── 爆速生成を GASクイックで資産化する話",
+      "url": "https://qiita.com/shu15511551/items/a71b5715cacb83fa055c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-29T08:53:07+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-edd6653c6e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）",
+      "url": "https://qiita.com/supportapp3/items/55f1db682b80365426ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-29T07:02:44+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-4a6f8c763f",
       "source": "sns",
@@ -28,6 +84,20 @@
         "Qiita"
       ],
       "date": "2026-11-28T23:30:52+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-11c36b6ef8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「送り仮名を無視する言語」のために Language Server を作った話 ― 日本語プログラミング言語 Mind の VS Code 拡張",
+      "url": "https://qiita.com/shin3tky/items/d542a5a340ddd8ee06fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-28T22:44:35+09:00",
       "hatena_count": 0
     },
     {
@@ -140,6 +210,20 @@
         "Qiita"
       ],
       "date": "2026-11-28T14:22:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d2914a8f3f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ElastiCache Serverless for ValkeyのDynamoDB cachingをLambda+cdkdで試してみた",
+      "url": "https://qiita.com/news_it_enj/items/ac541d96c8bb999eda7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-28T13:47:38+09:00",
       "hatena_count": 0
     },
     {
@@ -6326,90 +6410,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-b7368b1cd8",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜ制度批判は「差別」と呼ばれるのか——財源幻想と沈黙の螺旋の行動経済学 : システム設計視点の行動経済学 (60)",
-      "url": "https://qiita.com/maskot1977/items/67f27fee8e88090c5c2f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T10:43:41+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b4527f10e3",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIに書かせる時代だからこそ、コード1行を読む",
-      "url": "https://qiita.com/yukegineer/items/e8fa851317846aa24de6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T09:38:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-087e964d03",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIが書いたテストでは変異の半分を検出できなかった",
-      "url": "https://qiita.com/meursyphus/items/f3c05ced6a6815c1cf0c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T09:38:11+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-4cd4f8e22c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【2026年11月版】AI Model Chronicle",
-      "url": "https://qiita.com/ManabuYamamoto/items/7b05e77c82648ef3a2f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T09:35:30+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a1989948d2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "障害が起きてから動くのはもう終わりにしよう！New Relic「Advanced APM」で実現するプロアクティブ改善",
-      "url": "https://qiita.com/nr-mito/items/927b6bc074f35ecc181d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T08:50:51+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-8fb4c8b879",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Claude Code を新しい Fable 5.2 に切り替えると速く安くなるのか。36回測ったら、Fable 5.1 より2割速く3割安く、費用は Opus 5.5 の1.6倍だった",
-      "url": "https://qiita.com/suwa_nobu/items/a6a104575596915dac2e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-10T08:50:19+09:00",
-      "hatena_count": 1
-    },
-    {
       "id": "ipa-ee45d6bd49",
       "source": "ipa",
       "title": "更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)",
@@ -6694,20 +6694,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-2a181b3770",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
-      "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 02:37:47 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-897a380800",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6727,13 +6713,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 199,
+      "score": 200,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 199
+      "hatena_count": 200
     },
     {
       "id": "zenn-890eef02e6",
@@ -6741,14 +6727,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 104,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 104
+      "hatena_count": 106
     },
     {
       "id": "zenn-4042a906d9",
@@ -6821,18 +6807,32 @@
       "hatena_count": 122
     },
     {
+      "id": "zenn-f6c54e8dc7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
+      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
+      "score": 69,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 26 Nov 2026 13:22:44 GMT",
+      "hatena_count": 69
+    },
+    {
       "id": "zenn-1bd1cb88ba",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 116,
+      "score": 119,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 116
+      "hatena_count": 119
     },
     {
       "id": "zenn-93700ffb17",
