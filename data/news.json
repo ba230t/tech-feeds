@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T23:33:23.068346+00:00",
+  "updated_at": "2026-11-29T00:14:48.599697+00:00",
   "count": 500,
   "items": [
     {
@@ -6699,13 +6699,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 113,
+      "score": 134,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 113
+      "hatena_count": 134
     },
     {
       "id": "zenn-890eef02e6",
@@ -6713,14 +6713,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 98,
+      "score": 99,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 98
+      "hatena_count": 99
     },
     {
       "id": "zenn-7b78597240",
