@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T05:05:28.250379+00:00",
+  "updated_at": "2026-11-29T05:33:47.166488+00:00",
   "count": 500,
   "items": [
     {
@@ -90,7 +90,7 @@
       "id": "qiita-7285f774ee",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
+      "title": "【Oracle AI Data Platform #3】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
       "url": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -104,7 +104,7 @@
       "id": "qiita-70b8473682",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
+      "title": "【Oracle AI Data Platform #2】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
       "url": "https://qiita.com/engchina/items/39444155670c87c66ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -146,7 +146,7 @@
       "id": "qiita-c8cae0e8e1",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
+      "title": "【Oracle AI Data Platform #1】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
       "url": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -6680,20 +6680,6 @@
       "hatena_count": 38
     },
     {
-      "id": "zenn-4477daeed6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-2a181b3770",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6713,13 +6699,13 @@
       "sub_source": "Zenn",
       "title": "1時間で作るPerlOS: Yet Another Perl Computer",
       "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 26,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 26
+      "hatena_count": 27
     },
     {
       "id": "zenn-8711019395",
@@ -6727,13 +6713,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 190,
+      "score": 193,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 190
+      "hatena_count": 193
     },
     {
       "id": "zenn-890eef02e6",
@@ -6741,14 +6727,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 102,
+      "score": 103,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 102
+      "hatena_count": 103
     },
     {
       "id": "zenn-4042a906d9",
@@ -6763,6 +6749,20 @@
       ],
       "date": "Fri, 27 Nov 2026 06:44:56 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-7b78597240",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Leanで安全制約を書くと、ハザード候補がビルドエラーとして見つかる",
+      "url": "https://zenn.dev/kokeshim0chi/articles/lean-safety-constraint-build-error",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 27 Nov 2026 04:40:24 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-fcbb3f70ae",
@@ -6826,13 +6826,13 @@
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 114,
+      "score": 115,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 114
+      "hatena_count": 115
     },
     {
       "id": "zenn-93700ffb17",
