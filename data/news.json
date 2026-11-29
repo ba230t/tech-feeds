@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T22:05:09.753324+00:00",
+  "updated_at": "2026-11-29T22:33:15.021247+00:00",
   "count": 500,
   "items": [
     {
@@ -6767,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 444,
+      "score": 449,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 444
+      "hatena_count": 449
     },
     {
       "id": "zenn-de5a3eeef6",
@@ -6921,13 +6921,13 @@
       "sub_source": "Zenn",
       "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
       "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 71,
+      "score": 77,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 71
+      "hatena_count": 77
     },
     {
       "id": "zenn-61230c546e",
