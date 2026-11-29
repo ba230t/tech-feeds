@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (2件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (7件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. 結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜\n\n6. 【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み\n\n7. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (2件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (7件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜\n\n5. 自宅PCを格安ファイルサーバーとして構築してみた\n\n6. 【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み\n\n7. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
   "source_counts": {
     "sns": 406,
     "jpcert": 60,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 449,
+      "score": 451,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 449
+      "hatena_count": 451
     },
     {
       "id": "zenn-8711019395",
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 213,
+      "score": 218,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 213
+      "hatena_count": 218
     },
     {
       "id": "zenn-1bd1cb88ba",
@@ -72,6 +72,20 @@
       "hatena_count": 122
     },
     {
+      "id": "zenn-4ab8a1658a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
+      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
+      "score": 83,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
+      "hatena_count": 83
+    },
+    {
       "id": "zenn-135cc7070a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -83,20 +97,6 @@
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 77
-    },
-    {
-      "id": "zenn-4ab8a1658a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 77,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
       "hatena_count": 77
     },
     {
