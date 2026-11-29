@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T07:33:15.504984+00:00",
+  "updated_at": "2026-11-29T08:06:22.004088+00:00",
   "count": 500,
   "items": [
     {
@@ -6694,18 +6694,32 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-2a181b3770",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Amazon CloudFrontで固定IPあるいは証明書を持つユーザーのみのアクセスを許可する構成",
+      "url": "https://zenn.dev/aws_japan/articles/cloudfront-mtls-ip-or-cert",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 02:37:47 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-897a380800",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "1時間で作るPerlOS: Yet Another Perl Computer",
       "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 27,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 27
+      "hatena_count": 30
     },
     {
       "id": "zenn-8711019395",
@@ -6713,13 +6727,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 196,
+      "score": 199,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 196
+      "hatena_count": 199
     },
     {
       "id": "zenn-890eef02e6",
@@ -6727,14 +6741,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 103,
+      "score": 104,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 103
+      "hatena_count": 104
     },
     {
       "id": "zenn-4042a906d9",
@@ -6784,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 73,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 73
+      "hatena_count": 75
     },
     {
       "id": "zenn-a46e3fe0e4",
@@ -6807,32 +6821,18 @@
       "hatena_count": 122
     },
     {
-      "id": "zenn-f6c54e8dc7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「日本語で」と指示しても英語に戻るClaude Codeに、Stopフックで対処してみた",
-      "url": "https://zenn.dev/hitori_pm/articles/cc955887656339",
-      "score": 69,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 26 Nov 2026 13:22:44 GMT",
-      "hatena_count": 69
-    },
-    {
       "id": "zenn-1bd1cb88ba",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
       "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 115,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 115
+      "hatena_count": 116
     },
     {
       "id": "zenn-93700ffb17",
