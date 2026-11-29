@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T15:33:09.424243+00:00",
+  "updated_at": "2026-11-29T16:05:30.122249+00:00",
   "count": 500,
   "items": [
     {
@@ -6722,6 +6722,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-de5a3eeef6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kubernetesをどれで動かすか - 選択肢を比べてみる",
+      "url": "https://zenn.dev/r4ynode/articles/kubernetes-distributions",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 03:00:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-2a181b3770",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6812,13 +6826,13 @@
       "sub_source": "Zenn",
       "title": "自宅PCを格安ファイルサーバーとして構築してみた",
       "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 76,
+      "score": 77,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 76
+      "hatena_count": 77
     },
     {
       "id": "zenn-a46e3fe0e4",
@@ -6868,13 +6882,13 @@
       "sub_source": "Zenn",
       "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
       "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 36,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 36
+      "hatena_count": 39
     },
     {
       "id": "zenn-61230c546e",
@@ -6945,20 +6959,6 @@
       ],
       "date": "Tue, 24 Nov 2026 02:30:05 GMT",
       "hatena_count": 49
-    },
-    {
-      "id": "zenn-19d0b5888e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "JSConf JP 2026 公開資料・Xアカウントリンクまとめ",
-      "url": "https://zenn.dev/h_yoshikawa0724/articles/2026-11-23-jsconf-jp-2026",
-      "score": 15,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 23 Nov 2026 05:38:39 GMT",
-      "hatena_count": 15
     },
     {
       "id": "techracho-b051f66e09",
