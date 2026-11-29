@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T09:33:37.457641+00:00",
+  "updated_at": "2026-11-29T10:05:24.908447+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,6 +6680,20 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-b10e00f896",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-4477daeed6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6727,13 +6741,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 202,
+      "score": 205,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 202
+      "hatena_count": 205
     },
     {
       "id": "zenn-890eef02e6",
@@ -6749,20 +6763,6 @@
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
       "hatena_count": 106
-    },
-    {
-      "id": "zenn-4042a906d9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Innovation Sandbox on AWS v1.4 がリリースされました！",
-      "url": "https://zenn.dev/aws_japan/articles/innovation-sandbox-on-aws-v140-changes",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 06:44:56 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-fcbb3f70ae",
