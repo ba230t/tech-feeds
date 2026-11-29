@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:04:10.131497+00:00",
+  "updated_at": "2026-11-29T19:33:19.401457+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,6 +6680,48 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-c5d162eb39",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
+      "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 03:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5cb9df5cd2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
+      "url": "https://zenn.dev/5x4x7/articles/d02753e9a6974d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 02:14:27 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-660a856845",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（実践編）：IssueからPRまで任せる",
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-first-try",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 01:20:29 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b10e00f896",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6720,6 +6762,20 @@
       ],
       "date": "Sat, 28 Nov 2026 11:24:17 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-530e5cff7a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "score": 435,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 10:49:29 GMT",
+      "hatena_count": 435
     },
     {
       "id": "zenn-de5a3eeef6",
@@ -6769,13 +6825,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 212,
+      "score": 213,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 212
+      "hatena_count": 213
     },
     {
       "id": "zenn-890eef02e6",
@@ -6805,20 +6861,6 @@
       ],
       "date": "Fri, 27 Nov 2026 02:51:13 GMT",
       "hatena_count": 40
-    },
-    {
-      "id": "zenn-ff679b22bf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
-      "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:47:09 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-135cc7070a",
@@ -6917,48 +6959,6 @@
       ],
       "date": "Tue, 24 Nov 2026 22:30:05 GMT",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-cd67c8ba18",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "モデルの性能が出ないのは AI ゲートウェイのせいかもしれない",
-      "url": "https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 24 Nov 2026 22:22:23 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-34af77c367",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の /ship を図解する",
-      "url": "https://zenn.dev/peoplex_blog/articles/claude-code-ship",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 24 Nov 2026 06:30:06 GMT",
-      "hatena_count": 31
-    },
-    {
-      "id": "zenn-89c61f23bd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code を5〜8個並べても迷わないように、自分用のダッシュボードをバイブコーディングで作った",
-      "url": "https://zenn.dev/nexta_/articles/a3ff76a9f98f1c",
-      "score": 49,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 24 Nov 2026 02:30:05 GMT",
-      "hatena_count": 49
     },
     {
       "id": "techracho-b051f66e09",
