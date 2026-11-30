@@ -124,13 +124,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 16,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 16
+      "hatena_count": 20
     },
     {
       "id": "ipa-155c365440",
@@ -197,13 +197,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-2e9efd4504",
@@ -264,6 +264,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-cf2cad4761",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
+      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:31:55 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -291,21 +305,6 @@
       ],
       "severity": "medium",
       "date": "2026-11-20T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-9b64da4059",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤",
-      "url": "https://qiita.com/tomokoro/items/64a762de9e5bdf3e8f00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-19T10:43:56+09:00",
-      "severity": "high",
       "hatena_count": 1
     }
   ],
