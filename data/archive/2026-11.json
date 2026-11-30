@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n**AI・機械学習動向 (3件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 自宅PCを格安ファイルサーバーとして構築してみた\n\n4. GitHub ActionsからPATもGitHub App Private Keyも駆逐する\n\n5. 1時間で作るPerlOS: Yet Another Perl Computer",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (4件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n5. AI 時代のオンボーディング\n\n**技術トレンド (1件)**\n\n1. ルールを増やすな、検証を自動化しろ",
   "source_counts": {
     "sns": 416,
     "jpcert": 50,
@@ -30,46 +30,18 @@
       "hatena_count": 479
     },
     {
-      "id": "zenn-8711019395",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 229,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 229
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 122,
+      "score": 123,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 122
-    },
-    {
-      "id": "zenn-135cc7070a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 78,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 78
+      "hatena_count": 123
     },
     {
       "id": "ipa-7afa9de38c",
@@ -102,20 +74,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-fcbb3f70ae",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-      "score": 41,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:51:13 GMT",
-      "hatena_count": 41
-    },
-    {
       "id": "techracho-4b67c39e4f",
       "source": "techracho",
       "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
@@ -129,20 +87,6 @@
       ],
       "date": "Thu, 12 Nov 2026 08:30:57 +0000",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-897a380800",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 32
     },
     {
       "id": "ipa-3630a63272",
@@ -175,6 +119,20 @@
       "hatena_count": 21
     },
     {
+      "id": "zenn-4477daeed6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "ipa-155c365440",
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）",
@@ -201,20 +159,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 13
-    },
-    {
-      "id": "zenn-4477daeed6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
       "hatena_count": 13
     },
     {
@@ -304,6 +248,65 @@
       ],
       "date": "Tue, 10 Nov 2026 08:30:16 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-8638854129",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "ipa-af5a912847",
+      "source": "ipa",
+      "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-11-24T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-f9b4febdfb",
+      "source": "ipa",
+      "title": "PHPの脆弱性対策について（2026年11月）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-11-20T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-9b64da4059",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤",
+      "url": "https://qiita.com/tomokoro/items/64a762de9e5bdf3e8f00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-19T10:43:56+09:00",
+      "severity": "high",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [

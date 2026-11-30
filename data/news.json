@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:33:36.617069+00:00",
+  "updated_at": "2026-11-30T18:06:50.426195+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,6 +6668,20 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-4bce93d4cf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-8638854129",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6724,18 +6738,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-ca82c5559f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
+      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 122,
+      "score": 123,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 122
+      "hatena_count": 123
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6750,6 +6778,20 @@
       ],
       "date": "Mon, 30 Nov 2026 02:30:05 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-fe33c00140",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
+      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-4454812441",
@@ -6778,6 +6820,20 @@
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-6d3e164de6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "プログラミングという思考の外化の技法",
+      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-cf2cad4761",
@@ -6855,13 +6911,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 13,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 13
+      "hatena_count": 15
     },
     {
       "id": "zenn-03d5fde64a",
@@ -6890,62 +6946,6 @@
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
       "hatena_count": 479
-    },
-    {
-      "id": "zenn-897a380800",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "1時間で作るPerlOS: Yet Another Perl Computer",
-      "url": "https://zenn.dev/takesako/articles/8623cbed6c1bb6",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 23:32:57 GMT",
-      "hatena_count": 32
-    },
-    {
-      "id": "zenn-8711019395",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーは最強で美しいよ、正しく実装すればね",
-      "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 229,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 229
-    },
-    {
-      "id": "zenn-fcbb3f70ae",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
-      "url": "https://zenn.dev/tmknom/articles/github-app-token-exchange-system",
-      "score": 41,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:51:13 GMT",
-      "hatena_count": 41
-    },
-    {
-      "id": "zenn-135cc7070a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自宅PCを格安ファイルサーバーとして構築してみた",
-      "url": "https://zenn.dev/nextbeat/articles/7c820845a91d7d",
-      "score": 78,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:09:30 GMT",
-      "hatena_count": 78
     },
     {
       "id": "techracho-ee4018c786",
