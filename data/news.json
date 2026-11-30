@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T13:06:18.715148+00:00",
+  "updated_at": "2026-11-30T13:33:40.185977+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,18 +6668,18 @@
       "hatena_count": 38
     },
     {
-      "id": "zenn-52f021eabc",
+      "id": "zenn-8638854129",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 0,
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 0
+      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6696,32 +6696,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca82c5559f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
-      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 102,
+      "score": 105,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 102
+      "hatena_count": 105
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6780,6 +6766,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-cf2cad4761",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
+      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:31:55 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-2e9efd4504",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6794,17 +6794,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-8fe5f8e498",
+      "id": "zenn-5b9b89dc1b",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AI にデータを丸ごと読ませてない？",
-      "url": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
+      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
+      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 29 Nov 2026 10:32:36 GMT",
+      "date": "Sun, 29 Nov 2026 15:00:08 GMT",
       "hatena_count": 1
     },
     {
