@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T17:05:19.810820+00:00",
+  "updated_at": "2026-11-30T17:33:36.617069+00:00",
   "count": 500,
   "items": [
     {
@@ -6682,6 +6682,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-52f021eabc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-482ef7a12a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6693,6 +6707,20 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 05:49:15 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-91d40b64c6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Flutter Webの入力補助を、もう少し快適にした話",
+      "url": "https://zenn.dev/simplex/articles/45024f35486ac4",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 05:23:51 GMT",
       "hatena_count": 0
     },
     {
@@ -6752,20 +6780,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-6d3e164de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プログラミングという思考の外化の技法",
-      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-cf2cad4761",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6806,6 +6820,20 @@
       ],
       "date": "Sun, 29 Nov 2026 15:00:08 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-5c415056fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新卒データエンジニア向けのおすすめ書籍など",
+      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-b10e00f896",
@@ -6892,21 +6920,6 @@
       "hatena_count": 229
     },
     {
-      "id": "zenn-890eef02e6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 116,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 16:15:44 GMT",
-      "severity": "high",
-      "hatena_count": 116
-    },
-    {
       "id": "zenn-fcbb3f70ae",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6933,20 +6946,6 @@
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
       "hatena_count": 78
-    },
-    {
-      "id": "zenn-a46e3fe0e4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "迷惑メール対策をしているのに、なぜ詐欺メールは届くのか",
-      "url": "https://zenn.dev/akagumi/articles/catch-all-phishing-invisible-chars",
-      "score": 123,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 26 Nov 2026 14:08:33 GMT",
-      "hatena_count": 123
     },
     {
       "id": "techracho-ee4018c786",
