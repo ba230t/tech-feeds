@@ -20,9 +20,9 @@
       "month": "2026-09",
       "total_articles": 3,
       "summary": "# 2026-09の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. NetScaler ADCおよびNetScaler Gatewayの脆弱性について(CVE-2026-88771、CVE-2026-88772等)\n\n2. Adobe Acrobat および Reader の脆弱性対策について(2026年9月)",
-      "file": "2026-09.json",
+      "file": "2026-09.json.gz",
       "html_file": "2026-09.html",
-      "compressed": false
+      "compressed": true
     },
     {
       "month": "2026-08",
