@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T12:37:54.345064+00:00",
+  "updated_at": "2026-11-30T13:06:18.715148+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,17 +6668,45 @@
       "hatena_count": 38
     },
     {
-      "id": "zenn-91d40b64c6",
+      "id": "zenn-52f021eabc",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Flutter Webの入力補助を、もう少し快適にした話",
-      "url": "https://zenn.dev/simplex/articles/45024f35486ac4",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 05:23:51 GMT",
+      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-482ef7a12a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "1か月でAIを2回乗り換えた。それでも仕事の文脈を失わなかった理由",
+      "url": "https://zenn.dev/upgradetech/articles/0b3b52ecd807f1",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 05:49:15 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-ca82c5559f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
+      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
       "hatena_count": 0
     },
     {
@@ -6687,13 +6715,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 100,
+      "score": 102,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 100
+      "hatena_count": 102
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6710,32 +6738,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-fe33c00140",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
-      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-4454812441",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI 時代のオンボーディング",
       "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-1fb53e9232",
@@ -6752,6 +6766,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-6d3e164de6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "プログラミングという思考の外化の技法",
+      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-2e9efd4504",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6764,20 +6792,6 @@
       ],
       "date": "Sun, 29 Nov 2026 22:20:36 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-cc1d99ae84",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測",
-      "url": "https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 10:37:40 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-8fe5f8e498",
@@ -6841,13 +6855,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 476,
+      "score": 477,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 476
+      "hatena_count": 477
     },
     {
       "id": "zenn-897a380800",
@@ -6933,20 +6947,6 @@
       ],
       "date": "Thu, 26 Nov 2026 14:08:33 GMT",
       "hatena_count": 123
-    },
-    {
-      "id": "zenn-1bd1cb88ba",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 126,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 126
     },
     {
       "id": "techracho-ee4018c786",

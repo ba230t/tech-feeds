@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる\n\n2. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (3件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる\n\n2. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (3件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
   "source_counts": {
     "sns": 416,
     "jpcert": 50,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 476,
+      "score": 477,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 476
+      "hatena_count": 477
     },
     {
       "id": "zenn-8711019395",
@@ -42,20 +42,6 @@
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
       "hatena_count": 228
-    },
-    {
-      "id": "zenn-1bd1cb88ba",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け",
-      "url": "https://zenn.dev/nextbeat/articles/b0ccca979da06b",
-      "score": 126,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 26 Nov 2026 07:01:54 GMT",
-      "hatena_count": 126
     },
     {
       "id": "zenn-a46e3fe0e4",
@@ -92,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 100,
+      "score": 102,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 100
+      "hatena_count": 102
     },
     {
       "id": "zenn-135cc7070a",
@@ -253,13 +239,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のオンボーディング",
       "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -302,6 +288,20 @@
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-4477daeed6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
       "hatena_count": 3
     }
   ],
