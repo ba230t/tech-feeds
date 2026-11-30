@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-11-30T08:08:15.639824+00:00",
+  "updated_at": "2026-11-30T08:36:35.218919+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-040cfc335f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "社内ポータルで生じる「探しづらさ」は、見た目の改善や検索機能だけでは解決しない―IA（情報アーキテクチャ）で紐解く設計アプローチ",
+      "url": "https://qiita.com/RisaMoriya/items/d85a1345abe5a035cddf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T15:30:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5c4a9646f6",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "耳で聞く！ システム設計 視点の 行動経済学 14",
+      "url": "https://qiita.com/maskot1977/items/909f030f76d437983ef4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T12:51:38+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3e71455968",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claudeは変われる。激太りCLAUDE.md専門ダイエットプログラム「AIZAP」",
+      "url": "https://qiita.com/nuco_d/items/281e0383bf23d851890d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T12:50:34+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-8608f034d5",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「暗黙知を組織知に」を進める前に今一度組織の問題と原因に向き合いたい",
+      "url": "https://qiita.com/Takashi_Masumori/items/164d476a3d64831d2c05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T12:35:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-b9e04c5dff",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "SNSの料理動画を共有するだけでレシピに。Gemini × Firebaseで作る、1件1円以下のAI動画解析【個人開発】",
+      "url": "https://qiita.com/keishin_nishiura/items/458af55103d4577987fa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T12:28:58+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-78ed57578d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【VIVANT×AWS 後編】1億ドルの誤送金、AWSなら防げてた！？",
+      "url": "https://qiita.com/KyoyaNishida/items/52e57882eb1814ee43c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T10:58:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-169ef0869a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【勉強会参加レポート】セキュアバイデザインと証明で実現するセキュアなソフトウェア開発について",
+      "url": "https://qiita.com/bisketoriba/items/9b183c372b68a3701d08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T09:36:59+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d470007467",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)",
+      "url": "https://qiita.com/maskot1977/items/bfc96908a978c32ee14d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T09:36:19+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-996fe74238",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI $100〜プランでもらえるAPI有効活用できてる？",
+      "url": "https://qiita.com/i-icc/items/7b00331186a86c5a6919?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T08:39:47+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-a3e11748fa",
       "source": "sns",
@@ -28,6 +154,20 @@
         "Qiita"
       ],
       "date": "2026-11-30T04:05:08+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-753dc98110",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
+      "url": "https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T00:56:15+09:00",
       "hatena_count": 0
     },
     {
@@ -6243,156 +6383,6 @@
       "hatena_count": 0
     },
     {
-      "id": "jpcert-804298676a",
-      "source": "jpcert",
-      "title": "Weekly Report: Airbyteに任意のコード実行につながる脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#3",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-46c3d00f26",
-      "source": "jpcert",
-      "title": "Weekly Report: Firefoxにバッファエラーの脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#4",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-026440b563",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のManageEngine製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#5",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-201d62df0d",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のZyxel Networks製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#6",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-477e4d25d9",
-      "source": "jpcert",
-      "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#7",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-efe4991947",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のAbsolute Security製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#8",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-02e9fa3fb1",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のElastic製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#9",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-c40679287a",
-      "source": "jpcert",
-      "title": "Weekly Report: Google Chromeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#10",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-68a25ffb0b",
-      "source": "jpcert",
-      "title": "Weekly Report: Androidに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#11",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-81a395b7d0",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のBarracuda Networks製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#12",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-0714b93f2d",
       "source": "ipa",
       "title": "Microsoft 製品の脆弱性対策について(2026年11月)",
@@ -6959,6 +6949,21 @@
       "hatena_count": 31
     },
     {
+      "id": "techracho-ee4018c786",
+      "source": "techracho",
+      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
+      "score": 0,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
+      "hatena_count": 0
+    },
+    {
       "id": "techracho-b051f66e09",
       "source": "techracho",
       "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
@@ -7091,21 +7096,6 @@
         "日本語"
       ],
       "date": "Tue, 10 Nov 2026 08:30:16 +0000",
-      "hatena_count": 3
-    },
-    {
-      "id": "techracho-f68eade31b",
-      "source": "techracho",
-      "title": "「RailsはJITコンパイラだ！」（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_09/160947",
-      "score": 3,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Mon, 09 Nov 2026 08:30:25 +0000",
       "hatena_count": 3
     }
   ]
