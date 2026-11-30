@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:35:53.303744+00:00",
+  "updated_at": "2026-11-30T03:07:45.970768+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,20 +6678,6 @@
       "hatena_count": 38
     },
     {
-      "id": "zenn-1fb53e9232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-1b2b2bf231",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6809,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 466,
+      "score": 467,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 466
+      "hatena_count": 467
     },
     {
       "id": "zenn-de5a3eeef6",
@@ -6865,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 225,
+      "score": 226,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 225
+      "hatena_count": 226
     },
     {
       "id": "zenn-fcbb3f70ae",
@@ -6949,13 +6935,27 @@
       "sub_source": "Zenn",
       "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
       "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 105,
+      "score": 109,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 105
+      "hatena_count": 109
+    },
+    {
+      "id": "zenn-61230c546e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
+      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
+      "score": 67,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 25 Nov 2026 06:12:03 GMT",
+      "hatena_count": 67
     },
     {
       "id": "techracho-b051f66e09",
