@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T08:36:35.218919+00:00",
+  "updated_at": "2026-11-30T09:07:57.626991+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,6 +6668,76 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-91d40b64c6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Flutter Webの入力補助を、もう少し快適にした話",
+      "url": "https://zenn.dev/simplex/articles/45024f35486ac4",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 05:23:51 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 73,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 73
+    },
+    {
+      "id": "zenn-41e6a7c062",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
+      "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:30:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-fe33c00140",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
+      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "zenn-1fb53e9232",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6680,20 +6750,6 @@
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-651b2bed77",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ゲーム理論×シミュレーション: 囚人のジレンマの終了条件と Rust による実装",
-      "url": "https://zenn.dev/akitenkrad/articles/d686aa9761d6e5",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:00:05 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-2e9efd4504",
@@ -6710,17 +6766,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-d40a565088",
+      "id": "zenn-cc1d99ae84",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Prisma のトランザクションを引数で引き回さずに、1 つのユースケースで複数の集約を更新する",
-      "url": "https://zenn.dev/jay_gatsby/articles/c237e520809158",
+      "title": "AI VTuberはいつ話し始めるか？ コメント受信から第一声までの設計と実測",
+      "url": "https://zenn.dev/north_to_now/articles/ray-comment-to-first-voice",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 29 Nov 2026 16:08:10 GMT",
+      "date": "Sun, 29 Nov 2026 10:37:40 GMT",
       "hatena_count": 0
     },
     {
@@ -6735,48 +6791,6 @@
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 10:32:36 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-d868558ec7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Rails・Snails・Goで同じAPIを作ってPostgreSQLの100万行で比較してみた",
-      "url": "https://zenn.dev/okamyuji/articles/snails-rails-go-postgres-bench",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 07:22:11 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-0e02b8652a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "複数サービス構成でのフィーチャーフラグ導入設計",
-      "url": "https://zenn.dev/yasuakiomokawa/articles/14b996f741648f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 07:03:40 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-5c415056fa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新卒データエンジニア向けのおすすめ書籍など",
-      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6827,13 +6841,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 472,
+      "score": 473,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 472
+      "hatena_count": 473
     },
     {
       "id": "zenn-897a380800",
@@ -6933,20 +6947,6 @@
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
       "hatena_count": 126
-    },
-    {
-      "id": "zenn-93700ffb17",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 11:31:18 GMT",
-      "hatena_count": 31
     },
     {
       "id": "techracho-ee4018c786",

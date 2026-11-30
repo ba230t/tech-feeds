@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる\n\n2. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (3件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる\n\n2. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (3件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
   "source_counts": {
     "sns": 416,
     "jpcert": 50,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 472,
+      "score": 473,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 472
+      "hatena_count": 473
     },
     {
       "id": "zenn-8711019395",
@@ -99,6 +99,20 @@
       ],
       "date": "Fri, 27 Nov 2026 02:09:30 GMT",
       "hatena_count": 78
+    },
+    {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 73,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 73
     },
     {
       "id": "ipa-7afa9de38c",
@@ -189,20 +203,6 @@
       "hatena_count": 31
     },
     {
-      "id": "zenn-93700ffb17",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 11:31:18 GMT",
-      "hatena_count": 31
-    },
-    {
       "id": "ipa-ee45d6bd49",
       "source": "ipa",
       "title": "更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)",
@@ -248,6 +248,20 @@
       "hatena_count": 12
     },
     {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -290,20 +304,6 @@
       ],
       "date": "Tue, 10 Nov 2026 08:30:16 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2e9efd4504",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ITエンジニア採用広報入門",
-      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
