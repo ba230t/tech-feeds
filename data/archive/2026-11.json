@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (3件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (6件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜\n\n5. 自宅PCを格安ファイルサーバーとして構築してみた\n\n6. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n**AI・機械学習動向 (4件)**\n\n1. 作業を止めずに進めるClaude Codeの/btw・/fork・/rewindなどの使い分け\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (5件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. パスキーは最強で美しいよ、正しく実装すればね\n\n3. 迷惑メール対策をしているのに、なぜ詐欺メールは届くのか\n\n4. 自宅PCを格安ファイルサーバーとして構築してみた\n\n5. GitHub ActionsからPATもGitHub App Private Keyも駆逐する",
   "source_counts": {
     "sns": 406,
     "jpcert": 60,
@@ -72,20 +72,6 @@
       "hatena_count": 122
     },
     {
-      "id": "zenn-4ab8a1658a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 118,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 118
-    },
-    {
       "id": "zenn-135cc7070a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -144,6 +130,20 @@
       "hatena_count": 41
     },
     {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 35
+    },
+    {
       "id": "techracho-4b67c39e4f",
       "source": "techracho",
       "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
@@ -185,20 +185,6 @@
       ],
       "severity": "medium",
       "date": "2026-11-18T00:00:00+09:00",
-      "hatena_count": 31
-    },
-    {
-      "id": "zenn-93700ffb17",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 11:31:18 GMT",
       "hatena_count": 31
     },
     {
@@ -304,6 +290,20 @@
       ],
       "date": "Mon, 09 Nov 2026 08:30:25 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [

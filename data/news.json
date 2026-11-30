@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T05:34:20.687161+00:00",
+  "updated_at": "2026-11-30T06:12:56.908687+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,34 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 35
+    },
+    {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-1fb53e9232",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6706,6 +6734,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-2e9efd4504",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-d40a565088",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6717,6 +6759,34 @@
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 16:08:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-8fe5f8e498",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI にデータを丸ごと読ませてない？",
+      "url": "https://zenn.dev/motimotinotch/articles/afa2b7300c7680",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 10:32:36 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-d868558ec7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Rails・Snails・Goで同じAPIを作ってPostgreSQLの100万行で比較してみた",
+      "url": "https://zenn.dev/okamyuji/articles/snails-rails-go-postgres-bench",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 07:22:11 GMT",
       "hatena_count": 0
     },
     {
@@ -6734,31 +6804,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-c5d162eb39",
+      "id": "zenn-5c415056fa",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ECS on EC2は管理が面倒なだけだと思っていた：レガシーアプリをリプラットフォームして見えた使い道",
-      "url": "https://zenn.dev/yoss_k3/articles/138243d2bea924",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 03:00:05 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-5cb9df5cd2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Proxmox内で802.1Xの検証を完結させよう (CML/Windows VM)",
-      "url": "https://zenn.dev/5x4x7/articles/d02753e9a6974d",
+      "title": "新卒データエンジニア向けのおすすめ書籍など",
+      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 29 Nov 2026 02:14:27 GMT",
+      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6818,20 +6874,6 @@
       "hatena_count": 470
     },
     {
-      "id": "zenn-de5a3eeef6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Kubernetesをどれで動かすか - 選択肢を比べてみる",
-      "url": "https://zenn.dev/r4ynode/articles/kubernetes-distributions",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 03:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-897a380800",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6874,20 +6916,6 @@
       "hatena_count": 41
     },
     {
-      "id": "zenn-ff679b22bf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "禁止しても止まらないClaudeの「欲」を飼いならしてみる",
-      "url": "https://zenn.dev/rescuenow/articles/9d1e89a941f4f1",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 27 Nov 2026 02:47:09 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-135cc7070a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6928,34 +6956,6 @@
       ],
       "date": "Thu, 26 Nov 2026 07:01:54 GMT",
       "hatena_count": 125
-    },
-    {
-      "id": "zenn-93700ffb17",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 11:31:18 GMT",
-      "hatena_count": 31
-    },
-    {
-      "id": "zenn-4ab8a1658a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "結局「オントロジー」って何なのさ 〜概念と良さを4つのレイヤーで整理する〜",
-      "url": "https://zenn.dev/algomatic/articles/ece749a7e3cb24",
-      "score": 118,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 09:23:05 GMT",
-      "hatena_count": 118
     },
     {
       "id": "techracho-b051f66e09",
