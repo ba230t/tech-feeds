@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-11-30T20:05:56.988719+00:00",
+  "updated_at": "2026-11-30T20:33:16.660440+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-c3c510b887",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "コミュニティを盛り上げたいなら「光るオタク」を見つけよう",
+      "url": "https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T00:00:36+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3fd0b7a105",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "このご時世だから知りたいパスキー入門 -鍵をなくしたらどうするの？-",
+      "url": "https://qiita.com/n_s_d/items/9379955c5ff0473d32d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T17:38:26+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-82d0b98ce9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
+      "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T17:05:08+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-040cfc335f",
       "source": "sns",
@@ -14,6 +56,20 @@
         "Qiita"
       ],
       "date": "2026-11-30T15:30:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-95968277c8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「AIが暗号を破った」と聞いたら：CIRGをめぐる経緯と発表を読むための確認項目",
+      "url": "https://qiita.com/satokan3/items/01d94979529bd4806ba0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T15:17:02+09:00",
       "hatena_count": 0
     },
     {
@@ -42,6 +98,20 @@
         "Qiita"
       ],
       "date": "2026-11-30T12:50:34+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-dedd7bd60d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 54",
+      "url": "https://qiita.com/maskot1977/items/8e9a8b59a53af176318d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T12:41:02+09:00",
       "hatena_count": 0
     },
     {
@@ -112,6 +182,20 @@
         "Qiita"
       ],
       "date": "2026-11-30T09:36:19+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4475ddfd64",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【デンソー超え】Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】",
+      "url": "https://qiita.com/yangon/items/25584d343d0345b95dbb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T08:47:09+09:00",
       "hatena_count": 0
     },
     {
@@ -6282,48 +6366,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-4e799f1bb2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 44",
-      "url": "https://qiita.com/maskot1977/items/bda81b085f271a117a16?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-11T11:51:25+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-179e654e76",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！ システム設計 視点の 行動経済学 3",
-      "url": "https://qiita.com/maskot1977/items/09d92705ae323e88fca8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-11T11:29:49+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-44a7799ab2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「画面数×人月」はもう通じない？見積もり単位の変遷と、バイブコーディング時代の見積もり書",
-      "url": "https://qiita.com/TH_stickey/items/f55fb76055988cf9d0ad?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-11T11:25:25+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-b24da38fa6",
       "source": "jpcert",
       "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
@@ -6337,50 +6379,6 @@
       "severity": "high",
       "date": "2026-11-11T11:20+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-a7b050c39b",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "システム設計視点の行動経済学 全60回 総復習",
-      "url": "https://qiita.com/maskot1977/items/d811bfa98fd0ee273bb2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-11T10:30:08+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-e5a720ee73",
-      "source": "jpcert",
-      "title": "Weekly Report: Cloud Software GroupのXenServerに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#1",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-1e6c3a6e39",
-      "source": "jpcert",
-      "title": "Weekly Report: Puppet ServerおよびOpenVoxに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261111.html#2",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-11T09:07+09:00",
-      "hatena_count": 0
     },
     {
       "id": "ipa-0714b93f2d",
@@ -6738,32 +6736,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca82c5559f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
-      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 123,
+      "score": 124,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 123
+      "hatena_count": 124
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6806,6 +6790,20 @@
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
       "hatena_count": 13
+    },
+    {
+      "id": "zenn-995fb77cee",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
+      "url": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 00:15:55 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-1fb53e9232",
