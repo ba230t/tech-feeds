@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T02:07:56.092829+00:00",
+  "updated_at": "2026-11-30T02:35:53.303744+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,48 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-1fb53e9232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-1b2b2bf231",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "[LLMの仕組みから理解する] Strands Decider はどう動いているのか",
+      "url": "https://zenn.dev/aws_japan/articles/strands-decider-how-it-works",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 07:14:55 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-0e02b8652a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "複数サービス構成でのフィーチャーフラグ導入設計",
+      "url": "https://zenn.dev/yasuakiomokawa/articles/14b996f741648f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 07:03:40 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-c5d162eb39",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6767,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 463,
+      "score": 466,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 463
+      "hatena_count": 466
     },
     {
       "id": "zenn-de5a3eeef6",
@@ -6902,20 +6944,6 @@
       "hatena_count": 125
     },
     {
-      "id": "zenn-93700ffb17",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットの「質」ってじゃあなんなんだよ",
-      "url": "https://zenn.dev/watany/articles/1efe3adea67dd5",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 11:31:18 GMT",
-      "hatena_count": 31
-    },
-    {
       "id": "zenn-4ab8a1658a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6928,34 +6956,6 @@
       ],
       "date": "Wed, 25 Nov 2026 09:23:05 GMT",
       "hatena_count": 105
-    },
-    {
-      "id": "zenn-61230c546e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【自動化】Muse のサイドチャットへ Webhook を届ける MuseKnock の仕組み",
-      "url": "https://zenn.dev/codehex/articles/33bc6ee330b880",
-      "score": 67,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 25 Nov 2026 06:12:03 GMT",
-      "hatena_count": 67
-    },
-    {
-      "id": "zenn-753757425f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なんとなくgrill-meしている人に伝えたい、作者本人から学んだSkillsの使い方",
-      "url": "https://zenn.dev/mediaforce/articles/27df1f22a00546",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 24 Nov 2026 22:30:05 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-b051f66e09",
