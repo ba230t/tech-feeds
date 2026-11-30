@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 475,
+      "score": 476,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 475
+      "hatena_count": 476
     },
     {
       "id": "zenn-8711019395",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 78,
+      "score": 85,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 78
+      "hatena_count": 85
     },
     {
       "id": "zenn-135cc7070a",
@@ -238,13 +238,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のオンボーディング",
       "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -276,6 +276,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-2e9efd4504",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "techracho-511973acbf",
       "source": "techracho",
       "title": "RubyistがGoに挑む: ポケモンAPIクライアントを書いてみた（翻訳）",
@@ -289,20 +303,6 @@
       ],
       "date": "Tue, 10 Nov 2026 08:30:16 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2e9efd4504",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ITエンジニア採用広報入門",
-      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
