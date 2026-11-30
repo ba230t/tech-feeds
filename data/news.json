@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T20:33:16.660440+00:00",
+  "updated_at": "2026-11-30T21:05:39.677562+00:00",
   "count": 500,
   "items": [
     {
@@ -6736,6 +6736,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-ca82c5559f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
+      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6790,20 +6804,6 @@
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-995fb77cee",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
-      "url": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 00:15:55 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-1fb53e9232",
@@ -6895,13 +6895,13 @@
       "sub_source": "Zenn",
       "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
       "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 01:20:16 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-4477daeed6",
@@ -6909,13 +6909,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-03d5fde64a",
@@ -6937,13 +6937,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 479,
+      "score": 480,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 479
+      "hatena_count": 480
     },
     {
       "id": "techracho-ee4018c786",
