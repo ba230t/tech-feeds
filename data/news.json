@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T11:05:42.075994+00:00",
+  "updated_at": "2026-11-30T11:33:38.907016+00:00",
   "count": 500,
   "items": [
     {
@@ -6687,13 +6687,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 90,
+      "score": 92,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 90
+      "hatena_count": 92
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6813,13 +6813,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-03d5fde64a",
@@ -6953,7 +6953,7 @@
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 1,
+      "score": 2,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6961,7 +6961,7 @@
         "日本語"
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "techracho-b051f66e09",
