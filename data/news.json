@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T14:33:20.140428+00:00",
+  "updated_at": "2026-11-30T15:05:59.628727+00:00",
   "count": 500,
   "items": [
     {
@@ -6673,13 +6673,13 @@
       "sub_source": "Zenn",
       "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
       "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6701,13 +6701,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 105,
+      "score": 114,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 105
+      "hatena_count": 114
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6729,13 +6729,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のオンボーディング",
       "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-1fb53e9232",
@@ -6827,13 +6827,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 3,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 3
+      "hatena_count": 5
     },
     {
       "id": "zenn-03d5fde64a",
@@ -6855,13 +6855,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 477,
+      "score": 479,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 477
+      "hatena_count": 479
     },
     {
       "id": "zenn-897a380800",
@@ -6883,13 +6883,13 @@
       "sub_source": "Zenn",
       "title": "パスキーは最強で美しいよ、正しく実装すればね",
       "url": "https://zenn.dev/kantacky/articles/b5a03eab70c7b1",
-      "score": 228,
+      "score": 229,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 23:00:52 GMT",
-      "hatena_count": 228
+      "hatena_count": 229
     },
     {
       "id": "zenn-890eef02e6",
@@ -6897,14 +6897,14 @@
       "sub_source": "Zenn",
       "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
       "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "score": 114,
+      "score": 115,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 27 Nov 2026 16:15:44 GMT",
       "severity": "high",
-      "hatena_count": 114
+      "hatena_count": 115
     },
     {
       "id": "zenn-fcbb3f70ae",
