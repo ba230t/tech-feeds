@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (4件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n5. AI 時代のオンボーディング\n\n**技術トレンド (1件)**\n\n1. ルールを増やすな、検証を自動化しろ",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (4件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n**技術トレンド (2件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. 作って学ぶ Void のしくみ",
   "source_counts": {
     "sns": 418,
     "jpcert": 48,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "ルールを増やすな、検証を自動化しろ",
       "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 480,
+      "score": 481,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 480
+      "hatena_count": 481
     },
     {
       "id": "zenn-14d964e9a1",
@@ -89,6 +89,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-4477daeed6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "score": 32,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
+      "hatena_count": 32
+    },
+    {
       "id": "ipa-3630a63272",
       "source": "ipa",
       "title": "Oracle Java の脆弱性対策について(2026年11月)",
@@ -119,20 +133,6 @@
       "hatena_count": 21
     },
     {
-      "id": "zenn-4477daeed6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 20,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 20
-    },
-    {
       "id": "ipa-155c365440",
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）",
@@ -145,6 +145,20 @@
       ],
       "severity": "medium",
       "date": "2026-11-19T00:00:00+09:00",
+      "hatena_count": 14
+    },
+    {
+      "id": "zenn-1fb53e9232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "score": 14,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
       "hatena_count": 14
     },
     {
@@ -190,20 +204,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-1fb53e9232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-2e9efd4504",
