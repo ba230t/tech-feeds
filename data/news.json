@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T19:05:36.063414+00:00",
+  "updated_at": "2026-12-01T19:36:26.961753+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,13 +6670,13 @@
       "sub_source": "Zenn",
       "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
       "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-62e760b248",
@@ -6810,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 21,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 21
+      "hatena_count": 22
     },
     {
       "id": "zenn-39e0834939",
@@ -6866,13 +6866,13 @@
       "sub_source": "Zenn",
       "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
       "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "zenn-52f021eabc",
