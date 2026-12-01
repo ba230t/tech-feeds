@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T13:08:10.723945+00:00",
+  "updated_at": "2026-12-01T13:39:14.792527+00:00",
   "count": 500,
   "items": [
     {
@@ -6707,17 +6707,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-f0909c312c",
+      "id": "zenn-5c0cbc0c71",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
-      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 00:00:24 GMT",
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 0
     },
     {
@@ -6735,31 +6735,59 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-65108906de",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内秘書botコンテスト「A1グランプリ」開催！",
+      "url": "https://zenn.dev/deepgroove_blog/articles/56f99a77a963e2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:16 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
-      "id": "zenn-1936d55cdd",
+      "id": "zenn-5c5504232e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "並列開発していたら http.ServeMux の二重登録で panic した話",
-      "url": "https://zenn.dev/handy_inc/articles/5328a133042b68",
+      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
+      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 21:00:06 GMT",
+      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-39e0834939",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社員みんなで育てるコンテキストレイヤを作った話",
+      "url": "https://zenn.dev/kazushi6/articles/c7e41a9d03b5f2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 22:00:08 GMT",
       "hatena_count": 0
     },
     {
@@ -6774,20 +6802,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 15:00:08 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c73b8d8718",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
-      "url": "https://zenn.dev/bishi/articles/20261130a_article",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 11:32:27 GMT",
       "hatena_count": 0
     },
     {
@@ -6852,13 +6866,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-14d964e9a1",
@@ -6929,20 +6943,6 @@
       ],
       "date": "Sun, 29 Nov 2026 06:33:13 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-4477daeed6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 45
     },
     {
       "id": "techracho-ee4018c786",
