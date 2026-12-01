@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T05:41:03.309616+00:00",
+  "updated_at": "2026-12-01T06:11:34.161228+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,17 +6680,45 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-5c5504232e",
+      "id": "zenn-f0909c312c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
-      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
+      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
+      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
+      "date": "Tue, 01 Dec 2026 00:00:24 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-288bff147a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-bf480f6d10",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 0
     },
     {
@@ -6722,18 +6750,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-c73b8d8718",
+      "id": "zenn-d7ee5d4c2c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
-      "url": "https://zenn.dev/bishi/articles/20261130a_article",
-      "score": 0,
+      "title": "アウトプットをアウトカムに昇華させる覚悟",
+      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 11:32:27 GMT",
-      "hatena_count": 0
+      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-4bce93d4cf",
@@ -6769,13 +6797,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 4,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 4
+      "hatena_count": 7
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6792,18 +6820,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca82c5559f",
+      "id": "zenn-2b73fb75d8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
-      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-      "score": 0,
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
-      "hatena_count": 0
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-14d964e9a1",
@@ -6811,27 +6839,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 130,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 130
-    },
-    {
-      "id": "zenn-41e6a7c062",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
-      "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 02:30:05 GMT",
-      "hatena_count": 0
+      "hatena_count": 131
     },
     {
       "id": "zenn-4454812441",
@@ -6853,13 +6867,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 45,
+      "score": 47,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 45
+      "hatena_count": 47
     },
     {
       "id": "zenn-2e9efd4504",
@@ -6930,20 +6944,6 @@
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
       "hatena_count": 42
-    },
-    {
-      "id": "zenn-03d5fde64a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "図解でわかるOpenShift入門",
-      "url": "https://zenn.dev/gachigachi/books/openshift-visual-guide",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 11:24:17 GMT",
-      "hatena_count": 1
     },
     {
       "id": "techracho-ee4018c786",
