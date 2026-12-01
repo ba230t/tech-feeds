@@ -70,6 +70,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-bf480f6d10",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-52f021eabc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -82,20 +96,6 @@
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 15
-    },
-    {
-      "id": "zenn-bf480f6d10",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 11
     },
     {
       "id": "zenn-8638854129",
@@ -199,20 +199,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-5b9b89dc1b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
-      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 15:00:08 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-e5bc39df6e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -296,6 +282,21 @@
         "日本語"
       ],
       "date": "Thu, 19 Nov 2026 01:18:15 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-7d9e7aecae",
+      "source": "techracho",
+      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ],

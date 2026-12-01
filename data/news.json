@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:38:14.661542+00:00",
+  "updated_at": "2026-12-01T16:07:56.333364+00:00",
   "count": 500,
   "items": [
     {
@@ -6679,6 +6679,48 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-62e760b248",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-8fadeb0a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントサンドボックスに弾力性を与える2026",
+      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5978c27860",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した",
+      "url": "https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e5bc39df6e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6768,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 11,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 11
+      "hatena_count": 15
     },
     {
       "id": "zenn-39e0834939",
@@ -6788,20 +6830,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 22:00:08 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-942190ddb7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
-      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
       "hatena_count": 0
     },
     {
@@ -6915,34 +6943,6 @@
       ],
       "date": "Sun, 29 Nov 2026 22:20:36 GMT",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-5b9b89dc1b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
-      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 15:00:08 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-5c415056fa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新卒データエンジニア向けのおすすめ書籍など",
-      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
-      "hatena_count": 0
     },
     {
       "id": "techracho-ee4018c786",
