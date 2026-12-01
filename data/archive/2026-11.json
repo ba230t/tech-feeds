@@ -1,16 +1,16 @@
 {
   "month": "2026-11",
-  "total_articles": 454,
+  "total_articles": 452,
   "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (8件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた\n\n**技術トレンド (1件)**\n\n1. 今話題のMuseってなに？どんなことができる？※この記事はMuseが書いて自動で投稿しています",
   "source_counts": {
-    "sns": 398,
+    "sns": 396,
     "ipa": 8,
     "jpcert": 48
   },
   "severity_counts": {
     "medium": 8,
     "info": 46,
-    "high": 11,
+    "high": 10,
     "critical": 2
   },
   "top_articles": [
@@ -236,74 +236,73 @@
       "hatena_count": 1
     },
     {
-      "id": "qiita-c3c510b887",
+      "id": "qiita-0433cb5066",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "コミュニティを盛り上げたいなら「光るオタク」を見つけよう",
-      "url": "https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "文章校正ツール「Typoless」〜カスタム辞書の苦悩〜",
+      "url": "https://qiita.com/kazama-k1/items/cfd59946f68706a01d8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
-      "date": "2026-12-01T00:00:36+09:00",
+      "date": "2026-12-01T07:10:13+09:00",
       "hatena_count": 0
     },
     {
-      "id": "ipa-176dbc741a",
-      "source": "ipa",
-      "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
-      "score": 0,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-01T00:00:00+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-3fd0b7a105",
+      "id": "qiita-0b3d8d3994",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "このご時世だから知りたいパスキー入門 -鍵をなくしたらどうするの？-",
-      "url": "https://qiita.com/n_s_d/items/9379955c5ff0473d32d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編",
+      "url": "https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
-      "date": "2026-11-30T17:38:26+09:00",
+      "date": "2026-12-01T07:09:42+09:00",
       "hatena_count": 0
     },
     {
-      "id": "qiita-82d0b98ce9",
+      "id": "qiita-6984621da9",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
-      "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "ブラウザだけで SD-WAN・SSE・SCC・CCC の実機連携を遊び尽くす「SASE 体験ツアー」を作ってみた",
+      "url": "https://qiita.com/KoheiYamashita1/items/e3b54fad52e298892747?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
-      "date": "2026-11-30T17:05:08+09:00",
+      "date": "2026-12-01T07:09:38+09:00",
       "hatena_count": 0
     },
     {
-      "id": "qiita-040cfc335f",
+      "id": "qiita-f7d10a1246",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "社内ポータルで生じる「探しづらさ」は、見た目の改善や検索機能だけでは解決しない―IA（情報アーキテクチャ）で紐解く設計アプローチ",
-      "url": "https://qiita.com/RisaMoriya/items/d85a1345abe5a035cddf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "title": "Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで",
+      "url": "https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
-      "date": "2026-11-30T15:30:03+09:00",
+      "date": "2026-12-01T07:09:11+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-c087eac629",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CLAUDE.md は「令和の Excel マクロ」だった",
+      "url": "https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:09:03+09:00",
       "hatena_count": 0
     }
   ],
@@ -471,21 +470,6 @@
       ],
       "date": "2026-11-12T18:34:55+09:00",
       "severity": "critical",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d2fad173fa",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "PRの脆弱性をAIが直す「CodeMender」を見て、新卒が基礎を学ぶ理由を考えた",
-      "url": "https://qiita.com/N-Kyo/items/23697fc1e92c288b426b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T00:47:28+09:00",
-      "severity": "high",
       "hatena_count": 0
     },
     {
