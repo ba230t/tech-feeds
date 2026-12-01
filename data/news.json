@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:07:16.740734+00:00",
+  "updated_at": "2026-12-01T21:36:59.174420+00:00",
   "count": 500,
   "items": [
     {
@@ -302,7 +302,7 @@
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
-      "score": 1,
+      "score": 2,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -310,7 +310,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-01T00:00:00+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "qiita-2ea2d3af2a",
