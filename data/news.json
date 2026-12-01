@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-01T04:08:15.039245+00:00",
+  "updated_at": "2026-12-01T04:41:37.701339+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-801eab789d",
+      "source": "jpcert",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-01T13:20+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-c3c510b887",
       "source": "sns",
@@ -6486,21 +6501,6 @@
       "hatena_count": 4
     },
     {
-      "id": "jpcert-027b004008",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260031.html",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-10-14T11:25+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-1ab29965eb",
       "source": "ipa",
       "title": "Microsoft 製品の脆弱性対策について(2026年10月)",
@@ -6666,6 +6666,62 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-6643f358d9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SendGrid Event Webhook で 届かなかったメールを拾う",
+      "url": "https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5c5504232e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
+      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-1936d55cdd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "並列開発していたら http.ServeMux の二重登録で panic した話",
+      "url": "https://zenn.dev/handy_inc/articles/5328a133042b68",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 21:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-942190ddb7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-c73b8d8718",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6699,13 +6755,13 @@
       "sub_source": "Zenn",
       "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
       "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-52f021eabc",
@@ -6713,13 +6769,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6736,17 +6792,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-91d40b64c6",
+      "id": "zenn-ca82c5559f",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Flutter Webの入力補助を、もう少し快適にした話",
-      "url": "https://zenn.dev/simplex/articles/45024f35486ac4",
+      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
+      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 05:23:51 GMT",
+      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
       "hatena_count": 0
     },
     {
@@ -6778,20 +6834,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-fe33c00140",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
-      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-4454812441",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6806,60 +6848,18 @@
       "hatena_count": 13
     },
     {
-      "id": "zenn-b9d6b1e8c5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "何も起きなければ何もしない GUI ライブラリを、純 Go で作った",
-      "url": "https://zenn.dev/bankai_tensei/articles/9843d21a087544",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-995fb77cee",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
-      "url": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 00:15:55 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-1fb53e9232",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 37,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 37
-    },
-    {
-      "id": "zenn-6d3e164de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プログラミングという思考の外化の技法",
-      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
-      "hatena_count": 2
+      "hatena_count": 44
     },
     {
       "id": "zenn-2e9efd4504",

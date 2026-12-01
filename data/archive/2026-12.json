@@ -1,12 +1,15 @@
 {
   "month": "2026-12",
-  "total_articles": 30,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (4件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n3. ITエンジニア採用広報入門\n\n4. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+  "total_articles": 31,
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (4件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門",
   "source_counts": {
+    "jpcert": 1,
     "sns": 20,
     "techracho": 10
   },
-  "severity_counts": {},
+  "severity_counts": {
+    "high": 1
+  },
   "top_articles": [
     {
       "id": "zenn-14d964e9a1",
@@ -38,6 +41,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-1fb53e9232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "score": 44,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "hatena_count": 44
+    },
+    {
       "id": "zenn-4477daeed6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -50,20 +67,6 @@
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
       "hatena_count": 42
-    },
-    {
-      "id": "zenn-1fb53e9232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 37,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 37
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -110,6 +113,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-8638854129",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-2e9efd4504",
       "source": "sns",
       "sub_source": "Zenn",
@@ -139,31 +156,17 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-8638854129",
+      "id": "zenn-52f021eabc",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
-      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
       "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-b9d6b1e8c5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "何も起きなければ何もしない GUI ライブラリを、純 Go で作った",
-      "url": "https://zenn.dev/bankai_tensei/articles/9843d21a087544",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 3
     },
     {
@@ -180,34 +183,6 @@
       ],
       "date": "Tue, 10 Nov 2026 08:30:16 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-52f021eabc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-6d3e164de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プログラミングという思考の外化の技法",
-      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-5b9b89dc1b",
@@ -238,34 +213,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-fe33c00140",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
-      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-995fb77cee",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
-      "url": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 00:15:55 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-b10e00f896",
       "source": "sns",
       "sub_source": "Zenn",
@@ -292,7 +239,83 @@
       ],
       "date": "Sat, 28 Nov 2026 11:24:17 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "techracho-b051f66e09",
+      "source": "techracho",
+      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-6ad2ba5da6",
+      "source": "techracho",
+      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-7d9e7aecae",
+      "source": "techracho",
+      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-a0dbaebccc",
+      "source": "techracho",
+      "title": "速報: RubyGems 4.1.0と Bundler 4.1.0がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_16/161390",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 16 Nov 2026 08:00:09 +0000",
+      "hatena_count": 1
     }
   ],
-  "security_highlights": []
+  "security_highlights": [
+    {
+      "id": "jpcert-801eab789d",
+      "source": "jpcert",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-01T13:20+09:00",
+      "hatena_count": 0
+    }
+  ]
 }

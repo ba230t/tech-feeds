@@ -1,13 +1,13 @@
 {
   "month": "2026-10",
-  "total_articles": 9,
+  "total_articles": 8,
   "summary": "# 2026-10の技術動向レポート\n\n**セキュリティ動向 (5件)**\n\n1. 【事前準備のお願い】PHPのセキュリティリリース公開予定について\n\n2. Oracle Java の脆弱性対策について(2026年10月)\n\n3. 注意喚起: BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）に関する注意喚起  (公開)\n\n4. 注意喚起: SiteGuard Server EditionにおけるOSコマンドインジェクションの脆弱性（CVE-2026-106931）に関する注意喚起  (公開)\n\n5. 「Movable Type」における複数の脆弱性について（JVN#91153973）\n\n**技術トレンド (2件)**\n\n1. 注意喚起: 直近で相次いでいる国内組織における不正アクセスに関する注意喚起  (更新)\n\n2. 不正アクセスによる漏えい等の事案を踏まえ、速やかに実施すべき対策等について",
   "source_counts": {
-    "jpcert": 4,
+    "jpcert": 3,
     "ipa": 5
   },
   "severity_counts": {
-    "high": 4,
+    "high": 3,
     "medium": 5
   },
   "top_articles": [
@@ -117,21 +117,6 @@
       "hatena_count": 1
     },
     {
-      "id": "jpcert-027b004008",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260031.html",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-10-14T11:25+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-1ab29965eb",
       "source": "ipa",
       "title": "Microsoft 製品の脆弱性対策について(2026年10月)",
@@ -192,21 +177,6 @@
       "severity": "high",
       "date": "2026-10-14T14:18+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "jpcert-027b004008",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年10月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260031.html",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-10-14T11:25+09:00",
-      "hatena_count": 0
     }
   ]
 }
