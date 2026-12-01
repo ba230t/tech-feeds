@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 31,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n4. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n5. ITエンジニア採用広報入門",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. ITエンジニア採用広報入門",
   "source_counts": {
     "jpcert": 1,
     "sns": 20,
@@ -31,13 +31,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "techracho-10e1220cbf",
@@ -103,13 +103,27 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
+    },
+    {
+      "id": "zenn-8638854129",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -125,20 +139,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-8638854129",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
-      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-2e9efd4504",
@@ -213,17 +213,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-d7ee5d4c2c",
+      "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "アウトプットをアウトカムに昇華させる覚悟",
-      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 1
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T06:11:34.161228+00:00",
+  "updated_at": "2026-12-01T06:52:36.982834+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,20 +6680,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-f0909c312c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
-      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:24 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-288bff147a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6713,12 +6699,26 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-5c5504232e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
+      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6734,34 +6734,6 @@
       ],
       "date": "Mon, 30 Nov 2026 21:00:06 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-942190ddb7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
-      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-d7ee5d4c2c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットをアウトカムに昇華させる覚悟",
-      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-4bce93d4cf",
@@ -6783,13 +6755,13 @@
       "sub_source": "Zenn",
       "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
       "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-52f021eabc",
@@ -6797,13 +6769,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6834,6 +6806,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-ca82c5559f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
+      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6846,6 +6832,20 @@
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
       "hatena_count": 131
+    },
+    {
+      "id": "zenn-41e6a7c062",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Codeの回答が分からない問題、手応えがあったのは自分で直して「どこが違う？」と聞くことだった",
+      "url": "https://zenn.dev/nexta_/articles/3ed734d642d1a7",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:30:05 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-4454812441",
@@ -6867,13 +6867,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "zenn-2e9efd4504",
