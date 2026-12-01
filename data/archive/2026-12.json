@@ -31,13 +31,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 54,
+      "score": 56,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 54
+      "hatena_count": 56
     },
     {
       "id": "techracho-10e1220cbf",
@@ -213,6 +213,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-2b73fb75d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-5b9b89dc1b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -252,20 +266,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-b10e00f896",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
-      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
       "hatena_count": 1
     },
     {
