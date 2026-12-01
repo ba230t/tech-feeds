@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-01T20:07:30.105400+00:00",
+  "updated_at": "2026-12-01T20:39:39.696985+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-c7333cf8dd",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
+      "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T22:08:43+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-801eab789d",
       "source": "jpcert",
@@ -43,6 +57,20 @@
         "Qiita"
       ],
       "date": "2026-12-01T10:22:26+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-85eeccfa4c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "次にAIを使って開発するときに自分がやること",
+      "url": "https://qiita.com/k4nd4/items/c58356462e418da8c31a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:10:25+09:00",
       "hatena_count": 0
     },
     {
@@ -130,6 +158,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-60c990a932",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【クソアプリ】Windows95 DG Edition",
+      "url": "https://qiita.com/pik/items/787116d20bc7cdc3db31?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:06:41+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-26dd3382c4",
       "source": "sns",
       "sub_source": "Qiita",
@@ -158,6 +200,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-68f0fda759",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "個人的な課題を解決するアプリをたくさん作ってくれてありがとうAI大好き！",
+      "url": "https://qiita.com/okayus/items/abb0ecfb6ca82e5e5237?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:05:45+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-c1e79b474f",
       "source": "sns",
       "sub_source": "Qiita",
@@ -169,6 +225,20 @@
         "Qiita"
       ],
       "date": "2026-12-01T07:04:17+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a0da1e9ede",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI を使った新しい Power BI 開発 （Power BI Agentic）🧠〜基礎編〜",
+      "url": "https://qiita.com/akihiro_suto/items/d47869ed1cdaed9021a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:04:10+09:00",
       "hatena_count": 0
     },
     {
@@ -6322,76 +6392,6 @@
         "Qiita"
       ],
       "date": "2026-11-12T18:13:47+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-75ca97a15d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "財源幻想はなぜ生き残るのか——三層防衛構造という設計バグ : システム設計視点の行動経済学 (61)",
-      "url": "https://qiita.com/maskot1977/items/0f8816d5e85ba791176f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T17:43:00+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-da7ac0c3da",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Part 1】ハンドトラッキングで行う盆栽育成アプリの開発",
-      "url": "https://qiita.com/Rikuto_q/items/5b27251bb934f50bf903?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T16:56:50+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-9bc09c0bb1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "VS Code の Local harness は2027年2月に削除：Copilot harness へ移行する手順とつまずきポイント",
-      "url": "https://qiita.com/shahin0809/items/ccb8a8ddf11d6cb4113d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T16:50:38+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-71d3336e36",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Oracle AI Database Agent Engineを試してみた",
-      "url": "https://qiita.com/marfujim/items/8b1ab40586665c899095?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T16:16:54+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-af493c99f9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Jev × scikit-learnで問い合わせを仕分ける：文章を6つの確率特徴量に変える",
-      "url": "https://qiita.com/ryosuke_ohori/items/3604de1da2af5c28dc9b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T13:35:55+09:00",
       "hatena_count": 0
     },
     {
