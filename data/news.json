@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T15:07:41.102268+00:00",
+  "updated_at": "2026-12-01T15:38:14.661542+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,17 +6665,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-62e760b248",
+      "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
-      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
       "hatena_count": 0
     },
     {
@@ -6707,17 +6707,45 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-5c0cbc0c71",
+      "id": "zenn-09b1c98e90",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Orca Botsが便利すぎたので色々作ってみた",
-      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "title": "デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか",
+      "url": "https://zenn.dev/softbank/articles/2858269c0377a2",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
+      "date": "Tue, 01 Dec 2026 02:03:42 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-977826bc82",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude たちの伝書鳩になっていたので、ハーネスを1から作り直してみた",
+      "url": "https://zenn.dev/trust/articles/claude-code-harness-redesign",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:08 GMT",
       "hatena_count": 0
     },
     {
@@ -6735,46 +6763,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-65108906de",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内秘書botコンテスト「A1グランプリ」開催！",
-      "url": "https://zenn.dev/deepgroove_blog/articles/56f99a77a963e2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:16 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 9,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 9
-    },
-    {
-      "id": "zenn-5c5504232e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
-      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
-      "hatena_count": 0
+      "hatena_count": 11
     },
     {
       "id": "zenn-39e0834939",
@@ -6880,13 +6880,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 136,
+      "score": 137,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 136
+      "hatena_count": 137
     },
     {
       "id": "zenn-1fb53e9232",

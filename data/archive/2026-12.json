@@ -17,13 +17,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 136,
+      "score": 137,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 136
+      "hatena_count": 137
     },
     {
       "id": "zenn-1fb53e9232",
@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 9,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 9
+      "hatena_count": 11
     },
     {
       "id": "zenn-8638854129",
@@ -227,6 +227,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-288bff147a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -238,20 +252,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 00:00:23 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-65108906de",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内秘書botコンテスト「A1グランプリ」開催！",
-      "url": "https://zenn.dev/deepgroove_blog/articles/56f99a77a963e2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:16 GMT",
       "hatena_count": 1
     },
     {
