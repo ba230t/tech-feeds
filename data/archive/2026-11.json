@@ -1,16 +1,16 @@
 {
   "month": "2026-11",
-  "total_articles": 453,
+  "total_articles": 454,
   "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (8件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた\n\n**技術トレンド (1件)**\n\n1. 今話題のMuseってなに？どんなことができる？※この記事はMuseが書いて自動で投稿しています",
   "source_counts": {
     "sns": 398,
-    "jpcert": 48,
-    "ipa": 7
+    "ipa": 8,
+    "jpcert": 48
   },
   "severity_counts": {
+    "medium": 8,
     "info": 46,
     "high": 11,
-    "medium": 7,
     "critical": 2
   },
   "top_articles": [
@@ -250,6 +250,21 @@
       "hatena_count": 0
     },
     {
+      "id": "ipa-176dbc741a",
+      "source": "ipa",
+      "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+      "score": 0,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-01T00:00:00+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-3fd0b7a105",
       "source": "sns",
       "sub_source": "Qiita",
@@ -289,20 +304,6 @@
         "Qiita"
       ],
       "date": "2026-11-30T15:30:03+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-95968277c8",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「AIが暗号を破った」と聞いたら：CIRGをめぐる経緯と発表を読むための確認項目",
-      "url": "https://qiita.com/satokan3/items/01d94979529bd4806ba0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T15:17:02+09:00",
       "hatena_count": 0
     }
   ],

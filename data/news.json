@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T04:41:37.701339+00:00",
+  "updated_at": "2026-12-01T05:07:27.121216+00:00",
   "count": 500,
   "items": [
     {
@@ -29,6 +29,21 @@
         "Qiita"
       ],
       "date": "2026-12-01T00:00:36+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "ipa-176dbc741a",
+      "source": "ipa",
+      "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+      "score": 0,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-01T00:00:00+09:00",
       "hatena_count": 0
     },
     {
@@ -6651,21 +6666,6 @@
       "hatena_count": 1
     },
     {
-      "id": "ipa-46577b77bf",
-      "source": "ipa",
-      "title": "更新：Windows 10のサポート終了に伴う注意喚起",
-      "url": "https://www.ipa.go.jp/security/security-alert/2024/win10_eos.html",
-      "score": 38,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-06-26T00:00:00+09:00",
-      "hatena_count": 38
-    },
-    {
       "id": "zenn-6643f358d9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6769,13 +6769,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-482ef7a12a",
@@ -6853,13 +6853,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "zenn-2e9efd4504",
