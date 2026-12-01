@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T23:06:58.491660+00:00",
+  "updated_at": "2026-12-01T23:34:06.991616+00:00",
   "count": 500,
   "items": [
     {
@@ -6810,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 24,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 24
+      "hatena_count": 30
     },
     {
       "id": "zenn-39e0834939",
