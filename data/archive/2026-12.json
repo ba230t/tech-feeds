@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 33,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 1,
     "sns": 22,
@@ -17,13 +17,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 134,
+      "score": 135,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 134
+      "hatena_count": 135
     },
     {
       "id": "zenn-1fb53e9232",
@@ -98,6 +98,20 @@
       "hatena_count": 14
     },
     {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 13
+    },
+    {
       "id": "zenn-8638854129",
       "source": "sns",
       "sub_source": "Zenn",
@@ -141,6 +155,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-d7ee5d4c2c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "アウトプットをアウトカムに昇華させる覚悟",
+      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -154,20 +182,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-d7ee5d4c2c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アウトプットをアウトカムに昇華させる覚悟",
-      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
-      "hatena_count": 3
     },
     {
       "id": "techracho-511973acbf",
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 19 Nov 2026 01:18:15 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-7d9e7aecae",
-      "source": "techracho",
-      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ],
