@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 33,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (6件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n6. アウトプットをアウトカムに昇華させる覚悟",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n**技術トレンド (6件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n6. アウトプットをアウトカムに昇華させる覚悟",
   "source_counts": {
     "jpcert": 1,
     "sns": 22,
@@ -75,13 +75,27 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 14,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 14
+      "hatena_count": 15
+    },
+    {
+      "id": "zenn-bf480f6d10",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
+      "hatena_count": 9
     },
     {
       "id": "zenn-8638854129",
@@ -156,20 +170,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-bf480f6d10",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-2b73fb75d8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -241,6 +241,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-65108906de",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内秘書botコンテスト「A1グランプリ」開催！",
+      "url": "https://zenn.dev/deepgroove_blog/articles/56f99a77a963e2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:16 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 19 Nov 2026 01:18:15 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-7d9e7aecae",
-      "source": "techracho",
-      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ],
