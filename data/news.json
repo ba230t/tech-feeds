@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T21:36:59.174420+00:00",
+  "updated_at": "2026-12-01T22:07:20.279740+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,6 +6665,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-2993319a31",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6677,20 +6691,6 @@
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-62e760b248",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
-      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 04:44:01 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-8fadeb0a71",
@@ -6810,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 22,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 22
+      "hatena_count": 24
     },
     {
       "id": "zenn-39e0834939",
@@ -6908,13 +6908,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 138,
+      "score": 139,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 138
+      "hatena_count": 139
     },
     {
       "id": "zenn-1fb53e9232",
