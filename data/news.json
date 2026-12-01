@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T17:37:32.609298+00:00",
+  "updated_at": "2026-12-01T18:08:37.189134+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,6 +6665,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-0fc072f0fb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-62e760b248",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6676,6 +6690,34 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-8fadeb0a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントサンドボックスに弾力性を与える2026",
+      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5978c27860",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した",
+      "url": "https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6707,6 +6749,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-09b1c98e90",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか",
+      "url": "https://zenn.dev/softbank/articles/2858269c0377a2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 02:03:42 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-5c0cbc0c71",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6719,6 +6775,20 @@
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-977826bc82",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude たちの伝書鳩になっていたので、ハーネスを1から作り直してみた",
+      "url": "https://zenn.dev/trust/articles/claude-code-harness-redesign",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-288bff147a",
@@ -6735,46 +6805,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-65108906de",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内秘書botコンテスト「A1グランプリ」開催！",
-      "url": "https://zenn.dev/deepgroove_blog/articles/56f99a77a963e2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:16 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 18
-    },
-    {
-      "id": "zenn-5c5504232e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
-      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
-      "hatena_count": 0
+      "hatena_count": 19
     },
     {
       "id": "zenn-39e0834939",
@@ -6788,20 +6830,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 22:00:08 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-942190ddb7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
-      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
       "hatena_count": 0
     },
     {
@@ -6915,34 +6943,6 @@
       ],
       "date": "Sun, 29 Nov 2026 22:20:36 GMT",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-5b9b89dc1b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
-      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 15:00:08 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-5c415056fa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新卒データエンジニア向けのおすすめ書籍など",
-      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
-      "hatena_count": 0
     },
     {
       "id": "techracho-ee4018c786",
