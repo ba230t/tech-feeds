@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:17:30.386019+00:00",
+  "updated_at": "2026-12-01T01:05:35.689478+00:00",
   "count": 500,
   "items": [
     {
@@ -6666,6 +6666,20 @@
       "hatena_count": 38
     },
     {
+      "id": "zenn-c73b8d8718",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+      "url": "https://zenn.dev/bishi/articles/20261130a_article",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 11:32:27 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6736,32 +6750,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca82c5559f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FAX・印刷前の誤字脱字チェックを 14 の LLM で比べたら、文脈の誤りまで拾えたのは Gemini 4 Neon だけだった",
-      "url": "https://zenn.dev/toridelaw/articles/4f584b0d7577ba",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 03:26:03 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 126,
+      "score": 127,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 126
+      "hatena_count": 127
     },
     {
       "id": "zenn-41e6a7c062",
@@ -6806,18 +6806,46 @@
       "hatena_count": 13
     },
     {
+      "id": "zenn-b9d6b1e8c5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "何も起きなければ何もしない GUI ライブラリを、純 Go で作った",
+      "url": "https://zenn.dev/bankai_tensei/articles/9843d21a087544",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-995fb77cee",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Aurora Serverless v2 の起動条件と停止条件をちゃんと確認しようと思った話",
+      "url": "https://zenn.dev/ncdc/articles/4d8ab113af5ff8",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 00:15:55 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-1fb53e9232",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 22,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 22
+      "hatena_count": 26
     },
     {
       "id": "zenn-6d3e164de6",
@@ -6832,20 +6860,6 @@
       ],
       "date": "Sun, 29 Nov 2026 23:49:49 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-cf2cad4761",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
-      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:31:55 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-2e9efd4504",
@@ -6909,13 +6923,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 33,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 33
+      "hatena_count": 34
     },
     {
       "id": "zenn-03d5fde64a",
@@ -6932,25 +6946,11 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-530e5cff7a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ルールを増やすな、検証を自動化しろ",
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 481,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 481
-    },
-    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 3,
+      "score": 4,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6958,7 +6958,7 @@
         "日本語"
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "techracho-b051f66e09",
