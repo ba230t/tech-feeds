@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:07:21.693525+00:00",
+  "updated_at": "2026-12-01T11:36:57.831346+00:00",
   "count": 500,
   "items": [
     {
@@ -6707,6 +6707,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-f0909c312c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「ローカルで再現しません」の前に疑うこと ── QAが実際に踏んだ“環境の差”5選",
+      "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-009",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-288bff147a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6733,20 +6747,6 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-5c5504232e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ssh 先の Claude Code に手元のマイクで音声入力する話",
-      "url": "https://zenn.dev/daiius/articles/micmux-ssh-microphone-forwarding",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 22:30:05 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-1936d55cdd",
@@ -6796,13 +6796,13 @@
       "sub_source": "Zenn",
       "title": "アウトプットをアウトカムに昇華させる覚悟",
       "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 10:45:47 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-4bce93d4cf",
@@ -6838,13 +6838,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 11,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 11
+      "hatena_count": 14
     },
     {
       "id": "zenn-2b73fb75d8",
@@ -6875,32 +6875,18 @@
       "hatena_count": 134
     },
     {
-      "id": "zenn-4454812441",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI 時代のオンボーディング",
-      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 13
-    },
-    {
       "id": "zenn-1fb53e9232",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 56,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 56
+      "hatena_count": 57
     },
     {
       "id": "zenn-2e9efd4504",
@@ -6929,6 +6915,20 @@
       ],
       "date": "Sun, 29 Nov 2026 15:00:08 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-5c415056fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新卒データエンジニア向けのおすすめ書籍など",
+      "url": "https://zenn.dev/dmmdata/articles/data-engineer-recommended-books-roadmap",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 06:33:13 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-4477daeed6",
