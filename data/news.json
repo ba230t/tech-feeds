@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T08:42:27.110207+00:00",
+  "updated_at": "2026-12-01T09:08:07.479525+00:00",
   "count": 500,
   "items": [
     {
@@ -4072,7 +4072,7 @@
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261119.html",
-      "score": 14,
+      "score": 15,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -4080,14 +4080,14 @@
       ],
       "severity": "medium",
       "date": "2026-11-19T00:00:00+09:00",
-      "hatena_count": 14
+      "hatena_count": 15
     },
     {
       "id": "ipa-7afa9de38c",
       "source": "ipa",
       "title": "NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261119.html",
-      "score": 56,
+      "score": 57,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -4095,7 +4095,7 @@
       ],
       "severity": "medium",
       "date": "2026-11-19T00:00:00+09:00",
-      "hatena_count": 56
+      "hatena_count": 57
     },
     {
       "id": "qiita-2f4a7defd4",
@@ -6665,6 +6665,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-e5bc39df6e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
+      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-75499dab23",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6676,20 +6690,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-6643f358d9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "SendGrid Event Webhook で 届かなかったメールを拾う",
-      "url": "https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 01:00:07 GMT",
       "hatena_count": 0
     },
     {
@@ -6777,6 +6777,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-c73b8d8718",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
+      "url": "https://zenn.dev/bishi/articles/20261130a_article",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 11:32:27 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-d7ee5d4c2c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6838,13 +6852,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 133,
+      "score": 134,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 133
+      "hatena_count": 134
     },
     {
       "id": "zenn-4454812441",
@@ -6866,13 +6880,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 53,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 53
+      "hatena_count": 54
     },
     {
       "id": "zenn-2e9efd4504",
@@ -6915,20 +6929,6 @@
       ],
       "date": "Sun, 29 Nov 2026 06:33:13 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-b10e00f896",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
-      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-4477daeed6",
