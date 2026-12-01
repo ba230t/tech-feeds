@@ -1,12 +1,11 @@
 {
   "month": "2026-11",
-  "total_articles": 483,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (4件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n4. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n**技術トレンド (2件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. 作って学ぶ Void のしくみ",
+  "total_articles": 453,
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (8件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた\n\n**技術トレンド (1件)**\n\n1. 今話題のMuseってなに？どんなことができる？※この記事はMuseが書いて自動で投稿しています",
   "source_counts": {
-    "sns": 418,
+    "sns": 398,
     "jpcert": 48,
-    "ipa": 7,
-    "techracho": 10
+    "ipa": 7
   },
   "severity_counts": {
     "info": 46,
@@ -15,34 +14,6 @@
     "critical": 2
   },
   "top_articles": [
-    {
-      "id": "zenn-530e5cff7a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ルールを増やすな、検証を自動化しろ",
-      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
-      "score": 481,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 10:49:29 GMT",
-      "hatena_count": 481
-    },
-    {
-      "id": "zenn-14d964e9a1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
-      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 125,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 125
-    },
     {
       "id": "ipa-7afa9de38c",
       "source": "ipa",
@@ -57,50 +28,6 @@
       "severity": "medium",
       "date": "2026-11-19T00:00:00+09:00",
       "hatena_count": 56
-    },
-    {
-      "id": "techracho-10e1220cbf",
-      "source": "techracho",
-      "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_24/161424",
-      "score": 47,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 24 Nov 2026 08:30:04 +0000",
-      "hatena_count": 47
-    },
-    {
-      "id": "techracho-4b67c39e4f",
-      "source": "techracho",
-      "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_12/161307",
-      "score": 33,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 12 Nov 2026 08:30:57 +0000",
-      "hatena_count": 33
-    },
-    {
-      "id": "zenn-4477daeed6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
-      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 32
     },
     {
       "id": "ipa-3630a63272",
@@ -148,34 +75,6 @@
       "hatena_count": 14
     },
     {
-      "id": "zenn-1fb53e9232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 14
-    },
-    {
-      "id": "zenn-4454812441",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI 時代のオンボーディング",
-      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
-      "hatena_count": 13
-    },
-    {
       "id": "jpcert-30cd0d7475",
       "source": "jpcert",
       "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
@@ -189,93 +88,6 @@
       "severity": "high",
       "date": "2026-11-20T13:40+09:00",
       "hatena_count": 12
-    },
-    {
-      "id": "techracho-1b08ae4a11",
-      "source": "techracho",
-      "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
-      "score": 5,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 25 Nov 2026 08:30:22 +0000",
-      "hatena_count": 5
-    },
-    {
-      "id": "zenn-2e9efd4504",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ITエンジニア採用広報入門",
-      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "techracho-ee4018c786",
-      "source": "techracho",
-      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 3,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 3
-    },
-    {
-      "id": "techracho-511973acbf",
-      "source": "techracho",
-      "title": "RubyistがGoに挑む: ポケモンAPIクライアントを書いてみた（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_10/159573",
-      "score": 3,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 10 Nov 2026 08:30:16 +0000",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-8638854129",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
-      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-cf2cad4761",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
-      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:31:55 GMT",
-      "hatena_count": 2
     },
     {
       "id": "ipa-af5a912847",
@@ -306,6 +118,192 @@
       "severity": "medium",
       "date": "2026-11-20T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-9b64da4059",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤",
+      "url": "https://qiita.com/tomokoro/items/64a762de9e5bdf3e8f00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-19T10:43:56+09:00",
+      "severity": "high",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-bad496ddd8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "今話題のMuseってなに？どんなことができる？※この記事はMuseが書いて自動で投稿しています",
+      "url": "https://qiita.com/inoyu-qiita/items/05f9c10adc1a398d6ff5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-18T17:13:37+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f4c5c8e0a1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた",
+      "url": "https://qiita.com/Oyu3m/items/8efff0925c0994dda6ee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-17T22:52:59+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-c2a965d741",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "部下がClaudeっぽいスライドしか出してこなくてウンザリしてる上司はこれを使わせなさい",
+      "url": "https://qiita.com/nuco_d/items/b279477cbcdbe5921abd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-17T09:58:19+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f141bfba0d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "今週中に対応すべき脆弱性 6 つ。Outlook・Chrome・Edge・VPN 機器は悪用あり、iPhone・Mac・SonicWall は今週が期限（11/16〜11/22）",
+      "url": "https://qiita.com/songchong/items/75bf50a67ca5370ec6bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-16T03:58:36+09:00",
+      "severity": "high",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-9992abfba6",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claude Fable 5.2はOpusの単価2倍、でも1タスクは約半額!? Mythos5.2との違いと使いどころ",
+      "url": "https://qiita.com/ryosuke_ohori/items/17995524b433cf04fd55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-13T13:26:32+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "jpcert-b24da38fa6",
+      "source": "jpcert",
+      "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260035.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-11-11T11:20+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-0714b93f2d",
+      "source": "ipa",
+      "title": "Microsoft 製品の脆弱性対策について(2026年11月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1111-ms.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-11-11T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-c3c510b887",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "コミュニティを盛り上げたいなら「光るオタク」を見つけよう",
+      "url": "https://qiita.com/ponponmikankan/items/69067913ab37ce11bbf8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T00:00:36+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3fd0b7a105",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "このご時世だから知りたいパスキー入門 -鍵をなくしたらどうするの？-",
+      "url": "https://qiita.com/n_s_d/items/9379955c5ff0473d32d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T17:38:26+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-82d0b98ce9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI は敵か、味方か？【特集】AI 時代の情報セキュリティ — 悪用された AI の攻撃を、味方の AI で守る",
+      "url": "https://qiita.com/songchong/items/60ed7d9056db1c433556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T17:05:08+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-040cfc335f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "社内ポータルで生じる「探しづらさ」は、見た目の改善や検索機能だけでは解決しない―IA（情報アーキテクチャ）で紐解く設計アプローチ",
+      "url": "https://qiita.com/RisaMoriya/items/d85a1345abe5a035cddf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T15:30:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-95968277c8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「AIが暗号を破った」と聞いたら：CIRGをめぐる経緯と発表を読むための確認項目",
+      "url": "https://qiita.com/satokan3/items/01d94979529bd4806ba0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-11-30T15:17:02+09:00",
+      "hatena_count": 0
     }
   ],
   "security_highlights": [

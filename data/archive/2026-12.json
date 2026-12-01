@@ -1,0 +1,298 @@
+{
+  "month": "2026-12",
+  "total_articles": 30,
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AI 時代のオンボーディング\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (4件)**\n\n1. ルールを増やすな、検証を自動化しろ\n\n2. 作って学ぶ Void のしくみ\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n4. ITエンジニア採用広報入門",
+  "source_counts": {
+    "sns": 20,
+    "techracho": 10
+  },
+  "severity_counts": {},
+  "top_articles": [
+    {
+      "id": "zenn-530e5cff7a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "score": 481,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 10:49:29 GMT",
+      "hatena_count": 481
+    },
+    {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 126,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 126
+    },
+    {
+      "id": "techracho-10e1220cbf",
+      "source": "techracho",
+      "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_24/161424",
+      "score": 47,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Tue, 24 Nov 2026 08:30:04 +0000",
+      "hatena_count": 47
+    },
+    {
+      "id": "zenn-4477daeed6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "score": 33,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 12:38:14 GMT",
+      "hatena_count": 33
+    },
+    {
+      "id": "techracho-4b67c39e4f",
+      "source": "techracho",
+      "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_12/161307",
+      "score": 33,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 12 Nov 2026 08:30:57 +0000",
+      "hatena_count": 33
+    },
+    {
+      "id": "zenn-1fb53e9232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "score": 22,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "hatena_count": 22
+    },
+    {
+      "id": "zenn-4454812441",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のオンボーディング",
+      "url": "https://zenn.dev/dress_code/articles/c2daa990d4a52f",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:00:07 GMT",
+      "hatena_count": 13
+    },
+    {
+      "id": "techracho-1b08ae4a11",
+      "source": "techracho",
+      "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
+      "score": 5,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 25 Nov 2026 08:30:22 +0000",
+      "hatena_count": 5
+    },
+    {
+      "id": "zenn-2e9efd4504",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ITエンジニア採用広報入門",
+      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "techracho-ee4018c786",
+      "source": "techracho",
+      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
+      "score": 3,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
+      "hatena_count": 3
+    },
+    {
+      "id": "techracho-511973acbf",
+      "source": "techracho",
+      "title": "RubyistがGoに挑む: ポケモンAPIクライアントを書いてみた（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_10/159573",
+      "score": 3,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Tue, 10 Nov 2026 08:30:16 +0000",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-8638854129",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
+      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-52f021eabc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-cf2cad4761",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ソフトウェアファクトリのオーケストレーター、taisanを公開した",
+      "url": "https://zenn.dev/shimpeiws/articles/ef7a2c8d910b46",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 22:31:55 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-5b9b89dc1b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Data を使ってリソース管理ダッシュボードを作成してみた",
+      "url": "https://zenn.dev/sonicmoov/articles/d9e6e71eabbf2a",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 15:00:08 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-4bce93d4cf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-fe33c00140",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "はじめて LLM の API を本番の機能に組み込んだときの覚え書き ― 個人情報と運用",
+      "url": "https://zenn.dev/nextbeat/articles/6c41f470a0bfc5",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 01:41:52 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-6d3e164de6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "プログラミングという思考の外化の技法",
+      "url": "https://zenn.dev/nobkz/articles/4d939e006d49c2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:49:49 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-b10e00f896",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-03d5fde64a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "図解でわかるOpenShift入門",
+      "url": "https://zenn.dev/gachigachi/books/openshift-visual-guide",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 28 Nov 2026 11:24:17 GMT",
+      "hatena_count": 1
+    }
+  ],
+  "security_highlights": []
+}
