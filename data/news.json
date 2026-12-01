@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:08:07.479525+00:00",
+  "updated_at": "2026-12-01T09:39:54.129827+00:00",
   "count": 500,
   "items": [
     {
@@ -205,13 +205,13 @@
       "sub_source": "Qiita",
       "title": "2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
       "url": "https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-01T01:59:11+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-c3c510b887",
@@ -232,7 +232,7 @@
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
-      "score": 0,
+      "score": 1,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -240,7 +240,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-01T00:00:00+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-2ea2d3af2a",
@@ -2580,7 +2580,7 @@
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html",
-      "score": 1,
+      "score": 2,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -2588,7 +2588,7 @@
       ],
       "severity": "medium",
       "date": "2026-11-24T00:00:00+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "qiita-332dd81138",
@@ -3748,7 +3748,7 @@
       "source": "ipa",
       "title": "PHPの脆弱性対策について（2026年11月）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
-      "score": 1,
+      "score": 2,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -3756,7 +3756,7 @@
       ],
       "severity": "medium",
       "date": "2026-11-20T00:00:00+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "qiita-cc9bdc296c",
@@ -6665,20 +6665,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e5bc39df6e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
-      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-75499dab23",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6690,6 +6676,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 03:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-6643f358d9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SendGrid Event Webhook で 届かなかったメールを拾う",
+      "url": "https://zenn.dev/porters_tech/articles/c0c9ff0c92eecd",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:07 GMT",
       "hatena_count": 0
     },
     {
@@ -6774,20 +6774,6 @@
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 15:00:08 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c73b8d8718",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ESP32のFreeRTOSを使いこなすための小さなタスクフレームワークを公開しました",
-      "url": "https://zenn.dev/bishi/articles/20261130a_article",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 11:32:27 GMT",
       "hatena_count": 0
     },
     {
@@ -6931,18 +6917,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-b10e00f896",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-4477daeed6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "techracho-ee4018c786",

@@ -1,7 +1,7 @@
 {
   "month": "2026-11",
   "total_articles": 452,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (8件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. AIっぽい日本語を直すスキル yomiyasu-mini を Microsoft Copilot の色々なところで使ってみた\n\n**技術トレンド (1件)**\n\n1. 今話題のMuseってなに？どんなことができる？※この記事はMuseが書いて自動で投稿しています",
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (9件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n9. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. 2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
   "source_counts": {
     "sns": 396,
     "ipa": 8,
@@ -94,7 +94,7 @@
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261124.html",
-      "score": 1,
+      "score": 2,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -102,14 +102,14 @@
       ],
       "severity": "medium",
       "date": "2026-11-24T00:00:00+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "ipa-f9b4febdfb",
       "source": "ipa",
       "title": "PHPの脆弱性対策について（2026年11月）",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261120.html",
-      "score": 1,
+      "score": 2,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -117,6 +117,35 @@
       ],
       "severity": "medium",
       "date": "2026-11-20T00:00:00+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "qiita-2a2200caab",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
+      "url": "https://qiita.com/sapi_kawahara/items/5651b6499ca494ae9145?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T01:59:11+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-176dbc741a",
+      "source": "ipa",
+      "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261201-jvn.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-01T00:00:00+09:00",
       "hatena_count": 1
     },
     {
@@ -275,34 +304,6 @@
         "Qiita"
       ],
       "date": "2026-12-01T07:09:38+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-f7d10a1246",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで",
-      "url": "https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:11+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c087eac629",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "CLAUDE.md は「令和の Excel マクロ」だった",
-      "url": "https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:03+09:00",
       "hatena_count": 0
     }
   ],

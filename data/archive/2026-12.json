@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
       "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 28 Nov 2026 12:38:14 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -255,6 +255,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-b10e00f896",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kiroと Lambda MicroVMs で Software Factory を作る（準備編）：AWSへのデプロイ",
+      "url": "https://zenn.dev/aws_japan/articles/kiro-factory-manual-aws-setup",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 01:20:16 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "techracho-b051f66e09",
       "source": "techracho",
       "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 19 Nov 2026 01:18:15 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-7d9e7aecae",
-      "source": "techracho",
-      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ],
