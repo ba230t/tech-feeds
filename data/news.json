@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T16:07:46.449171+00:00",
+  "updated_at": "2026-12-02T16:40:26.442736+00:00",
   "count": 500,
   "items": [
     {
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 41,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 41
+      "hatena_count": 43
     },
     {
       "id": "zenn-ddc543166d",
@@ -6746,20 +6746,6 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-0ec5215714",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
-      "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 15:00:08 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-99de004376",
@@ -6860,6 +6846,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-288bff147a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6888,18 +6888,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-4bce93d4cf",
+      "id": "zenn-d7ee5d4c2c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
+      "title": "アウトプットをアウトカムに昇華させる覚悟",
+      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
+      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-52f021eabc",
