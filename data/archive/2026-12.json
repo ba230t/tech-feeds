@@ -118,13 +118,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 5,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 5
+      "hatena_count": 6
     },
     {
       "id": "zenn-2e9efd4504",
@@ -214,20 +214,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-213e44107e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
-      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-8fadeb0a71",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,6 +253,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-288bff147a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
       "hatena_count": 1
     },
     {
