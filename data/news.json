@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T05:40:11.128678+00:00",
+  "updated_at": "2026-12-02T06:11:10.382289+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,48 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-b2aebeeb17",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
+      "url": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-ac335aec53",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "score": 14,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
+      "hatena_count": 14
+    },
+    {
+      "id": "zenn-ddc543166d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 22:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-26a1c4aee3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6706,6 +6748,34 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-6e5ced9982",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SKILL.md の肥大化に効く Knowledge Studio 紹介 / 社内ナレッジとデータ基盤をスマートに接続するには",
+      "url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-skills-consolidation",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 08:01:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-82aa6f92b5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CKAを受験して合格しました【2025年改訂後カリキュラム対応】",
+      "url": "https://zenn.dev/takarin/articles/cka-exam-experience",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 06:34:17 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6720,60 +6790,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-8fadeb0a71",
+      "id": "zenn-3ac34018a9",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "エージェントサンドボックスに弾力性を与える2026",
-      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-51b236181b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIが書く前提で、開発プロセスとレビューを学び直した ― 新規事業、ゼロから1年の実録",
-      "url": "https://zenn.dev/atamaplus/articles/2026-11-26-architecture-conference",
+      "title": "2027年、AI をどう捉えるか",
+      "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 04:12:06 GMT",
+      "date": "Tue, 01 Dec 2026 05:57:52 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-5978c27860",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した",
-      "url": "https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 04:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-213e44107e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
-      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-e5bc39df6e",
@@ -6788,34 +6816,6 @@
       ],
       "date": "Tue, 01 Dec 2026 03:00:06 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-75499dab23",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Web 標準動向 2026年11月版",
-      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-09b1c98e90",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デザインシステムで試したスペック駆動開発：ReactとVueで同じ仕様をどう守るか",
-      "url": "https://zenn.dev/softbank/articles/2858269c0377a2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 02:03:42 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-5c0cbc0c71",
