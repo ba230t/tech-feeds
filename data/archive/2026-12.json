@@ -75,13 +75,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 37,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 37
+      "hatena_count": 41
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -104,13 +104,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "zenn-52f021eabc",
@@ -118,13 +118,13 @@
       "sub_source": "Zenn",
       "title": "エージェントと画面の間に AG-UI を推す理由",
       "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -213,6 +213,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-09089bad42",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-99de004376",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:07 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-26a1c4aee3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,36 +295,6 @@
         "日本語"
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-b051f66e09",
-      "source": "techracho",
-      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-6ad2ba5da6",
-      "source": "techracho",
-      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
       "hatena_count": 1
     }
   ],
