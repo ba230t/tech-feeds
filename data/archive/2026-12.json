@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 49,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (6件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話\n\n5. ITエンジニア採用広報入門\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (6件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話\n\n4. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n5. ITエンジニア採用広報入門\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 16,
     "sns": 23,
@@ -99,6 +99,20 @@
       "hatena_count": 15
     },
     {
+      "id": "zenn-2b73fb75d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 9
+    },
+    {
       "id": "zenn-8638854129",
       "source": "sns",
       "sub_source": "Zenn",
@@ -111,20 +125,6 @@
       ],
       "date": "Mon, 30 Nov 2026 09:39:43 GMT",
       "hatena_count": 7
-    },
-    {
-      "id": "zenn-2b73fb75d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 6
     },
     {
       "id": "zenn-2e9efd4504",
@@ -214,20 +214,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-213e44107e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
-      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
@@ -281,6 +267,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-288bff147a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
       "hatena_count": 1
     },
     {
