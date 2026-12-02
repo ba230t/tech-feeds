@@ -1,17 +1,17 @@
 {
   "month": "2026-11",
-  "total_articles": 451,
+  "total_articles": 436,
   "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (9件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n7. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n8. PHPの脆弱性対策について（2026年11月）\n\n9. 【自動修復AI】脆弱性を自動検知・修正する「CodeMender」とAIエージェント時代のセキュリティ基盤\n\n**AI・機械学習動向 (1件)**\n\n1. 2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
   "source_counts": {
-    "sns": 395,
+    "sns": 380,
     "ipa": 8,
     "jpcert": 48
   },
   "severity_counts": {
     "medium": 8,
     "info": 46,
-    "high": 10,
-    "critical": 2
+    "high": 9,
+    "critical": 1
   },
   "top_articles": [
     {
@@ -441,36 +441,6 @@
       ],
       "date": "2026-11-15T17:20:40+09:00",
       "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0124ab1918",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "CRA報告対応② Dependency-Trackで脆弱性の検知を自動化する(Pleasanter連携)",
-      "url": "https://qiita.com/yyoshida15/items/4ea6a0752ff2ba942dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-13T09:22:46+09:00",
-      "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-f8589758a6",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI 診断で出た緊急・高21件中6件は OWASP ASVS の1項目だった。せめて L1 は要件に入れたい話（2026年版）",
-      "url": "https://qiita.com/ntaka329/items/012ad27328ecaae1c469?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-12T18:34:55+09:00",
-      "severity": "critical",
       "hatena_count": 0
     },
     {
