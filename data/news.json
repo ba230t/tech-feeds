@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T07:42:04.660630+00:00",
+  "updated_at": "2026-12-02T08:08:51.479887+00:00",
   "count": 500,
   "items": [
     {
@@ -6692,34 +6692,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ac335aec53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 20,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 20
-    },
-    {
-      "id": "zenn-ddc543166d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "zenn-26a1c4aee3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6762,20 +6734,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-82aa6f92b5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CKAを受験して合格しました【2025年改訂後カリキュラム対応】",
-      "url": "https://zenn.dev/takarin/articles/cka-exam-experience",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 06:34:17 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6790,17 +6748,59 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-3ac34018a9",
+      "id": "zenn-62e760b248",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "2027年、AI をどう捉えるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
+      "title": "3D Gaussian Splatting の学習アルゴリズムを理解する",
+      "url": "https://zenn.dev/abist_inno/articles/f37b3e90678e05",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 05:57:52 GMT",
+      "date": "Tue, 01 Dec 2026 04:44:01 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-8fadeb0a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントサンドボックスに弾力性を与える2026",
+      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-51b236181b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIが書く前提で、開発プロセスとレビューを学び直した ― 新規事業、ゼロから1年の実録",
+      "url": "https://zenn.dev/atamaplus/articles/2026-11-26-architecture-conference",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:12:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-5978c27860",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AndroidアプリのネイティブE2Eテスト自動化ツールの実行基盤をGitHub Actions上に構築した",
+      "url": "https://zenn.dev/wn_engineering/articles/introducing-android-e2e-test-to-android-apps",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6907,13 +6907,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "zenn-14d964e9a1",
