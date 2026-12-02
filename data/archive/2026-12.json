@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 64,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n4. ITエンジニア採用広報入門\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 38,
     "jpcert": 16,
@@ -61,13 +61,27 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
+    },
+    {
+      "id": "zenn-ac335aec53",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
+      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
+      "score": 33,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
+      "hatena_count": 33
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -83,20 +97,6 @@
       ],
       "date": "Thu, 12 Nov 2026 08:30:57 +0000",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-ac335aec53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 31
     },
     {
       "id": "zenn-52f021eabc",

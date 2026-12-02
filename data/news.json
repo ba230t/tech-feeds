@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:38:58.312336+00:00",
+  "updated_at": "2026-12-02T11:07:34.123304+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 31,
+      "score": 33,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 31
+      "hatena_count": 33
     },
     {
       "id": "zenn-ddc543166d",
@@ -6837,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "zenn-942190ddb7",
