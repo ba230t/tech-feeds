@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T13:07:08.694072+00:00",
+  "updated_at": "2026-12-02T13:38:44.744140+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-09089bad42",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6711,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "zenn-ddc543166d",
@@ -6776,20 +6790,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-6e5ced9982",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "SKILL.md の肥大化に効く Knowledge Studio 紹介 / 社内ナレッジとデータ基盤をスマートに接続するには",
-      "url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-skills-consolidation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 08:01:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6818,6 +6818,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-75499dab23",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Web 標準動向 2026年11月版",
+      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202611",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-5c0cbc0c71",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6829,6 +6843,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-288bff147a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
+      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
       "hatena_count": 1
     },
     {
@@ -6874,34 +6902,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-4bce93d4cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-8638854129",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています",
-      "url": "https://zenn.dev/layerx/articles/20261126-haro-clm-automation",
-      "score": 7,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 09:39:43 GMT",
-      "hatena_count": 7
-    },
-    {
       "id": "zenn-52f021eabc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6914,6 +6914,20 @@
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 15
+    },
+    {
+      "id": "zenn-2b73fb75d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 28,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 28
     },
     {
       "id": "zenn-14d964e9a1",
@@ -6942,20 +6956,6 @@
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
       "hatena_count": 59
-    },
-    {
-      "id": "zenn-2e9efd4504",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ITエンジニア採用広報入門",
-      "url": "https://zenn.dev/tbpgr/books/5c603f123db36d",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 22:20:36 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-35cef3b03b",
