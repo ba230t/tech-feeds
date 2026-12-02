@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T19:05:40.769003+00:00",
+  "updated_at": "2026-12-02T19:36:35.519380+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,20 +6678,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-9a2ba7a5a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ",
-      "url": "https://zenn.dev/bitkey_dev/articles/14e14a3f223874",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 01:00:10 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-982efb702f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6734,20 +6720,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-bc55762232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-ac335aec53",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6774,6 +6746,20 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-0ec5215714",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
+      "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:08 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-99de004376",
@@ -6886,6 +6872,20 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 46
+    },
+    {
+      "id": "zenn-942190ddb7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-4bce93d4cf",
