@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 49,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n**技術トレンド (5件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話\n\n4. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n5. ITエンジニア採用広報入門",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (6件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話\n\n3. エージェントと画面の間に AG-UI を推す理由\n\n4. Background Agentのharoです。朝会やリリースノートなど色々任されて、言われるたびに賢くなっています\n\n5. ITエンジニア採用広報入門\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 16,
     "sns": 23,
@@ -85,6 +85,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-2b73fb75d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 19,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 19
+    },
+    {
       "id": "zenn-52f021eabc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -97,34 +111,6 @@
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 15
-    },
-    {
-      "id": "zenn-ac335aec53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 14
-    },
-    {
-      "id": "zenn-2b73fb75d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 13
     },
     {
       "id": "zenn-8638854129",
@@ -214,20 +200,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-ddc543166d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -239,6 +211,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-e5bc39df6e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
+      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:00:06 GMT",
       "hatena_count": 2
     },
     {
@@ -284,17 +270,31 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e5bc39df6e",
+      "id": "zenn-8fadeb0a71",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
-      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
+      "title": "エージェントサンドボックスに弾力性を与える2026",
+      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 03:00:06 GMT",
+      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 1
     }
   ],
