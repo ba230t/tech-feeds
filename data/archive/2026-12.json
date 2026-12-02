@@ -185,6 +185,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-99de004376",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-e5bc39df6e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -239,20 +253,6 @@
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 00:30:05 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-99de004376",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "無料のCloudflareでMinecraftサーバーを動かす",
-      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
     },
     {
