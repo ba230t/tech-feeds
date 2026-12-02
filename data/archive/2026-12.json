@@ -61,13 +61,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 41,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 41
+      "hatena_count": 42
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -214,6 +214,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-213e44107e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
+      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-8fadeb0a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントサンドボックスに弾力性を与える2026",
+      "url": "https://zenn.dev/aishift/articles/68d54381a86d21",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 04:20:09 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-e5bc39df6e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -239,20 +267,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-288bff147a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
-      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
       "hatena_count": 1
     },
     {
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-6ad2ba5da6",
-      "source": "techracho",
-      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
       "hatena_count": 1
     }
   ],
