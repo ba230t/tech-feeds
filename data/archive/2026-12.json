@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "作って学ぶ Void のしくみ",
       "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 57,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 57
+      "hatena_count": 58
     },
     {
       "id": "techracho-10e1220cbf",
@@ -214,6 +214,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-213e44107e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
+      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,20 +281,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-288bff147a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
-      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
       "hatena_count": 1
     },
     {
