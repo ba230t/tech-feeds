@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T10:07:27.312936+00:00",
+  "updated_at": "2026-12-02T10:38:58.312336+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-ddc543166d",
