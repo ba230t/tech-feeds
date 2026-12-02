@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:41:05.915644+00:00",
+  "updated_at": "2026-12-02T15:06:14.115597+00:00",
   "count": 500,
   "items": [
     {
@@ -6748,6 +6748,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-0ec5215714",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
+      "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:08 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-99de004376",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6846,32 +6860,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-288bff147a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
-      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 45,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 45
+      "hatena_count": 46
     },
     {
       "id": "zenn-942190ddb7",
@@ -6888,18 +6888,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-d7ee5d4c2c",
+      "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "アウトプットをアウトカムに昇華させる覚悟",
-      "url": "https://zenn.dev/kubell/articles/9d10af80187fd4",
-      "score": 4,
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 10:45:47 GMT",
-      "hatena_count": 4
+      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-52f021eabc",
@@ -6921,13 +6921,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 29,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 29
+      "hatena_count": 30
     },
     {
       "id": "zenn-14d964e9a1",
