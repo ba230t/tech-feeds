@@ -213,6 +213,21 @@
       "hatena_count": 2
     },
     {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-09089bad42",
       "source": "sns",
       "sub_source": "Zenn",
@@ -224,6 +239,20 @@
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 00:30:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-0ec5215714",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
+      "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:08 GMT",
       "hatena_count": 1
     },
     {
@@ -266,36 +295,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-b051f66e09",
-      "source": "techracho",
-      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
       "hatena_count": 1
     }
   ],
