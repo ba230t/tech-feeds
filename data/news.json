@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T09:41:48.844839+00:00",
+  "updated_at": "2026-12-02T10:07:27.312936+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-09089bad42",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b2aebeeb17",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6697,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 26,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 26
+      "hatena_count": 30
     },
     {
       "id": "zenn-ddc543166d",
@@ -6718,6 +6732,20 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-99de004376",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-26a1c4aee3",
@@ -6762,20 +6790,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-82aa6f92b5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CKAを受験して合格しました【2025年改訂後カリキュラム対応】",
-      "url": "https://zenn.dev/takarin/articles/cka-exam-experience",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 06:34:17 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6788,20 +6802,6 @@
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-3ac34018a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年、AI をどう捉えるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 05:57:52 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-e5bc39df6e",
@@ -6844,6 +6844,20 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 44
+    },
+    {
+      "id": "zenn-942190ddb7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d7ee5d4c2c",
@@ -6902,32 +6916,18 @@
       "hatena_count": 15
     },
     {
-      "id": "zenn-2b73fb75d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 21
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 138,
+      "score": 139,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 138
+      "hatena_count": 139
     },
     {
       "id": "zenn-1fb53e9232",
