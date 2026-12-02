@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-02T20:07:54.977986+00:00",
+  "updated_at": "2026-12-02T20:37:43.454617+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-3e6b75a5e7",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "統合ブラウザと Browser Use の使い分け、結局どっち？（VS Code 1.147）",
+      "url": "https://qiita.com/shahin0809/items/a6ee5cabc6ada68d7649?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-02T18:38:27+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-6bc829edbe",
       "source": "sns",
@@ -14,6 +28,20 @@
         "Qiita"
       ],
       "date": "2026-12-02T13:45:29+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-914ace715c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2周年を迎えた MCP の現在地：Skills・Elicitation・Tasks を動かして確かめた",
+      "url": "https://qiita.com/Syoitu/items/a8e162345511633f45a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-02T12:22:29+09:00",
       "hatena_count": 0
     },
     {
@@ -323,6 +351,20 @@
         "Qiita"
       ],
       "date": "2026-12-02T07:05:59+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a0948f0fd7",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "StackChanに𝕏のDMが届いたことを教えてもらいたい！",
+      "url": "https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-02T07:05:36+09:00",
       "hatena_count": 0
     },
     {
@@ -6366,48 +6408,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-2ae82ba562",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Claude Codeを並列で回すとsettings.jsonが壊れる問題を、mkdirロックとアトミック書き込みで止める",
-      "url": "https://qiita.com/joinclass/items/8c40b05a48487aa588c0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-14T08:30:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-57e514c867",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ハーネスは「普通の人」にも関係してきた: Muse、DeepSeek Harness、Databricks Genie ZeroOps から考える",
-      "url": "https://qiita.com/taka_yayoi/items/898b2fb743cf829dad0d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-14T07:36:09+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b63138f35c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "社畜2年目で意識していること",
-      "url": "https://qiita.com/TumoTumo/items/68cc6c02cc702f322f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-14T03:03:46+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-b24da38fa6",
       "source": "jpcert",
       "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
@@ -6753,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 45,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 45
+      "hatena_count": 46
     },
     {
       "id": "zenn-ddc543166d",
