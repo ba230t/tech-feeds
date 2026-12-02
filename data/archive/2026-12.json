@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 139,
+      "score": 138,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 139
+      "hatena_count": 138
     },
     {
       "id": "zenn-1fb53e9232",
@@ -104,13 +104,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
       "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-8638854129",
@@ -214,6 +214,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-213e44107e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KDD Cup 2026優勝解法から学ぶHarness Engineering",
+      "url": "https://zenn.dev/mkj/articles/34588a38d591ee",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 03:04:12 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-4bce93d4cf",
       "source": "sns",
       "sub_source": "Zenn",
@@ -226,6 +240,20 @@
       ],
       "date": "Mon, 30 Nov 2026 10:33:14 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-26a1c4aee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+      "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:06 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-8fadeb0a71",
@@ -267,35 +295,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-288bff147a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "OSS貢献はプルリクだけじゃない！1ヶ月でOpenTelemetryのTriagerになるまで",
-      "url": "https://zenn.dev/satoshikamiyama/articles/otel-advent-calendar-2026",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 00:00:23 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-b051f66e09",
-      "source": "techracho",
-      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
       "hatena_count": 1
     }
   ],
