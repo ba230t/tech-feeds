@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T19:34:25.031968+00:00",
+  "updated_at": "2026-12-03T20:07:02.581363+00:00",
   "count": 500,
   "items": [
     {
@@ -6790,6 +6790,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-715db8ac59",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け",
+      "url": "https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 03:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-982efb702f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6872,20 +6886,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2993319a31",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-0fc072f0fb",
