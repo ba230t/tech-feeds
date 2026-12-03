@@ -1,15 +1,15 @@
 {
   "month": "2026-12",
-  "total_articles": 67,
+  "total_articles": 87,
   "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n8. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n**技術トレンド (2件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
-    "sns": 41,
+    "sns": 61,
     "jpcert": 16,
     "techracho": 10
   },
   "severity_counts": {
-    "info": 15,
-    "high": 1
+    "high": 2,
+    "info": 15
   },
   "top_articles": [
     {
@@ -301,6 +301,21 @@
     }
   ],
   "security_highlights": [
+    {
+      "id": "qiita-d0354dd27a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
+      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-03T17:31:57+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-801eab789d",
       "source": "jpcert",
