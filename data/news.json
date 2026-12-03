@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T02:43:58.893439+00:00",
+  "updated_at": "2026-12-03T03:08:28.055157+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,34 +6678,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-b9c9f41bb1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
-      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-fe16114232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Orca使ってないやつおるか？",
-      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 03:20:45 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-9a2ba7a5a9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6717,6 +6689,20 @@
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 01:00:10 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
       "hatena_count": 1
     },
     {
@@ -6748,18 +6734,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-ac335aec53",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 50,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 50
+      "hatena_count": 51
     },
     {
       "id": "zenn-ddc543166d",
@@ -6823,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
       "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-3ac34018a9",
@@ -6893,27 +6893,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 47
-    },
-    {
-      "id": "zenn-4bce93d4cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
+      "hatena_count": 48
     },
     {
       "id": "zenn-52f021eabc",
@@ -6928,6 +6914,20 @@
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 16
+    },
+    {
+      "id": "zenn-2b73fb75d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
+      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
+      "score": 33,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
+      "hatena_count": 33
     },
     {
       "id": "zenn-14d964e9a1",
