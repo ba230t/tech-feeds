@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T09:07:41.911690+00:00",
+  "updated_at": "2026-12-03T09:40:38.858647+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,48 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-753cb8b98b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "pnpm + Renovate で役割を分けて、依存パッケージを守るモノレポ運用",
+      "url": "https://zenn.dev/reality_tech/articles/pnpm-renovate-202612",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c2ef7141a9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
+      "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-d6c08c5f78",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントに docs と ADR を渡したときの規約違反の比較",
+      "url": "https://zenn.dev/edash_tech_blog/articles/c3081d65f597ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-45e1f00d49",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6690,34 +6732,6 @@
       ],
       "date": "Wed, 02 Dec 2026 10:11:11 GMT",
       "hatena_count": 11
-    },
-    {
-      "id": "zenn-b9c9f41bb1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
-      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-c1cd039561",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "会議音声をローカルで話者分離し文字起こしする",
-      "url": "https://zenn.dev/algomatic/articles/926bce0dc019d0",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 06:49:50 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-fe16114232",
@@ -6739,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "マネジメントされる側の仕事は「文句」を言うこと",
       "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 01:00:09 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-09089bad42",
@@ -6846,6 +6860,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-6e5ced9982",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SKILL.md の肥大化に効く Knowledge Studio 紹介 / 社内ナレッジとデータ基盤をスマートに接続するには",
+      "url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-skills-consolidation",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 08:01:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6858,20 +6886,6 @@
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-3ac34018a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年、AI をどう捉えるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 05:57:52 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-5c0cbc0c71",
@@ -6914,20 +6928,6 @@
       ],
       "date": "Mon, 30 Nov 2026 10:33:14 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-52f021eabc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エージェントと画面の間に AG-UI を推す理由",
-      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
-      "score": 16,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
-      "hatena_count": 16
     },
     {
       "id": "zenn-14d964e9a1",
