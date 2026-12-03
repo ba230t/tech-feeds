@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T17:37:12.154147+00:00",
+  "updated_at": "2026-12-03T18:08:06.015787+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fc69d88761",
@@ -6720,48 +6720,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-5013e75ce5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "npm・pnpm・Bun、2026年末の自分ならどれを選ぶか",
-      "url": "https://zenn.dev/mavericks/articles/e56d1c99eaeedf",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 07:42:32 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-a776510613",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "身体 Reliability Engineering",
-      "url": "https://zenn.dev/knowledgework/articles/body-reliability-engineering",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-82f0fe452a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 02:23:44 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d941b0af2a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6773,6 +6731,34 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-d6c08c5f78",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントに docs と ADR を渡したときの規約違反の比較",
+      "url": "https://zenn.dev/edash_tech_blog/articles/c3081d65f597ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c2ef7141a9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
+      "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
       "hatena_count": 0
     },
     {
@@ -6837,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 58,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 58
+      "hatena_count": 59
     },
     {
       "id": "zenn-ddc543166d",
@@ -6872,6 +6858,20 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-26a1c4aee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+      "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:06 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-2993319a31",
