@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 67,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (3件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話\n\n3. エージェントと画面の間に AG-UI を推す理由",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (3件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 41,
     "jpcert": 16,
@@ -82,20 +82,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-2b73fb75d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 33
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -199,6 +185,34 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-b9c9f41bb1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-fe16114232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca使ってないやつおるか？",
+      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 03:20:45 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-09089bad42",
       "source": "sns",
       "sub_source": "Zenn",
@@ -241,6 +255,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-26a1c4aee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+      "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-e5bc39df6e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,35 +295,6 @@
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-9a2ba7a5a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2000件のリグレッションテストを捨てて、パターン網羅型からユーザーストーリーベースへ",
-      "url": "https://zenn.dev/bitkey_dev/articles/14e14a3f223874",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 01:00:10 GMT",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
