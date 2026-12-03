@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 67,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (3件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (3件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
   "source_counts": {
     "sns": 41,
     "jpcert": 16,
@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 52,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 52
+      "hatena_count": 53
     },
     {
       "id": "zenn-bf480f6d10",
@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 48,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 48
+      "hatena_count": 49
     },
     {
       "id": "techracho-10e1220cbf",
@@ -127,6 +127,20 @@
       "hatena_count": 11
     },
     {
+      "id": "zenn-45e1f00d49",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -183,6 +197,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-b9c9f41bb1",
@@ -255,20 +283,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-e5bc39df6e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Android エミュレータの「3D の部屋」の壁にバーコードを貼って、AI にスキャン画面を動作確認させる",
-      "url": "https://zenn.dev/zaico/articles/f5eb7e8eb07909",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 03:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-5c0cbc0c71",
       "source": "sns",
       "sub_source": "Zenn",
@@ -280,20 +294,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-4bce93d4cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
       "hatena_count": 2
     }
   ],
