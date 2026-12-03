@@ -270,6 +270,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-e75f703aa1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "techracho-b051f66e09",
       "source": "techracho",
       "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-6ad2ba5da6",
-      "source": "techracho",
-      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
       "hatena_count": 1
     }
   ],
