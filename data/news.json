@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:36:15.457279+00:00",
+  "updated_at": "2026-12-03T23:07:25.374080+00:00",
   "count": 500,
   "items": [
     {
@@ -6679,20 +6679,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e75f703aa1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6735,6 +6721,34 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-5013e75ce5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "npm・pnpm・Bun、2026年末の自分ならどれを選ぶか",
+      "url": "https://zenn.dev/mavericks/articles/e56d1c99eaeedf",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 07:42:32 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-a776510613",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "身体 Reliability Engineering",
+      "url": "https://zenn.dev/knowledgework/articles/body-reliability-engineering",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 03:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-82f0fe452a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6761,20 +6775,6 @@
       ],
       "date": "Thu, 03 Dec 2026 00:00:06 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-45e1f00d49",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
-      "hatena_count": 13
     },
     {
       "id": "zenn-fe16114232",
