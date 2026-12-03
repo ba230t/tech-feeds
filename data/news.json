@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T01:04:06.938807+00:00",
+  "updated_at": "2026-12-03T01:47:08.858985+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-b9c9f41bb1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-fe16114232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca使ってないやつおるか？",
+      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 03:20:45 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-9a2ba7a5a9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6734,32 +6762,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-bc55762232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-ac335aec53",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 49,
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 49
+      "hatena_count": 50
     },
     {
       "id": "zenn-ddc543166d",
@@ -6767,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "LLMアプリケーション評価のアンチパターン7選",
       "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-99de004376",
@@ -6879,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "Orca Botsが便利すぎたので色々作ってみた",
       "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-bf480f6d10",
@@ -6914,20 +6928,6 @@
       ],
       "date": "Mon, 30 Nov 2026 06:47:29 GMT",
       "hatena_count": 16
-    },
-    {
-      "id": "zenn-2b73fb75d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドもバックエンドもなくなる。これからはプロダクトエンジニアの時代だと思う話",
-      "url": "https://zenn.dev/mugend_ai/articles/9d3fd3d5f5f3f7",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 04:58:07 GMT",
-      "hatena_count": 32
     },
     {
       "id": "zenn-14d964e9a1",
