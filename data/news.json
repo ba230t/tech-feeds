@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:40:32.312070+00:00",
+  "updated_at": "2026-12-03T17:06:47.922728+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,34 +6678,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-fadaa52fca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-fc69d88761",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLM RL 学習が崩壊する場合にまず調査すべきこと",
-      "url": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:00:33 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-fdfe2f04a4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6720,48 +6692,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-5013e75ce5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "npm・pnpm・Bun、2026年末の自分ならどれを選ぶか",
-      "url": "https://zenn.dev/mavericks/articles/e56d1c99eaeedf",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 07:42:32 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-a776510613",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "身体 Reliability Engineering",
-      "url": "https://zenn.dev/knowledgework/articles/body-reliability-engineering",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-82f0fe452a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 02:23:44 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d941b0af2a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6773,6 +6703,48 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-753cb8b98b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "pnpm + Renovate で役割を分けて、依存パッケージを守るモノレポ運用",
+      "url": "https://zenn.dev/reality_tech/articles/pnpm-renovate-202612",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-d6c08c5f78",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントに docs と ADR を渡したときの規約違反の比較",
+      "url": "https://zenn.dev/edash_tech_blog/articles/c3081d65f597ba",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c2ef7141a9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
+      "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
       "hatena_count": 0
     },
     {
@@ -6874,6 +6846,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-26a1c4aee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+      "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-2993319a31",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6928,6 +6914,20 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 50
+    },
+    {
+      "id": "zenn-942190ddb7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-14d964e9a1",

@@ -241,6 +241,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-26a1c4aee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "踏み台 EC2 を使い捨てにしてメンテナンスを減らす",
+      "url": "https://zenn.dev/babyjob/articles/ephemeral-bastion-ec2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -254,20 +268,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-fadaa52fca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 1
     },
     {
       "id": "techracho-b051f66e09",
