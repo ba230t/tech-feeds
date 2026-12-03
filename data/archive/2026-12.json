@@ -283,18 +283,17 @@
       "hatena_count": 2
     },
     {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "id": "zenn-4bce93d4cf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
+      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
       "score": 2,
-      "author": "Techracho",
+      "author": "Zenn",
       "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
+        "Zenn"
       ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
+      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
       "hatena_count": 2
     }
   ],
