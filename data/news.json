@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T22:05:37.126941+00:00",
+  "updated_at": "2026-12-03T22:36:15.457279+00:00",
   "count": 500,
   "items": [
     {
@@ -6763,6 +6763,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-45e1f00d49",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
+      "hatena_count": 13
+    },
+    {
       "id": "zenn-fe16114232",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6873,20 +6887,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2993319a31",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-0fc072f0fb",
