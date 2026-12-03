@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 53,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 53
+      "hatena_count": 54
     },
     {
       "id": "zenn-bf480f6d10",
@@ -118,13 +118,13 @@
       "sub_source": "Zenn",
       "title": "LLMアプリケーション評価のアンチパターン7選",
       "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-45e1f00d49",
@@ -132,13 +132,13 @@
       "sub_source": "Zenn",
       "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
       "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "score": 5,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 10:11:11 GMT",
-      "hatena_count": 5
+      "hatena_count": 9
     },
     {
       "id": "zenn-0fc072f0fb",
@@ -199,6 +199,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-b9c9f41bb1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-bc55762232",
       "source": "sns",
       "sub_source": "Zenn",
@@ -213,18 +227,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-b9c9f41bb1",
+      "id": "zenn-5c0cbc0c71",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
-      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
-      "score": 2,
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
-      "hatena_count": 2
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-fe16114232",
@@ -280,20 +294,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 15:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-5c0cbc0c71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Orca Botsが便利すぎたので色々作ってみた",
-      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 2
     }
   ],
