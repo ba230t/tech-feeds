@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 67,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n8. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (2件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n**技術トレンド (3件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. エージェントと画面の間に AG-UI を推す理由\n\n3. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
   "source_counts": {
     "sns": 41,
     "jpcert": 16,
@@ -99,18 +99,32 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-52f021eabc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エージェントと画面の間に AG-UI を推す理由",
+      "url": "https://zenn.dev/chot/articles/agui-between-agent-and-ui",
+      "score": 16,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 06:47:29 GMT",
+      "hatena_count": 16
+    },
+    {
       "id": "zenn-ddc543166d",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "LLMアプリケーション評価のアンチパターン7選",
       "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-45e1f00d49",
@@ -170,6 +184,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-3ac34018a9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2027年、AI をどう捉えるか",
+      "url": "https://zenn.dev/google_cloud_jp/articles/how-to-think-about-ai-in-2027",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 05:57:52 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -183,6 +211,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-b9c9f41bb1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "表面をなぞるだけでは終わらせないAIリサーチのためのスキル、\"grove-insight\"と\"grove-search\"を開発しました。",
+      "url": "https://zenn.dev/holy_fox/articles/016f9efb4eb4d6",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 07:50:54 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-5c0cbc0c71",
@@ -252,49 +294,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 15:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-6e5ced9982",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "SKILL.md の肥大化に効く Knowledge Studio 紹介 / 社内ナレッジとデータ基盤をスマートに接続するには",
-      "url": "https://zenn.dev/google_cloud_jp/articles/knowledge-studio-skills-consolidation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 08:01:05 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-4bce93d4cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
