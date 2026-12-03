@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 67,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n8. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n**技術トレンド (2件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n8. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n**技術トレンド (2件)**\n\n1. 作って学ぶ Void のしくみ\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 41,
     "jpcert": 16,
@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 57,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 57
+      "hatena_count": 58
     },
     {
       "id": "zenn-bf480f6d10",
@@ -111,20 +111,6 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 14
-    },
-    {
-      "id": "zenn-45e1f00d49",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "score": 12,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
-      "hatena_count": 12
     },
     {
       "id": "zenn-0fc072f0fb",
@@ -269,20 +255,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-4bce93d4cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -296,6 +268,36 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "techracho-b051f66e09",
+      "source": "techracho",
+      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-6ad2ba5da6",
+      "source": "techracho",
+      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [

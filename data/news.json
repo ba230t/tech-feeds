@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T14:07:45.149861+00:00",
+  "updated_at": "2026-12-03T14:41:16.210440+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-fdfe2f04a4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Kaggleコンペ紹介：Google - The Gemma 4 Developer Agent Competition",
+      "url": "https://zenn.dev/rktm/articles/bc8bcc604d431c",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 07:57:26 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-d941b0af2a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6706,20 +6720,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-c2ef7141a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
-      "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d6c08c5f78",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6734,18 +6734,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-45e1f00d49",
+      "id": "zenn-c2ef7141a9",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "score": 12,
+      "title": "AIが使うCADソフトでトークン消費とクオリティはどう変わる？",
+      "url": "https://zenn.dev/mkj/articles/ai-and-cad-tools",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
-      "hatena_count": 12
+      "date": "Wed, 02 Dec 2026 15:00:10 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-fe16114232",
@@ -6809,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 57,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 57
+      "hatena_count": 58
     },
     {
       "id": "zenn-ddc543166d",
@@ -6916,18 +6916,18 @@
       "hatena_count": 50
     },
     {
-      "id": "zenn-4bce93d4cf",
+      "id": "zenn-942190ddb7",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Vim と Neovim で遊べるローグライクゲーム goda-rogue.vim を作った",
-      "url": "https://zenn.dev/shougo/articles/goda-rogue-vim-beta",
-      "score": 2,
+      "title": "M5Stack StopWatchで作る自作スマートウォッチ",
+      "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 10:33:14 GMT",
-      "hatena_count": 2
+      "date": "Mon, 30 Nov 2026 15:00:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-14d964e9a1",
