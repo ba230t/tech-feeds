@@ -70,6 +70,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-fadaa52fca",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
+      "score": 34,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:17:22 GMT",
+      "hatena_count": 34
+    },
+    {
       "id": "techracho-4b67c39e4f",
       "source": "techracho",
       "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
@@ -85,32 +99,18 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-fadaa52fca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 30,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 30
-    },
-    {
       "id": "zenn-3dc806fb62",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 15,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 15
+      "hatena_count": 32
     },
     {
       "id": "zenn-45e1f00d49",
@@ -199,6 +199,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-9d7dc966f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -253,20 +267,6 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-9d7dc966f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "47年前のPCでLLM",
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
       "hatena_count": 1
     },
     {

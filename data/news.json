@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T12:07:48.785069+00:00",
+  "updated_at": "2026-12-04T12:37:52.042802+00:00",
   "count": 500,
   "items": [
     {
@@ -6781,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 15,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 15
+      "hatena_count": 32
     },
     {
       "id": "zenn-b83f8c5625",
@@ -6810,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-46b6cc90af",
@@ -6852,13 +6852,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 30,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 30
+      "hatena_count": 34
     },
     {
       "id": "zenn-45e1f00d49",
