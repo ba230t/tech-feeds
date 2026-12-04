@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:05:35.314434+00:00",
+  "updated_at": "2026-12-04T15:33:49.428126+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,13 +6711,27 @@
       "sub_source": "Zenn",
       "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
       "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-22cc999f97",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "薬局でもらう説明書から見る、薬剤のモデリング",
+      "url": "https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 23:30:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-239082bae4",
@@ -6739,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
       "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 22:00:07 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-54e266e4bc",
@@ -6795,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 50,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 50
+      "hatena_count": 74
     },
     {
       "id": "zenn-b83f8c5625",
@@ -6847,32 +6861,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-95694090b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 34,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 34
+      "hatena_count": 35
     },
     {
       "id": "zenn-ac335aec53",
@@ -6936,13 +6936,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-14d964e9a1",
