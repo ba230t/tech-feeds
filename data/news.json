@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T17:34:04.548885+00:00",
+  "updated_at": "2026-12-04T18:06:01.877277+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,17 +6678,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-05a62ee062",
+      "id": "zenn-9761f238ea",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
-      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 04 Dec 2026 03:58:50 GMT",
+      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 1
     },
     {
@@ -6748,20 +6748,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-54e266e4bc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "DGX Spark(x2) 購入記",
-      "url": "https://zenn.dev/nsi/articles/bdc1e81d101e3d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-06fcec31f3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6776,47 +6762,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a1858f5d45",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにゲームの相談をしよう：ELDEN RING NIGHTREIGNの場合",
-      "url": "https://zenn.dev/shot4410/articles/0bd34a4be21c5a",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:02:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3dc806fb62",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 84,
+      "score": 85,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 84
-    },
-    {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
+      "hatena_count": 85
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6875,6 +6832,34 @@
       "hatena_count": 35
     },
     {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "zenn-ac335aec53",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6915,6 +6900,20 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-0fc072f0fb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 6
     },
     {
       "id": "zenn-5c0cbc0c71",
