@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T14:05:50.869933+00:00",
+  "updated_at": "2026-12-04T14:33:45.704651+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,20 +6678,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-05a62ee062",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
-      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 03:58:50 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-4c2f938fac",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6718,6 +6704,20 @@
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-22cc999f97",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "薬局でもらう説明書から見る、薬剤のモデリング",
+      "url": "https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 23:30:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-239082bae4",
@@ -6776,32 +6776,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a1858f5d45",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにゲームの相談をしよう：ELDEN RING NIGHTREIGNの場合",
-      "url": "https://zenn.dev/shot4410/articles/0bd34a4be21c5a",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:02:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3dc806fb62",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 50,
+      "score": 61,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 50
+      "hatena_count": 61
     },
     {
       "id": "zenn-b83f8c5625",
@@ -6866,13 +6852,27 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 34,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 34
+      "hatena_count": 35
+    },
+    {
+      "id": "zenn-45e1f00d49",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
+      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
+      "hatena_count": 15
     },
     {
       "id": "zenn-ac335aec53",
@@ -6931,18 +6931,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-0e26a93db3",
+      "id": "zenn-bf480f6d10",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": 0,
+      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 0
+      "hatena_count": 50
     },
     {
       "id": "zenn-14d964e9a1",
