@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
   "total_articles": 100,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n3. 無料のCloudflareでMinecraftサーバーを動かす",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n8. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (2件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 74,
     "jpcert": 16,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 3,
+    "high": 2,
     "info": 15
   },
   "top_articles": [
@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 88,
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 88
+      "hatena_count": 91
     },
     {
       "id": "zenn-ac335aec53",
@@ -113,6 +113,34 @@
       "hatena_count": 15
     },
     {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 6
+    },
+    {
+      "id": "zenn-0fc072f0fb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -168,6 +196,20 @@
         "Zenn"
       ],
       "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 3
     },
     {
@@ -254,66 +296,9 @@
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-807cf6ba6f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-a1858f5d45",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにゲームの相談をしよう：ELDEN RING NIGHTREIGNの場合",
-      "url": "https://zenn.dev/shot4410/articles/0bd34a4be21c5a",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:02:52 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-46b6cc90af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
-      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:26:47 GMT",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
-    },
     {
       "id": "qiita-d0354dd27a",
       "source": "sns",
