@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 100,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (4件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした\n\n3. Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n7. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (3件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 74,
     "jpcert": 16,
@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
       "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
-      "score": 141,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
-      "hatena_count": 141
+      "hatena_count": 142
     },
     {
       "id": "zenn-ac335aec53",
@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 61,
+      "score": 62,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 61
+      "hatena_count": 62
     },
     {
       "id": "zenn-bf480f6d10",
@@ -99,6 +99,20 @@
       "hatena_count": 30
     },
     {
+      "id": "zenn-3dc806fb62",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-45e1f00d49",
       "source": "sns",
       "sub_source": "Zenn",
@@ -127,20 +141,6 @@
       "hatena_count": 14
     },
     {
-      "id": "zenn-e75f703aa1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 11
-    },
-    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -154,20 +154,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-3dc806fb62",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
@@ -196,6 +182,20 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 3
     },
     {
@@ -228,6 +228,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-22cc999f97",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "薬局でもらう説明書から見る、薬剤のモデリング",
+      "url": "https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 23:30:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-239082bae4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-9d7dc966f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -256,20 +284,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-19adf4b4f1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
-      "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:12:51 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "techracho-b051f66e09",
       "source": "techracho",
       "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
@@ -282,21 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-6ad2ba5da6",
-      "source": "techracho",
-      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
       "hatena_count": 1
     }
   ],
