@@ -170,6 +170,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-e75f703aa1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -183,20 +197,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-e75f703aa1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-99de004376",
@@ -255,6 +255,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-09089bad42",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -268,35 +296,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-19adf4b4f1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
-      "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:12:51 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-b051f66e09",
-      "source": "techracho",
-      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
