@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T05:05:49.925548+00:00",
+  "updated_at": "2026-12-04T05:33:23.866270+00:00",
   "count": 500,
   "items": [
     {
@@ -6679,34 +6679,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-807cf6ba6f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-3dc806fb62",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-9d7dc966f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6733,20 +6705,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:26:47 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-95694090b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-e9ece791bd",
@@ -6782,13 +6740,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 9
+      "hatena_count": 10
     },
     {
       "id": "zenn-19adf4b4f1",
@@ -6833,6 +6791,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-82f0fe452a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
+      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 02:23:44 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-45e1f00d49",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6847,18 +6819,46 @@
       "hatena_count": 14
     },
     {
-      "id": "zenn-982efb702f",
+      "id": "zenn-fe16114232",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "マネジメントされる側の仕事は「文句」を言うこと",
-      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "title": "Orca使ってないやつおるか？",
+      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "date": "Wed, 02 Dec 2026 03:20:45 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-715db8ac59",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け",
+      "url": "https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 03:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 6
     },
     {
       "id": "zenn-ac335aec53",
