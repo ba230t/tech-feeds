@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
   "total_articles": 100,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (3件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした\n\n3. Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (4件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした\n\n3. Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 74,
     "jpcert": 16,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 2,
+    "high": 3,
     "info": 15
   },
   "top_articles": [
@@ -90,13 +90,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 26,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 26
+      "hatena_count": 27
     },
     {
       "id": "zenn-45e1f00d49",
@@ -132,27 +132,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 9
-    },
-    {
-      "id": "zenn-0fc072f0fb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
-      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 6
+      "hatena_count": 10
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -213,34 +199,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-5c0cbc0c71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Orca Botsが便利すぎたので色々作ってみた",
-      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-982efb702f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネジメントされる側の仕事は「文句」を言うこと",
-      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -296,9 +254,68 @@
       ],
       "date": "Thu, 03 Dec 2026 10:26:47 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-19adf4b4f1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
+      "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:12:51 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-b051f66e09",
+      "source": "techracho",
+      "title": "Rails: Form Object と PORO は使うが Service Object は使わない（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_26/159908",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 26 Nov 2026 08:30:19 +0000",
+      "hatena_count": 1
+    },
+    {
+      "id": "techracho-6ad2ba5da6",
+      "source": "techracho",
+      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
+    {
+      "id": "zenn-b83f8c5625",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
+      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
+      "severity": "high",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-d0354dd27a",
       "source": "sns",
