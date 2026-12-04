@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T01:17:26.201569+00:00",
+  "updated_at": "2026-12-04T01:45:52.384741+00:00",
   "count": 500,
   "items": [
     {
@@ -6684,13 +6684,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fadaa52fca",
@@ -6698,13 +6698,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-fc69d88761",
@@ -6889,6 +6889,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-2993319a31",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
+      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6943,20 +6957,6 @@
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
       "hatena_count": 140
-    },
-    {
-      "id": "zenn-1fb53e9232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "作って学ぶ Void のしくみ",
-      "url": "https://zenn.dev/morinokami/books/how-void-works",
-      "score": 59,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
-      "hatena_count": 59
     },
     {
       "id": "techracho-35cef3b03b",
