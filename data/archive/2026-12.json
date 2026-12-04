@@ -241,6 +241,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-09089bad42",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
+      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -268,36 +296,6 @@
         "日本語"
       ],
       "date": "Thu, 26 Nov 2026 08:30:19 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-6ad2ba5da6",
-      "source": "techracho",
-      "title": "Ruby 4.0.10/3.4.13/3.3.14セキュリティ修正がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_19/161442",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 19 Nov 2026 01:18:15 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-7d9e7aecae",
-      "source": "techracho",
-      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ],
