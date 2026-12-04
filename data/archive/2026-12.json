@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 100,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (3件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n3. 無料のCloudflareでMinecraftサーバーを動かす",
   "source_counts": {
     "sns": 74,
     "jpcert": 16,
@@ -41,20 +41,6 @@
       "hatena_count": 62
     },
     {
-      "id": "zenn-bf480f6d10",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/tsuemura/articles/81194bee65de6a",
-      "score": 50,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 50
-    },
-    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -75,13 +61,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 41,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 41
+      "hatena_count": 45
     },
     {
       "id": "zenn-fadaa52fca",
@@ -111,20 +97,6 @@
       ],
       "date": "Thu, 12 Nov 2026 08:30:57 +0000",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-45e1f00d49",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Skills over MCP で作業手順をスキル化し、共通の AGENTS.md を約1/3にした",
-      "url": "https://zenn.dev/marvelousu/articles/skills-over-mcp-practice",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 10:11:11 GMT",
-      "hatena_count": 14
     },
     {
       "id": "zenn-ddc543166d",
@@ -242,6 +214,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-05a62ee062",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
+      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 03:58:50 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-22cc999f97",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,6 +253,20 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-a1858f5d45",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIにゲームの相談をしよう：ELDEN RING NIGHTREIGNの場合",
+      "url": "https://zenn.dev/shot4410/articles/0bd34a4be21c5a",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:02:52 GMT",
       "hatena_count": 1
     },
     {
