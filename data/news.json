@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T21:32:52.722570+00:00",
+  "updated_at": "2026-12-04T22:05:06.488025+00:00",
   "count": 500,
   "items": [
     {
@@ -6748,6 +6748,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-54e266e4bc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "DGX Spark(x2) 購入記",
+      "url": "https://zenn.dev/nsi/articles/bdc1e81d101e3d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-06fcec31f3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6767,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 91,
+      "score": 97,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 91
+      "hatena_count": 97
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6900,20 +6914,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-0fc072f0fb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
-      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 6
     },
     {
       "id": "zenn-5c0cbc0c71",
