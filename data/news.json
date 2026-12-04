@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T07:33:22.909037+00:00",
+  "updated_at": "2026-12-04T08:06:42.941272+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,20 +6693,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-06fcec31f3",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マンションの屋上にStarlinkを置かせてもらった話",
-      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-3dc806fb62",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6719,21 +6705,6 @@
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6775,6 +6746,20 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-e9ece791bd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NitroUIファーストインプレッション - Reactで書ける、ハイパフォーマンスなモバイルアプリのフレームワーク",
+      "url": "https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 09:22:54 GMT",
       "hatena_count": 0
     },
     {
@@ -6860,6 +6845,20 @@
       ],
       "date": "Wed, 02 Dec 2026 10:11:11 GMT",
       "hatena_count": 14
+    },
+    {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-ac335aec53",
