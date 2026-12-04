@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
-  "total_articles": 100,
+  "total_articles": 108,
   "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n7. NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す\n\n8. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (2件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
-    "sns": 74,
+    "sns": 82,
     "jpcert": 16,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 2,
+    "high": 3,
     "info": 15
   },
   "top_articles": [
@@ -299,6 +299,21 @@
     }
   ],
   "security_highlights": [
+    {
+      "id": "qiita-2df8bdbbda",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot code review が PR 上で依存関係の脆弱性とライセンスを指摘してくれる：Dependabot との違いと注意点",
+      "url": "https://qiita.com/shahin0809/items/d1a3fba8476a46d1d013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-04T20:10:23+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-d0354dd27a",
       "source": "sns",
