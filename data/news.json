@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T15:33:49.428126+00:00",
+  "updated_at": "2026-12-04T16:05:56.604351+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,17 +6678,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-05a62ee062",
+      "id": "zenn-9761f238ea",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
-      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 04 Dec 2026 03:58:50 GMT",
+      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 1
     },
     {
@@ -6717,20 +6717,6 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-22cc999f97",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "薬局でもらう説明書から見る、薬剤のモデリング",
-      "url": "https://zenn.dev/lincwell_inc/articles/71821d23ec0ac1",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 23:30:05 GMT",
       "hatena_count": 1
     },
     {
@@ -6809,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 74,
+      "score": 77,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 74
+      "hatena_count": 77
     },
     {
       "id": "zenn-b83f8c5625",
@@ -6861,6 +6847,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-95694090b8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6873,6 +6873,20 @@
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
       "hatena_count": 35
+    },
+    {
+      "id": "zenn-982efb702f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネジメントされる側の仕事は「文句」を言うこと",
+      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-ac335aec53",
@@ -6914,20 +6928,6 @@
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-5c0cbc0c71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Orca Botsが便利すぎたので色々作ってみた",
-      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
       "hatena_count": 3
     },
     {
