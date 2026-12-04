@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:33:37.114495+00:00",
+  "updated_at": "2026-12-04T11:05:16.254724+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
       "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-      "score": 1,
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 1
+      "hatena_count": 0
     },
     {
       "id": "zenn-807cf6ba6f",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 6,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 6
+      "hatena_count": 4
     },
     {
       "id": "zenn-b83f8c5625",
