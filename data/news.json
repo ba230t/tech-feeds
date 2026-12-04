@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T00:16:40.646331+00:00",
+  "updated_at": "2026-12-04T01:17:26.201569+00:00",
   "count": 500,
   "items": [
     {
@@ -6852,13 +6852,13 @@
       "sub_source": "Zenn",
       "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
       "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 59,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 59
+      "hatena_count": 60
     },
     {
       "id": "zenn-ddc543166d",
@@ -6887,20 +6887,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2993319a31",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-0fc072f0fb",
@@ -6957,6 +6943,20 @@
       ],
       "date": "Mon, 30 Nov 2026 02:52:33 GMT",
       "hatena_count": 140
+    },
+    {
+      "id": "zenn-1fb53e9232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "作って学ぶ Void のしくみ",
+      "url": "https://zenn.dev/morinokami/books/how-void-works",
+      "score": 59,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 29 Nov 2026 23:51:43 GMT",
+      "hatena_count": 59
     },
     {
       "id": "techracho-35cef3b03b",
