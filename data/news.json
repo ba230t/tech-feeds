@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T04:33:36.353972+00:00",
+  "updated_at": "2026-12-04T05:05:49.925548+00:00",
   "count": 500,
   "items": [
     {
@@ -37,13 +37,13 @@
       "sub_source": "Qiita",
       "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
       "url": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-03T12:33:27+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-a23a564409",
@@ -6679,6 +6679,90 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-807cf6ba6f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
+      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-3dc806fb62",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-9d7dc966f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-46b6cc90af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
+      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 10:26:47 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-95694090b8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-e9ece791bd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NitroUIファーストインプレッション - Reactで書ける、ハイパフォーマンスなモバイルアプリのフレームワーク",
+      "url": "https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 09:22:54 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e75f703aa1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6705,6 +6789,20 @@
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
       "hatena_count": 9
+    },
+    {
+      "id": "zenn-19adf4b4f1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
+      "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:12:51 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-fc69d88761",
@@ -6735,34 +6833,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-82f0fe452a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
-      "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 02:23:44 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-d941b0af2a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」",
-      "url": "https://zenn.dev/wn_engineering/articles/2165b3f83a9288",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 00:00:06 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-45e1f00d49",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6777,34 +6847,6 @@
       "hatena_count": 14
     },
     {
-      "id": "zenn-fe16114232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Orca使ってないやつおるか？",
-      "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 03:20:45 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-715db8ac59",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Next.js App RouterでCookie操作制約について — Server ActionとRoute Handlerの使い分け",
-      "url": "https://zenn.dev/wn_engineering/articles/99acbb3b5c6d17",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 03:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-982efb702f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6817,34 +6859,6 @@
       ],
       "date": "Wed, 02 Dec 2026 01:00:09 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-09089bad42",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
-      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-bc55762232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 5
     },
     {
       "id": "zenn-ac335aec53",
@@ -6887,20 +6901,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2993319a31",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-0fc072f0fb",
