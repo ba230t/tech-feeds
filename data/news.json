@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T03:34:43.718670+00:00",
+  "updated_at": "2026-12-04T04:05:51.067458+00:00",
   "count": 500,
   "items": [
     {
@@ -6679,18 +6679,60 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-9d7dc966f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-46b6cc90af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "機械学習エンジニアは「エンジニア」ではないかもしれない──配属1年で変わった、技術と成果への向き合い方",
+      "url": "https://zenn.dev/dmmdata/articles/ml-engineer-one-year-in",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 10:26:47 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-e9ece791bd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NitroUIファーストインプレッション - Reactで書ける、ハイパフォーマンスなモバイルアプリのフレームワーク",
+      "url": "https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 09:22:54 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e75f703aa1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-fadaa52fca",
@@ -6698,13 +6740,27 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 3,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 3
+      "hatena_count": 9
+    },
+    {
+      "id": "zenn-19adf4b4f1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
+      "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:12:51 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-fc69d88761",
@@ -6740,27 +6796,13 @@
       "sub_source": "Zenn",
       "title": "Claude TagのようなAI社員botを作って社内の一部業務を肩代わりさせる",
       "url": "https://zenn.dev/kauche/articles/f8ca28fa05885f",
-      "score": 0,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 02:23:44 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-d941b0af2a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代の開発が陥る「自己消費ループ」をどう防ぐか？──速く作れる時代だからこそ「終わらせることを始める」",
-      "url": "https://zenn.dev/wn_engineering/articles/2165b3f83a9288",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 00:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "id": "zenn-45e1f00d49",
@@ -6803,34 +6845,6 @@
       ],
       "date": "Wed, 02 Dec 2026 03:00:07 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-982efb702f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネジメントされる側の仕事は「文句」を言うこと",
-      "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 01:00:09 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-09089bad42",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
-      "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 02 Dec 2026 00:30:05 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-bc55762232",
@@ -6887,20 +6901,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2993319a31",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "管理画面の Markdown プレビューを公開サイトと同じ見た目にする（iframe + createPortal）",
-      "url": "https://zenn.dev/my_vision/articles/b6a59833ef2356",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 09:30:02 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-0fc072f0fb",
