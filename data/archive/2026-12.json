@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 85,
+      "score": 86,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 85
+      "hatena_count": 86
     },
     {
       "id": "zenn-ac335aec53",
@@ -213,6 +213,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-239082bae4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-9d7dc966f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -256,20 +270,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-9761f238ea",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-695dbfec92",
       "source": "sns",
       "sub_source": "Zenn",
@@ -284,17 +284,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-239082bae4",
+      "id": "zenn-807cf6ba6f",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
+      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
       "hatena_count": 1
     }
   ],

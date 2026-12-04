@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:06:01.877277+00:00",
+  "updated_at": "2026-12-04T18:34:35.914013+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,20 +6678,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-9761f238ea",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-4c2f938fac",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6725,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
       "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-807cf6ba6f",
@@ -6746,6 +6732,20 @@
       ],
       "date": "Thu, 03 Dec 2026 22:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-54e266e4bc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "DGX Spark(x2) 購入記",
+      "url": "https://zenn.dev/nsi/articles/bdc1e81d101e3d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:00:06 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-06fcec31f3",
@@ -6767,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 85,
+      "score": 86,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 85
+      "hatena_count": 86
     },
     {
       "id": "zenn-9d7dc966f0",
