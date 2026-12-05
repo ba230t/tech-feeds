@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 123,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 123
+      "hatena_count": 125
     },
     {
       "id": "zenn-9761f238ea",
@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 53,
+      "score": 102,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 53
+      "hatena_count": 102
     },
     {
       "id": "techracho-10e1220cbf",
@@ -75,13 +75,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 37,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 37
+      "hatena_count": 38
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -132,13 +132,13 @@
       "sub_source": "Zenn",
       "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
       "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -154,6 +154,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-9d7dc966f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-99de004376",
@@ -183,20 +197,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-9d7dc966f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "47年前のPCでLLM",
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-239082bae4",
@@ -256,6 +256,20 @@
       "hatena_count": 1
     },
     {
+      "id": "qiita-8df68bc7e3",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
+      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-03T07:09:28+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-1ed6f5ea5e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -281,20 +295,6 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 03:58:50 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-807cf6ba6f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
       "hatena_count": 1
     }
   ],
