@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T05:05:14.230510+00:00",
+  "updated_at": "2026-12-05T05:33:46.564748+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,18 +6678,32 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-806f2eb6c9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-9761f238ea",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 102,
+      "score": 152,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 102
+      "hatena_count": 152
     },
     {
       "id": "zenn-1ed6f5ea5e",
@@ -6706,34 +6720,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-05a62ee062",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "YAPC::Tokyo 2026 で登壇、そして好奇心とキャリア",
-      "url": "https://zenn.dev/koyo/articles/cb09888be48cd3",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 03:58:50 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-eab996a5c9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "HTML-in-Canvasで作るアクセシブルなUI",
-      "url": "https://zenn.dev/gemcook/articles/css-accessibility-tips5",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 02:58:09 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-4c2f938fac",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6746,6 +6732,20 @@
       ],
       "date": "Fri, 04 Dec 2026 00:06:50 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-695dbfec92",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 00:00:13 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-239082bae4",
@@ -6795,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 125,
+      "score": 127,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 125
+      "hatena_count": 127
     },
     {
       "id": "zenn-b83f8c5625",
@@ -6880,13 +6880,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 38,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 38
+      "hatena_count": 39
     },
     {
       "id": "zenn-ddc543166d",
@@ -6936,13 +6936,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": 2,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 2
+      "hatena_count": 51
     },
     {
       "id": "zenn-14d964e9a1",
