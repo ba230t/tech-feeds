@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 280,
+      "score": 284,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 280
+      "hatena_count": 284
     },
     {
       "id": "zenn-14d964e9a1",
@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
       "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": 54,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 54
+      "hatena_count": 55
     },
     {
       "id": "techracho-10e1220cbf",
@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 42,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 42
+      "hatena_count": 44
     },
     {
       "id": "zenn-fadaa52fca",
@@ -199,6 +199,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-239082bae4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-ceee3cbf1c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -228,17 +242,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-239082bae4",
+      "id": "zenn-695dbfec92",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "date": "Fri, 04 Dec 2026 00:00:13 GMT",
       "hatena_count": 2
     },
     {
@@ -282,20 +296,6 @@
         "Qiita"
       ],
       "date": "2026-12-03T12:33:27+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-8df68bc7e3",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
-      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:09:28+09:00",
       "hatena_count": 1
     }
   ],
