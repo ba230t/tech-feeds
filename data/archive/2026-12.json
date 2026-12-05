@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 108,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n6. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (4件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook\n\n3. コーディングエージェントのハーネスは自作せよ（このように）\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n5. LLMアプリケーション評価のアンチパターン7選\n\n6. 【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した\n\n**技術トレンド (4件)**\n\n1. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか\n\n2. コーディングエージェントのハーネスは自作せよ（このように）\n\n3. Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 82,
     "jpcert": 16,
@@ -32,27 +32,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 120,
+      "score": 121,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 120
-    },
-    {
-      "id": "zenn-ac335aec53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 65,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 65
+      "hatena_count": 121
     },
     {
       "id": "techracho-10e1220cbf",
@@ -75,13 +61,13 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -97,6 +83,20 @@
       ],
       "date": "Thu, 12 Nov 2026 08:30:57 +0000",
       "hatena_count": 33
+    },
+    {
+      "id": "zenn-9761f238ea",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "score": 25,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
+      "hatena_count": 25
     },
     {
       "id": "zenn-ddc543166d",
@@ -127,18 +127,18 @@
       "hatena_count": 15
     },
     {
-      "id": "zenn-9761f238ea",
+      "id": "zenn-0fc072f0fb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 11,
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 11
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 6
     },
     {
       "id": "techracho-1b08ae4a11",

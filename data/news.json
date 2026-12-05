@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:34:17.093731+00:00",
+  "updated_at": "2026-12-05T02:06:56.256138+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 11,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 11
+      "hatena_count": 25
     },
     {
       "id": "zenn-4c2f938fac",
@@ -6748,20 +6748,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-54e266e4bc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "DGX Spark(x2) 購入記",
-      "url": "https://zenn.dev/nsi/articles/bdc1e81d101e3d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-06fcec31f3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6781,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 120,
+      "score": 121,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 120
+      "hatena_count": 121
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6851,13 +6837,27 @@
       "sub_source": "Zenn",
       "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
       "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
+    },
+    {
+      "id": "zenn-fc69d88761",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LLM RL 学習が崩壊する場合にまず調査すべきこと",
+      "url": "https://zenn.dev/noetra_techblog/articles/3a812979343f05",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 08:00:33 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-982efb702f",
@@ -6872,20 +6872,6 @@
       ],
       "date": "Wed, 02 Dec 2026 01:00:09 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-ac335aec53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-      "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-      "score": 65,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:42:35 GMT",
-      "hatena_count": 65
     },
     {
       "id": "zenn-ddc543166d",
@@ -6914,6 +6900,20 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-0fc072f0fb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
+      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
+      "hatena_count": 6
     },
     {
       "id": "zenn-5c0cbc0c71",
