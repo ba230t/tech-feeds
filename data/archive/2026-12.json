@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 172,
+      "score": 178,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 172
+      "hatena_count": 178
     },
     {
       "id": "zenn-14d964e9a1",
@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 127,
+      "score": 128,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 127
+      "hatena_count": 128
     },
     {
       "id": "zenn-0e26a93db3",
@@ -213,6 +213,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-806f2eb6c9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-239082bae4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,20 +281,6 @@
         "Qiita"
       ],
       "date": "2026-12-03T07:09:28+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-806f2eb6c9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
       "hatena_count": 1
     },
     {
