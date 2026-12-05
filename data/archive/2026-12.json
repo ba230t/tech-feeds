@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "total_articles": 119,
+  "total_articles": 132,
   "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n4. Claude Code のサブスクリプションで e2e を動かす\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. LLMアプリケーション評価のアンチパターン7選\n\n8. 47年前のPCでLLM\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
   "source_counts": {
-    "sns": 93,
+    "sns": 106,
     "jpcert": 16,
     "techracho": 10
   },
@@ -160,13 +160,13 @@
       "sub_source": "Zenn",
       "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
       "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "zenn-5c0cbc0c71",
