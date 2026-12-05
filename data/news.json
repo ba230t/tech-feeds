@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T08:33:10.133708+00:00",
+  "updated_at": "2026-12-05T09:05:24.987809+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-dd55b23480",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skill / MCP と計測でたわむれる",
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 01:00:16 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6692,32 +6706,61 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-9761f238ea",
+      "id": "zenn-78e1ed95df",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 199,
+      "title": "【おい、MVCに騙されるな】メディプロのゲーム制作を振り返って",
+      "url": "https://zenn.dev/sasori_256/articles/20261128-media-prog-practice-reflection",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 199
+      "date": "Fri, 04 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
     },
     {
-      "id": "zenn-1ed6f5ea5e",
+      "id": "zenn-bafb2b8de6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
-      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
+      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
+      "severity": "high",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-9761f238ea",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
+      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
+      "score": 207,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
+      "hatena_count": 207
+    },
+    {
+      "id": "zenn-b4f5a8a353",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今、Storybookのコードレビューでやっていること",
+      "url": "https://zenn.dev/skiyaki_dev/articles/a24dc6513b735e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 09:46:08 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-4c2f938fac",
@@ -6795,28 +6838,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 130,
+      "score": 132,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 130
-    },
-    {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
+      "hatena_count": 132
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6861,20 +6889,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-e75f703aa1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
-      "score": 15,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:55 GMT",
-      "hatena_count": 15
-    },
-    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6915,20 +6929,6 @@
       ],
       "date": "Tue, 01 Dec 2026 15:00:07 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-0fc072f0fb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【Claude Code パフォーマンス向上】キーワード→ファイルパスマップを配置したら、ファイル特定が約25秒→約8秒に短縮した",
-      "url": "https://zenn.dev/happy_elements/articles/ba33693ccc1228",
-      "score": 7,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 05:59:46 GMT",
-      "hatena_count": 7
     },
     {
       "id": "zenn-0e26a93db3",
