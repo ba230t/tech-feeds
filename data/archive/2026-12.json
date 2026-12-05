@@ -8,7 +8,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 5,
+    "high": 4,
     "info": 15
   },
   "top_articles": [
@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 273,
+      "score": 280,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 273
+      "hatena_count": 280
     },
     {
       "id": "zenn-14d964e9a1",
@@ -84,6 +84,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-806f2eb6c9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "score": 42,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
+      "hatena_count": 42
+    },
+    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
@@ -96,20 +110,6 @@
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
       "hatena_count": 40
-    },
-    {
-      "id": "zenn-806f2eb6c9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 38,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 38
     },
     {
       "id": "techracho-4b67c39e4f",
@@ -199,6 +199,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-ceee3cbf1c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自分で作ったものをやめた話",
+      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 23:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-bafb2b8de6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -283,38 +297,9 @@
       ],
       "date": "2026-12-03T07:09:28+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-dd55b23480",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Skill / MCP と計測でたわむれる",
-      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 01:00:16 GMT",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
-    },
     {
       "id": "zenn-bafb2b8de6",
       "source": "sns",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:05:22.136072+00:00",
+  "updated_at": "2026-12-05T15:33:02.677487+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-8da36a8974",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 02:59:20 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-dd55b23480",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6692,18 +6706,46 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-ceee3cbf1c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自分で作ったものをやめた話",
+      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 23:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-a053b261ac",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった",
+      "url": "https://zenn.dev/masaki_mori72/articles/38499661c3c555",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 18:25:44 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 38,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 38
+      "hatena_count": 42
     },
     {
       "id": "zenn-78e1ed95df",
@@ -6740,27 +6782,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 273,
+      "score": 280,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 273
-    },
-    {
-      "id": "zenn-4c2f938fac",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
-      "url": "https://zenn.dev/fusic/articles/36d293c5202806",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 00:06:50 GMT",
-      "hatena_count": 0
+      "hatena_count": 280
     },
     {
       "id": "zenn-695dbfec92",
@@ -6833,21 +6861,6 @@
       "hatena_count": 139
     },
     {
-      "id": "zenn-b83f8c5625",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「使っているライブラリで脆弱性あるみたいなんだけどどうする」から始める脆弱性対応",
-      "url": "https://zenn.dev/babyjob/articles/mackey0225-library-vulnerability-first-steps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:38 GMT",
-      "severity": "high",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9d7dc966f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6874,20 +6887,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:26:47 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-95694090b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-fadaa52fca",
