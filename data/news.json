@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T14:04:51.026773+00:00",
+  "updated_at": "2026-12-05T14:32:55.314085+00:00",
   "count": 500,
   "items": [
     {
@@ -6720,32 +6720,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-a053b261ac",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity の落とし穴を CLAUDE.md に7行書いたら、Claude Code が踏む回数が70回中10回→0回になった",
-      "url": "https://zenn.dev/masaki_mori72/articles/38499661c3c555",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 18:25:44 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 35,
+      "score": 36,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 35
+      "hatena_count": 36
     },
     {
       "id": "zenn-78e1ed95df",
@@ -6782,13 +6768,27 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 271,
+      "score": 272,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 271
+      "hatena_count": 272
+    },
+    {
+      "id": "zenn-4c2f938fac",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
+      "url": "https://zenn.dev/fusic/articles/36d293c5202806",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 00:06:50 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-695dbfec92",
@@ -6866,13 +6866,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 8,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 8
+      "hatena_count": 10
     },
     {
       "id": "zenn-46b6cc90af",
