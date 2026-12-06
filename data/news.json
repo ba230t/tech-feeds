@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T09:05:23.969736+00:00",
+  "updated_at": "2026-12-06T09:33:22.083967+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,6 +6693,21 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-552d1bbe4e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性検知ツール作ってみた",
+      "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 09:14:00 GMT",
+      "severity": "high",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-8da36a8974",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6754,14 +6769,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 83,
+      "score": 88,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 83
+      "hatena_count": 88
     },
     {
       "id": "zenn-9761f238ea",
@@ -6792,20 +6807,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-1ed6f5ea5e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
-      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-695dbfec92",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6820,18 +6821,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-3dc806fb62",
+      "id": "zenn-06fcec31f3",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 141,
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 141
+      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-9d7dc966f0",
