@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 289,
+      "score": 290,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 289
+      "hatena_count": 290
     },
     {
       "id": "zenn-3dc806fb62",
@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 56,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 56
+      "hatena_count": 57
     },
     {
       "id": "zenn-0e26a93db3",
@@ -132,13 +132,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 17,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 17
+      "hatena_count": 19
     },
     {
       "id": "zenn-ddc543166d",
@@ -153,20 +153,6 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 16
-    },
-    {
-      "id": "zenn-bc55762232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 8
     },
     {
       "id": "zenn-5c0cbc0c71",
@@ -242,20 +228,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-239082bae4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-ceee3cbf1c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -267,6 +239,20 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-1ed6f5ea5e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
+      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
       "hatena_count": 2
     },
     {
@@ -297,6 +283,20 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
