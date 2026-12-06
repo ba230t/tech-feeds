@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 155,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n**AI・機械学習動向 (7件)**\n\n1. AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. 47年前のPCでLLM\n\n7. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n**AI・機械学習動向 (7件)**\n\n1. AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法\n\n2. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n3. Claude Code のサブスクリプションで e2e を動かす\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. 47年前のPCでLLM\n\n7. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
   "source_counts": {
     "sns": 129,
     "jpcert": 16,
@@ -32,14 +32,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 121,
+      "score": 122,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 121
+      "hatena_count": 122
     },
     {
       "id": "zenn-aedd35e0dc",
@@ -56,6 +56,20 @@
       "hatena_count": 76
     },
     {
+      "id": "zenn-54cbb3845c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "score": 75,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 22:00:05 GMT",
+      "hatena_count": 75
+    },
+    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -68,20 +82,6 @@
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
       "hatena_count": 69
-    },
-    {
-      "id": "zenn-54cbb3845c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
-      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 65,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 65
     },
     {
       "id": "zenn-0e26a93db3",
@@ -175,13 +175,13 @@
       "sub_source": "Zenn",
       "title": "マンションの屋上にStarlinkを置かせてもらった話",
       "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -242,6 +242,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-6d292b65f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "各社 ontology プロダクトの思想を比較する",
+      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-8da36a8974",
       "source": "sns",
       "sub_source": "Zenn",
@@ -282,21 +296,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
@@ -306,14 +305,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 121,
+      "score": 122,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 121
+      "hatena_count": 122
     },
     {
       "id": "qiita-5c0051828b",
