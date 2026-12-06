@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T19:33:14.494151+00:00",
+  "updated_at": "2026-12-06T20:05:22.847822+00:00",
   "count": 500,
   "items": [
     {
@@ -93,13 +93,13 @@
       "sub_source": "Qiita",
       "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
       "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-00f1d086c2",
@@ -500,13 +500,13 @@
       "sub_source": "Qiita",
       "title": "そろそろ Active Directory は終わりにしようか",
       "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-04T17:35:58+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-27bf1f50ec",
@@ -6740,13 +6740,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "zenn-6eba03fe8f",
