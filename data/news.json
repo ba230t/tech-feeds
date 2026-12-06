@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T01:05:22.218736+00:00",
+  "updated_at": "2026-12-06T01:34:27.506014+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
       "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 02:59:20 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-dd55b23480",
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "Skill / MCP と計測でたわむれる",
       "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 01:00:16 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-ceee3cbf1c",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "自分で作ったものをやめた話",
       "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 59,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 59
+      "hatena_count": 60
     },
     {
       "id": "zenn-bafb2b8de6",
@@ -6739,14 +6739,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 3,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 3
+      "hatena_count": 11
     },
     {
       "id": "zenn-9761f238ea",
@@ -6761,6 +6761,34 @@
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 292
+    },
+    {
+      "id": "zenn-b4f5a8a353",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今、Storybookのコードレビューでやっていること",
+      "url": "https://zenn.dev/skiyaki_dev/articles/a24dc6513b735e",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 09:46:08 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-1ed6f5ea5e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
+      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-4c2f938fac",
@@ -6791,34 +6819,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-239082bae4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-807cf6ba6f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-      "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3dc806fb62",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6838,13 +6838,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 20,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 20
+      "hatena_count": 22
     },
     {
       "id": "zenn-46b6cc90af",
@@ -6861,6 +6861,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-95694090b8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
+      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-fadaa52fca",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6873,20 +6887,6 @@
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
       "hatena_count": 40
-    },
-    {
-      "id": "zenn-bc55762232",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 8
     },
     {
       "id": "zenn-ddc543166d",

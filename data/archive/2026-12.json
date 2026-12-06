@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 59,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 59
+      "hatena_count": 60
     },
     {
       "id": "zenn-0e26a93db3",
@@ -132,13 +132,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 20,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 20
+      "hatena_count": 22
     },
     {
       "id": "zenn-ddc543166d",
@@ -155,18 +155,19 @@
       "hatena_count": 16
     },
     {
-      "id": "zenn-bc55762232",
+      "id": "zenn-bafb2b8de6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
-      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
-      "score": 8,
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
-      "hatena_count": 8
+      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
+      "severity": "high",
+      "hatena_count": 11
     },
     {
       "id": "zenn-5c0cbc0c71",
@@ -227,46 +228,59 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-239082bae4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
-      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-ceee3cbf1c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "自分で作ったものをやめた話",
       "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-8da36a8974",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Functional Vertical Slice Architecture というフロントエンドアーキテクチャのすすめ",
+      "url": "https://zenn.dev/imaimai17468/articles/c786a7991bc272",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 02:59:20 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-dd55b23480",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skill / MCP と計測でたわむれる",
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 01:00:16 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-1ed6f5ea5e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
+      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
       "hatena_count": 2
     },
     {
@@ -282,21 +296,6 @@
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
@@ -306,14 +305,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 3,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 3
+      "hatena_count": 11
     },
     {
       "id": "qiita-2df8bdbbda",
