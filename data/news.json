@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-06T20:05:22.847822+00:00",
+  "updated_at": "2026-12-06T20:33:17.134335+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-1fef97c660",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+      "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T20:08:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-e4b0244ae9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+      "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T17:10:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-45550be876",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "委託先 1 社への侵入が「1.8 億件の漏えい」に見える仕組み — KARTE の影響を 81 件の発表から調べた",
+      "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T17:10:07+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4d6bd54e85",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Microsoft Copilot が作るHTMLに、ちょっとした工夫を加えてみることにハマっている件",
+      "url": "https://qiita.com/yuyanz/items/8072ab2500b0eef8d3d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T16:42:46+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a7fa149627",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "e2eのexplore機能を使い、工夫してみた〜AIエージェント時代のE2E自動テストフレームワーク〜",
+      "url": "https://qiita.com/55ymzn/items/be957cc224cb50df84a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T15:06:20+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-5c0051828b",
       "source": "sns",
@@ -15,6 +85,34 @@
       ],
       "date": "2026-12-06T11:27:19+09:00",
       "severity": "high",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4a27c95907",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
+      "url": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T10:16:41+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5174aa0e10",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ",
+      "url": "https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:12:07+09:00",
       "hatena_count": 0
     },
     {
@@ -88,6 +186,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-20137f863c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Power BI Desktop for Appsを試してみた",
+      "url": "https://qiita.com/tsukapon/items/b03880f392c4d84d37d7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:07:13+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-5d8e306169",
       "source": "sns",
       "sub_source": "Qiita",
@@ -113,6 +225,20 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:03:59+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6ba9e9e90c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "\"あの人が辞める前に\" - Webex 会話丸ごと アーカイブツール (+自分用拡張)",
+      "url": "https://qiita.com/kikuta2055/items/28a28c08bff2e4498390?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:03:53+09:00",
       "hatena_count": 0
     },
     {
@@ -6260,140 +6386,6 @@
       "hatena_count": 0
     },
     {
-      "id": "jpcert-f8ab01062d",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のIvanti製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#17",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-36f4033d9d",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#18",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-f579d165ae",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のFortinet製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#19",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-ffb8a36cc4",
-      "source": "jpcert",
-      "title": "Weekly Report: Google Chromeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#20",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-5fa5b2fba4",
-      "source": "jpcert",
-      "title": "Weekly Report: SS1／SS1クラウドおよびそのODM製品rocoeyesにおける複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#21",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-9c88186a91",
-      "source": "jpcert",
-      "title": "Weekly Report: WebSAM WinShareにおける複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#22",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-1df7bffaac",
-      "source": "jpcert",
-      "title": "Weekly Report: KUSANAGIにおけるHTTPヘッダーインジェクションの脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#23",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-6cb1e1641e",
-      "source": "jpcert",
-      "title": "Weekly Report: JPCERT/CCが「インシデント調査報告書チェックリスト」を公開",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#24",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-eb595281a9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "RAGの「分からない」と参照元を自動検証するPython評価スクリプトの作り方",
-      "url": "https://qiita.com/takumi_engineer/items/8287c5fb775d834086a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-18T09:00:10+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-3630a63272",
       "source": "ipa",
       "title": "Oracle Java の脆弱性対策について(2026年11月)",
@@ -6740,13 +6732,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 45,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 45
+      "hatena_count": 46
     },
     {
       "id": "zenn-6eba03fe8f",
