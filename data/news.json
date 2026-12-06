@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T16:33:14.262463+00:00",
+  "updated_at": "2026-12-06T17:03:56.863483+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,20 +6693,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-6d292b65f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "各社 ontology プロダクトの思想を比較する",
-      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-cbe7a4871b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6726,13 +6712,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 36,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 36
+      "hatena_count": 34
     },
     {
       "id": "zenn-6eba03fe8f",
@@ -6747,21 +6733,6 @@
       ],
       "date": "Sat, 05 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-552d1bbe4e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性検知ツール作ってみた",
-      "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 09:14:00 GMT",
-      "severity": "high",
-      "hatena_count": 2
     },
     {
       "id": "zenn-8da36a8974",
@@ -6804,20 +6775,6 @@
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-aedd35e0dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "score": 74,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 22:15:26 GMT",
-      "hatena_count": 74
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -6882,13 +6839,13 @@
       "sub_source": "Zenn",
       "title": "マンションの屋上にStarlinkを置かせてもらった話",
       "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 5,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 5
+      "hatena_count": 4
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6947,6 +6904,34 @@
       "hatena_count": 17
     },
     {
+      "id": "zenn-99de004376",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "無料のCloudflareでMinecraftサーバーを動かす",
+      "url": "https://zenn.dev/yadokani389/articles/workers-ws-minecraft-20261202",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 15:00:07 GMT",
+      "hatena_count": 4
+    },
+    {
+      "id": "zenn-5c0cbc0c71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orca Botsが便利すぎたので色々作ってみた",
+      "url": "https://zenn.dev/contrea/articles/8f46067b3071da",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 01:00:22 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "zenn-0e26a93db3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6959,6 +6944,20 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 55
+    },
+    {
+      "id": "zenn-14d964e9a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI Slop登壇を、温かく見守ると状況が良くなるのだろうか",
+      "url": "https://zenn.dev/watany/articles/c71f53f8c99002",
+      "score": 145,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 30 Nov 2026 02:52:33 GMT",
+      "hatena_count": 145
     },
     {
       "id": "techracho-210acca6d6",
