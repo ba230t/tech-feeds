@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:33:17.620204+00:00",
+  "updated_at": "2026-12-06T06:08:01.872177+00:00",
   "count": 500,
   "items": [
     {
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 63,
+      "score": 66,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 63
+      "hatena_count": 66
     },
     {
       "id": "zenn-bafb2b8de6",
@@ -6739,14 +6739,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 48,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 48
+      "hatena_count": 60
     },
     {
       "id": "zenn-9761f238ea",
@@ -6810,13 +6810,13 @@
       "sub_source": "Zenn",
       "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
       "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 140,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 140
+      "hatena_count": 141
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6852,13 +6852,13 @@
       "sub_source": "Zenn",
       "title": "RustでLaravel作んな、PHPで所有権作んぞ",
       "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fadaa52fca",

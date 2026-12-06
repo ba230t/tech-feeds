@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 132,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n**AI・機械学習動向 (7件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. Claude Code のサブスクリプションで e2e を動かす\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. 47年前のPCでLLM\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n**AI・機械学習動向 (7件)**\n\n1. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n2. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n3. Claude Code のサブスクリプションで e2e を動かす\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. 47年前のPCでLLM\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
   "source_counts": {
     "sns": 106,
     "jpcert": 16,
@@ -27,6 +27,20 @@
       "hatena_count": 294
     },
     {
+      "id": "zenn-3dc806fb62",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "score": 141,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
+      "hatena_count": 141
+    },
+    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -41,32 +55,33 @@
       "hatena_count": 141
     },
     {
-      "id": "zenn-3dc806fb62",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 140,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 140
-    },
-    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 63,
+      "score": 66,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 63
+      "hatena_count": 66
+    },
+    {
+      "id": "zenn-bafb2b8de6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性判断AI Agentのおかげで安眠できる",
+      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
+      "score": 60,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
+      "severity": "high",
+      "hatena_count": 60
     },
     {
       "id": "zenn-0e26a93db3",
@@ -81,21 +96,6 @@
       ],
       "date": "Mon, 30 Nov 2026 23:04:15 GMT",
       "hatena_count": 55
-    },
-    {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 48,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 48
     },
     {
       "id": "techracho-10e1220cbf",
@@ -305,14 +305,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 48,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 48
+      "hatena_count": 60
     },
     {
       "id": "qiita-2df8bdbbda",
