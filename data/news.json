@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:05:03.887605+00:00",
+  "updated_at": "2026-12-06T10:33:14.768816+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,19 +6693,32 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-552d1bbe4e",
+      "id": "zenn-54cbb3845c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "脆弱性検知ツール作ってみた",
-      "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
-      "score": 1,
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 05 Dec 2026 09:14:00 GMT",
-      "severity": "high",
-      "hatena_count": 1
+      "date": "Sat, 05 Dec 2026 22:00:05 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-6eba03fe8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに任せて作った個人ツールたち",
+      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-8da36a8974",
@@ -6769,14 +6782,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 92,
+      "score": 94,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 92
+      "hatena_count": 94
     },
     {
       "id": "zenn-9761f238ea",
@@ -6791,20 +6804,6 @@
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 295
-    },
-    {
-      "id": "zenn-b4f5a8a353",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今、Storybookのコードレビューでやっていること",
-      "url": "https://zenn.dev/skiyaki_dev/articles/a24dc6513b735e",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 09:46:08 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-695dbfec92",
