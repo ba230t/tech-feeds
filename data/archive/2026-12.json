@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 292,
+      "score": 293,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 292
+      "hatena_count": 293
     },
     {
       "id": "zenn-14d964e9a1",
@@ -60,13 +60,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 61,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 61
+      "hatena_count": 63
     },
     {
       "id": "zenn-0e26a93db3",
@@ -127,33 +127,33 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-9d7dc966f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "47年前のPCでLLM",
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 23,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 23
-    },
-    {
       "id": "zenn-bafb2b8de6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 18,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 18
+      "hatena_count": 31
+    },
+    {
+      "id": "zenn-9d7dc966f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "47年前のPCでLLM",
+      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
+      "score": 26,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
+      "hatena_count": 26
     },
     {
       "id": "zenn-ddc543166d",
@@ -305,14 +305,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 18,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 18
+      "hatena_count": 31
     },
     {
       "id": "qiita-2df8bdbbda",
