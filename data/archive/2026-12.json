@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 132,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n2. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n3. Claude Code のサブスクリプションで e2e を動かす\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. 47年前のPCでLLM\n\n8. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (8件)**\n\n1. AI Slop登壇を、温かく見守ると状況が良くなるのだろうか\n\n2. この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった\n\n3. Claude Code のサブスクリプションで e2e を動かす\n\n4. AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n7. 47年前のPCでLLM\n\n8. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (2件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
   "source_counts": {
     "sns": 106,
     "jpcert": 16,
@@ -27,20 +27,6 @@
       "hatena_count": 290
     },
     {
-      "id": "zenn-3dc806fb62",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
-      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
-      "score": 141,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
-      "hatena_count": 141
-    },
-    {
       "id": "zenn-14d964e9a1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -55,18 +41,32 @@
       "hatena_count": 141
     },
     {
+      "id": "zenn-3dc806fb62",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "この一年、データサイエンスマネージャーの私の仕事はAIで大きく変わった",
+      "url": "https://zenn.dev/mkj/articles/deaf2850ac7e69",
+      "score": 140,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 15:00:40 GMT",
+      "hatena_count": 140
+    },
+    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 57,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 57
+      "hatena_count": 59
     },
     {
       "id": "zenn-0e26a93db3",
@@ -132,13 +132,13 @@
       "sub_source": "Zenn",
       "title": "47年前のPCでLLM",
       "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "zenn-ddc543166d",
@@ -153,6 +153,20 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 16
+    },
+    {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 8
     },
     {
       "id": "zenn-5c0cbc0c71",
@@ -228,6 +242,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-239082bae4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "全社のゼロトラストプロキシとSSL VPNをCloudflare One（Cloudflare Zero Trust）に移行した話",
+      "url": "https://zenn.dev/mixi/articles/6ac0b875241771",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 22:04:22 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-ceee3cbf1c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -239,20 +267,6 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-1ed6f5ea5e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Storybook の見た目の差分を GitHub Actions で PR ごとに確認できるようにした",
-      "url": "https://zenn.dev/pksha/articles/de30c8af29b068",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 06:16:17 GMT",
       "hatena_count": 2
     },
     {
@@ -283,20 +297,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
