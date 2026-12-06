@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T04:33:25.046713+00:00",
+  "updated_at": "2026-12-06T05:05:25.639434+00:00",
   "count": 500,
   "items": [
     {
@@ -6739,14 +6739,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 44,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 44
+      "hatena_count": 48
     },
     {
       "id": "zenn-9761f238ea",
@@ -6754,13 +6754,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 293,
+      "score": 294,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 293
+      "hatena_count": 294
     },
     {
       "id": "zenn-b4f5a8a353",
@@ -6789,20 +6789,6 @@
       ],
       "date": "Fri, 04 Dec 2026 06:16:17 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-4c2f938fac",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
-      "url": "https://zenn.dev/fusic/articles/36d293c5202806",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 00:06:50 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-695dbfec92",
@@ -6887,6 +6873,20 @@
       ],
       "date": "Thu, 03 Dec 2026 08:17:22 GMT",
       "hatena_count": 40
+    },
+    {
+      "id": "zenn-bc55762232",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+      "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 23:00:07 GMT",
+      "hatena_count": 8
     },
     {
       "id": "zenn-ddc543166d",
