@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:04:38.205269+00:00",
+  "updated_at": "2026-12-06T13:33:18.773370+00:00",
   "count": 500,
   "items": [
     {
@@ -6698,13 +6698,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 8,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 8
+      "hatena_count": 14
     },
     {
       "id": "zenn-6eba03fe8f",
@@ -6712,13 +6712,13 @@
       "sub_source": "Zenn",
       "title": "AIに任せて作った個人ツールたち",
       "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-8da36a8974",
@@ -6763,20 +6763,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-aedd35e0dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "score": 73,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 22:15:26 GMT",
-      "hatena_count": 73
-    },
-    {
       "id": "zenn-806f2eb6c9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6796,14 +6782,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 108,
+      "score": 111,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 108
+      "hatena_count": 111
     },
     {
       "id": "zenn-9761f238ea",
@@ -6811,13 +6797,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 295,
+      "score": 294,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 295
+      "hatena_count": 294
     },
     {
       "id": "zenn-695dbfec92",
@@ -6831,6 +6817,20 @@
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 00:00:13 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-06fcec31f3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
       "hatena_count": 2
     },
     {
