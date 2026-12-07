@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T14:05:58.331182+00:00",
+  "updated_at": "2026-12-07T14:33:30.926950+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,13 +6665,27 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 14,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 14
+      "hatena_count": 19
+    },
+    {
+      "id": "zenn-7c9a03c054",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -6854,21 +6868,6 @@
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
       "hatena_count": 71
-    },
-    {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 131,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 131
     },
     {
       "id": "zenn-9761f238ea",
