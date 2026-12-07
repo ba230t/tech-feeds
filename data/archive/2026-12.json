@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
   "total_articles": 166,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n**技術トレンド (4件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (5件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n5. フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計\n\n**技術トレンド (4件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
   "source_counts": {
     "sns": 140,
     "jpcert": 16,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 5,
+    "high": 4,
     "info": 15
   },
   "top_articles": [
@@ -25,21 +25,6 @@
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 299
-    },
-    {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 132,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 132
     },
     {
       "id": "zenn-54cbb3845c",
@@ -89,13 +74,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "techracho-10e1220cbf",
@@ -295,24 +280,24 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 132,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 132
-    },
     {
       "id": "qiita-5c0051828b",
       "source": "sns",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T15:33:17.656685+00:00",
+  "updated_at": "2026-12-07T16:05:52.365370+00:00",
   "count": 500,
   "items": [
     {
@@ -6674,6 +6674,20 @@
       "hatena_count": 19
     },
     {
+      "id": "zenn-7c9a03c054",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-b5cf2377a8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6847,28 +6861,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 71
-    },
-    {
-      "id": "zenn-bafb2b8de6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "脆弱性判断AI Agentのおかげで安眠できる",
-      "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 132,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 14:58:57 GMT",
-      "severity": "high",
-      "hatena_count": 132
+      "hatena_count": 72
     },
     {
       "id": "zenn-9761f238ea",
