@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-07T20:05:26.936634+00:00",
+  "updated_at": "2026-12-07T20:33:26.657714+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-ccfa2df9d1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "技術力という枷にハマった学生エンジニアへ",
+      "url": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T21:18:23+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-27a856a8ae",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
+      "url": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T20:08:35+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-a1cc2d2586",
       "source": "sns",
@@ -45,6 +73,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-9b4ad47d84",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "寝ている間に LLM が有望な売買ルールを探し続けるループを作った",
+      "url": "https://qiita.com/Koba_Anfield/items/ca2063a03f64d07a5406?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T07:11:52+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-ee2889b5b2",
       "source": "sns",
       "sub_source": "Qiita",
@@ -56,6 +98,34 @@
         "Qiita"
       ],
       "date": "2026-12-07T07:10:58+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-e6328ff0b1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "スクリプトの自己修復に向けて、AIでスモークテストを復旧できるか検証してみた",
+      "url": "https://qiita.com/sa_me/items/92302b56fd2a78df1b61?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T07:10:13+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5c71ed04aa",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "インシデント管理の自動化とAIによる初動対応の迅速化",
+      "url": "https://qiita.com/gyunyu_daisuki/items/3036fdaf49aef79278fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-07T07:04:36+09:00",
       "hatena_count": 0
     },
     {
@@ -211,6 +281,20 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:12:07+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-f75c98e436",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "LQA確認作業が楽になるツール作ってみた",
+      "url": "https://qiita.com/takuhin/items/a87b996a4565f046b78d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:11:33+09:00",
       "hatena_count": 0
     },
     {
@@ -6286,95 +6370,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-c48c151dac",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "世界最大級の純債権国で「財政出動すると円が暴落する」——為替と財政の行動経済学 : システム設計視点の行動経済学 (65)",
-      "url": "https://qiita.com/maskot1977/items/85c018c560e9371747f3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-18T10:14:44+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-c46b4e920c",
-      "source": "jpcert",
-      "title": "Weekly Report: N-able N-centralに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#1",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-b6c58bf59b",
-      "source": "jpcert",
-      "title": "Weekly Report: ImageMagickを利用したアプリケーションに任意のファイルの読み書きなどにつながる脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#2",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a940170082",
-      "source": "jpcert",
-      "title": "Weekly Report: Synology DiskStation Managerに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#3",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-720188f4c5",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のApple製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#4",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-b3cb60ee6b",
-      "source": "jpcert",
-      "title": "Weekly Report: PostgreSQLに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261118.html#5",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-18T09:15+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-3630a63272",
       "source": "ipa",
       "title": "Oracle Java の脆弱性対策について(2026年11月)",
@@ -6679,13 +6674,13 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-401fd283af",
@@ -6728,6 +6723,20 @@
       ],
       "date": "Mon, 07 Dec 2026 02:15:36 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-5b3f477222",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "url": "https://zenn.dev/gennei/articles/c930a338308701",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 01:09:25 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -6786,20 +6795,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-e2d5cd71a9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Microsoft Foundry の閉域構成を図解して、エージェントの通信経路や会話履歴の保存先について理解する",
-      "url": "https://zenn.dev/microsoft/articles/f1e3bca0b567fe",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 15:52:03 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-75e2f57f51",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6825,6 +6820,20 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-cbe7a4871b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Apps Scriptをローカルで開発する",
+      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -6882,20 +6891,6 @@
       ],
       "date": "Sat, 05 Dec 2026 01:00:16 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-806f2eb6c9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 72,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 72
     },
     {
       "id": "zenn-9761f238ea",
