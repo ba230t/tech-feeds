@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 166,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (5件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n5. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (3件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n**技術トレンド (4件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 140,
     "jpcert": 16,
@@ -61,13 +61,13 @@
       "sub_source": "Zenn",
       "title": "PRレビューのダブルミートプロキシ問題",
       "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-      "score": 95,
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 08:02:32 GMT",
-      "hatena_count": 95
+      "hatena_count": 96
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 67,
+      "score": 70,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 67
+      "hatena_count": 70
     },
     {
       "id": "techracho-10e1220cbf",
@@ -139,20 +139,6 @@
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
       "hatena_count": 19
-    },
-    {
-      "id": "zenn-ddc543166d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLMアプリケーション評価のアンチパターン7選",
-      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
-      "score": 17,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 01 Dec 2026 22:00:06 GMT",
-      "hatena_count": 17
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -211,6 +197,34 @@
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-178566d25c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-87b4be6b94",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+      "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 23:00:06 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-21de046e0e",
@@ -282,20 +296,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "qiita-5d8e306169",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
-      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
