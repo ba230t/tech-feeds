@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T11:05:37.414939+00:00",
+  "updated_at": "2026-12-07T11:33:36.901762+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,13 +6693,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "zenn-5af777b807",
@@ -6777,13 +6777,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 104,
+      "score": 105,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 104
+      "hatena_count": 105
     },
     {
       "id": "zenn-6eba03fe8f",
@@ -6861,14 +6861,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 130,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 130
+      "hatena_count": 131
     },
     {
       "id": "zenn-9761f238ea",
@@ -6890,13 +6890,13 @@
       "sub_source": "Zenn",
       "title": "マンションの屋上にStarlinkを置かせてもらった話",
       "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "zenn-9d7dc966f0",
