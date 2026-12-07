@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:50:39.346950+00:00",
+  "updated_at": "2026-12-07T07:07:48.083447+00:00",
   "count": 500,
   "items": [
     {
@@ -6816,13 +6816,13 @@
       "sub_source": "Zenn",
       "title": "PRレビューのダブルミートプロキシ問題",
       "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-      "score": 93,
+      "score": 95,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 08:02:32 GMT",
-      "hatena_count": 93
+      "hatena_count": 95
     },
     {
       "id": "zenn-dd55b23480",
@@ -6872,14 +6872,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 127,
+      "score": 128,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 127
+      "hatena_count": 128
     },
     {
       "id": "zenn-9761f238ea",
