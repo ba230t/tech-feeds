@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T08:36:43.152529+00:00",
+  "updated_at": "2026-12-07T09:07:33.206004+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,13 +6693,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 65,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 65
+      "hatena_count": 67
     },
     {
       "id": "zenn-5af777b807",
@@ -6890,13 +6890,13 @@
       "sub_source": "Zenn",
       "title": "マンションの屋上にStarlinkを置かせてもらった話",
       "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-9d7dc966f0",
@@ -6945,7 +6945,7 @@
       "source": "techracho",
       "title": "ISUCON2026に初参加しました",
       "url": "https://techracho.bpsinc.jp/konaga/2026_12_07/162785",
-      "score": 0,
+      "score": 1,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6953,7 +6953,7 @@
         "日本語"
       ],
       "date": "Mon, 07 Dec 2026 08:30:43 +0000",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "techracho-210acca6d6",
