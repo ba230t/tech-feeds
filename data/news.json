@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T17:33:10.248301+00:00",
+  "updated_at": "2026-12-07T18:06:05.372886+00:00",
   "count": 500,
   "items": [
     {
@@ -6660,18 +6660,46 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-178566d25c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
+    },
+    {
+      "id": "zenn-401fd283af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-7c9a03c054",
@@ -6688,18 +6716,46 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-b5cf2377a8",
+      "id": "zenn-43f724435e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-5b3f477222",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "url": "https://zenn.dev/gennei/articles/c930a338308701",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 01:09:25 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-b5cf2377a8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-87b4be6b94",
@@ -6716,6 +6772,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-452b6902e7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "スマホで操作できる赤外線リモコンを作ってみた",
+      "url": "https://zenn.dev/mametarox/articles/16e6e18c617752",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 22:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-79d4bee7c4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6728,20 +6798,6 @@
       ],
       "date": "Sun, 06 Dec 2026 16:13:16 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-b7c6f407ff",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "それ本当に配送計画問題で良いんですか？",
-      "url": "https://zenn.dev/optimind/articles/19c4b46545a1b2",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 15:12:40 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-75e2f57f51",
@@ -6758,20 +6814,6 @@
       "hatena_count": 83
     },
     {
-      "id": "zenn-5af777b807",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity：CoreCLR が来るので、C# 14 / .NET 10 までに増えた機能をおさらいする",
-      "url": "https://zenn.dev/ruccho/articles/unity-coreclr-features",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 15:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-21de046e0e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6783,6 +6825,20 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-cbe7a4871b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Apps Scriptをローカルで開発する",
+      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -6828,20 +6884,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-0f6abac850",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "PRレビューのダブルミートプロキシ問題",
-      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-      "score": 96,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 08:02:32 GMT",
-      "hatena_count": 96
-    },
-    {
       "id": "zenn-dd55b23480",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6854,20 +6896,6 @@
       ],
       "date": "Sat, 05 Dec 2026 01:00:16 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-806f2eb6c9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code のサブスクリプションで e2e を動かす",
-      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 72,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 72
     },
     {
       "id": "zenn-9761f238ea",
@@ -6884,20 +6912,6 @@
       "hatena_count": 299
     },
     {
-      "id": "zenn-695dbfec92",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
-      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
-      "score": 7,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 00:00:13 GMT",
-      "hatena_count": 7
-    },
-    {
       "id": "zenn-06fcec31f3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6910,20 +6924,6 @@
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
       "hatena_count": 21
-    },
-    {
-      "id": "zenn-9d7dc966f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "47年前のPCでLLM",
-      "url": "https://zenn.dev/churadata/articles/f1d7b6de0ee52e",
-      "score": 34,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 15:00:37 GMT",
-      "hatena_count": 34
     },
     {
       "id": "zenn-95694090b8",
