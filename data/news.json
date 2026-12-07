@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:34:22.089381+00:00",
+  "updated_at": "2026-12-07T02:07:30.831667+00:00",
   "count": 500,
   "items": [
     {
@@ -20,7 +20,7 @@
       "id": "qiita-e4b0244ae9",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
+      "title": "ブラウザのデータ保存、どれが安全なのか？ IndexedDB など7 種の保存先を「XSS耐性・容量・暗号化・リスク」で比較してみた（ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など）",
       "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -6671,6 +6671,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-b66e333435",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
+      "url": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 09:02:48 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-361a16f107",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "発表当日の朝30分で丸ごと作り直せる ― AIネイティブなスライド・動画資料づくり",
+      "url": "https://zenn.dev/nttdata_tech/articles/0e5de22811c1a3",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 03:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-21de046e0e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6732,13 +6760,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 93,
+      "score": 97,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 93
+      "hatena_count": 97
     },
     {
       "id": "zenn-6eba03fe8f",
@@ -6795,20 +6823,6 @@
       ],
       "date": "Fri, 04 Dec 2026 23:00:06 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-aedd35e0dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
-      "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "score": 77,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 22:15:26 GMT",
-      "hatena_count": 77
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -6936,20 +6950,6 @@
       ],
       "date": "Tue, 01 Dec 2026 22:00:06 GMT",
       "hatena_count": 17
-    },
-    {
-      "id": "zenn-0e26a93db3",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェント時代のE2E自動テストフレームワーク \"e2e\" について",
-      "url": "https://zenn.dev/ubie_dev/articles/81194bee65de6a",
-      "score": 55,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 30 Nov 2026 23:04:15 GMT",
-      "hatena_count": 55
     },
     {
       "id": "techracho-210acca6d6",
