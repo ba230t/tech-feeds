@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "total_articles": 155,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (5件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n5. Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）\n\n**技術トレンド (3件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話",
+  "total_articles": 166,
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (5件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n5. LLMアプリケーション評価のアンチパターン7選\n\n**技術トレンド (3件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話",
   "source_counts": {
-    "sns": 129,
+    "sns": 140,
     "jpcert": 16,
     "techracho": 10
   },
@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 296,
+      "score": 298,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 296
+      "hatena_count": 298
     },
     {
       "id": "zenn-bafb2b8de6",
@@ -32,14 +32,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 128,
+      "score": 130,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 128
+      "hatena_count": 130
     },
     {
       "id": "zenn-54cbb3845c",
@@ -47,13 +47,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 105,
+      "score": 104,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 105
+      "hatena_count": 104
     },
     {
       "id": "zenn-0f6abac850",
@@ -75,13 +75,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 70,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 70
+      "hatena_count": 71
     },
     {
       "id": "zenn-75e2f57f51",
@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 60,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 60
+      "hatena_count": 65
     },
     {
       "id": "techracho-10e1220cbf",
@@ -125,21 +125,6 @@
       ],
       "date": "Thu, 03 Dec 2026 15:00:37 GMT",
       "hatena_count": 34
-    },
-    {
-      "id": "techracho-4b67c39e4f",
-      "source": "techracho",
-      "title": "Rails: DHHがRails World 2026キーノートで「語らなかった」部分とは（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_12/161307",
-      "score": 33,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Thu, 12 Nov 2026 08:30:57 +0000",
-      "hatena_count": 33
     },
     {
       "id": "zenn-06fcec31f3",
@@ -228,6 +213,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-21de046e0e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "履歴学習を実現するニューラルかな漢字変換モデル「nagamochi-v1」",
+      "url": "https://zenn.dev/azookey/articles/1f566c7167b6e4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 02:01:28 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-6d292b65f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -306,14 +305,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性判断AI Agentのおかげで安眠できる",
       "url": "https://zenn.dev/wwwave/articles/9ceb0469e24c1e",
-      "score": 128,
+      "score": 130,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 14:58:57 GMT",
       "severity": "high",
-      "hatena_count": 128
+      "hatena_count": 130
     },
     {
       "id": "qiita-5c0051828b",
