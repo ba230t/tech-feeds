@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 166,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (3件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. マンションの屋上にStarlinkを置かせてもらった話\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. 各社 ontology プロダクトの思想を比較する\n\n6. Skill / MCP と計測でたわむれる",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. マンションの屋上にStarlinkを置かせてもらった話\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. 各社 ontology プロダクトの思想を比較する",
   "source_counts": {
     "sns": 140,
     "jpcert": 16,
@@ -53,6 +53,20 @@
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
       "hatena_count": 83
+    },
+    {
+      "id": "zenn-806f2eb6c9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code のサブスクリプションで e2e を動かす",
+      "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+      "score": 72,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 15:53:37 GMT",
+      "hatena_count": 72
     },
     {
       "id": "techracho-10e1220cbf",
@@ -209,20 +223,6 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-cbe7a4871b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Apps Scriptをローカルで開発する",
-      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
