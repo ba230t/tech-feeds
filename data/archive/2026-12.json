@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 172,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (3件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n4. Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編\n\n5. 各社 ontology プロダクトの思想を比較する\n\n6. Skill / MCP と計測でたわむれる",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (3件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編\n\n6. 各社 ontology プロダクトの思想を比較する",
   "source_counts": {
     "sns": 146,
     "jpcert": 16,
@@ -82,6 +82,20 @@
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
       "hatena_count": 23
+    },
+    {
+      "id": "zenn-06fcec31f3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マンションの屋上にStarlinkを置かせてもらった話",
+      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
+      "score": 21,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
+      "hatena_count": 21
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -212,6 +226,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-cbe7a4871b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Apps Scriptをローカルで開発する",
+      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-6eba03fe8f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -266,34 +294,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],
