@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T21:33:10.543552+00:00",
+  "updated_at": "2026-12-07T22:05:01.762200+00:00",
   "count": 500,
   "items": [
     {
@@ -6669,18 +6669,32 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-0e037c11da",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
+      "url": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 07:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-178566d25c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 21,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 21
+      "hatena_count": 23
     },
     {
       "id": "zenn-401fd283af",
@@ -6722,6 +6736,20 @@
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 02:15:36 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-b58e77c1e5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "445KBの自作AIで、日本語も英語もなぞり入力できるようにした話 — データゼロからAndroidキーボードに載せるまで",
+      "url": "https://zenn.dev/4g/articles/e68a37bc57bffc",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 01:46:56 GMT",
       "hatena_count": 1
     },
     {
@@ -6786,13 +6814,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
       "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 16:13:16 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-75e2f57f51",
@@ -6820,20 +6848,6 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-cbe7a4871b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Apps Scriptをローカルで開発する",
-      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -6905,20 +6919,6 @@
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 300
-    },
-    {
-      "id": "zenn-06fcec31f3",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マンションの屋上にStarlinkを置かせてもらった話",
-      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 21
     },
     {
       "id": "zenn-95694090b8",
