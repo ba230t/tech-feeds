@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 166,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n**技術トレンド (4件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性判断AI Agentのおかげで安眠できる\n\n2. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Claude Code のサブスクリプションで e2e を動かす\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 47年前のPCでLLM\n\n**技術トレンド (4件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
   "source_counts": {
     "sns": 140,
     "jpcert": 16,
@@ -73,15 +73,15 @@
       "id": "zenn-75e2f57f51",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 79,
+      "score": 81,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 79
+      "hatena_count": 81
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -146,13 +146,27 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 11,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 11
+      "hatena_count": 14
+    },
+    {
+      "id": "zenn-695dbfec92",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+      "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+      "score": 7,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 04 Dec 2026 00:00:13 GMT",
+      "hatena_count": 7
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -185,6 +199,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-6d292b65f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "各社 ontology プロダクトの思想を比較する",
+      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-dd55b23480",
       "source": "sns",
       "sub_source": "Zenn",
@@ -196,20 +224,6 @@
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 01:00:16 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-ceee3cbf1c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自分で作ったものをやめた話",
-      "url": "https://zenn.dev/genda_jp/articles/35b17f3aa32b76",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 23:00:06 GMT",
       "hatena_count": 3
     },
     {
@@ -227,6 +241,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-b7c6f407ff",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "それ本当に配送計画問題で良いんですか？",
+      "url": "https://zenn.dev/optimind/articles/19c4b46545a1b2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 15:12:40 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-21de046e0e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -238,20 +266,6 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-6d292b65f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "各社 ontology プロダクトの思想を比較する",
-      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -280,21 +294,6 @@
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
