@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 297,
+      "score": 296,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 297
+      "hatena_count": 296
     },
     {
       "id": "zenn-bafb2b8de6",
@@ -242,6 +242,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-6eba03fe8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに任せて作った個人ツールたち",
+      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 15:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-95694090b8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -282,20 +296,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
     }
   ],

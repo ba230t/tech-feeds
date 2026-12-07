@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T07:07:48.083447+00:00",
+  "updated_at": "2026-12-07T07:35:17.326025+00:00",
   "count": 500,
   "items": [
     {
@@ -6802,13 +6802,13 @@
       "sub_source": "Zenn",
       "title": "AIに任せて作った個人ツールたち",
       "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 15:00:07 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-0f6abac850",
@@ -6887,13 +6887,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 297,
+      "score": 296,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 297
+      "hatena_count": 296
     },
     {
       "id": "zenn-06fcec31f3",
