@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T01:05:49.994651+00:00",
+  "updated_at": "2026-12-07T01:34:22.089381+00:00",
   "count": 500,
   "items": [
     {
@@ -6732,13 +6732,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 91,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 91
+      "hatena_count": 93
     },
     {
       "id": "zenn-6eba03fe8f",
@@ -6802,13 +6802,13 @@
       "sub_source": "Zenn",
       "title": "AI特徴量や分析ログが飽和する時代に DuckDB × S3 で作る低コスト時系列データレイクとその活用方法",
       "url": "https://zenn.dev/gamella/articles/4b5cdb7db100fc",
-      "score": 76,
+      "score": 77,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 22:15:26 GMT",
-      "hatena_count": 76
+      "hatena_count": 77
     },
     {
       "id": "zenn-806f2eb6c9",
@@ -6816,13 +6816,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code のサブスクリプションで e2e を動かす",
       "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
-      "score": 69,
+      "score": 70,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 15:53:37 GMT",
-      "hatena_count": 69
+      "hatena_count": 70
     },
     {
       "id": "zenn-bafb2b8de6",
@@ -6873,13 +6873,13 @@
       "sub_source": "Zenn",
       "title": "マンションの屋上にStarlinkを置かせてもらった話",
       "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-9d7dc966f0",
