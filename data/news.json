@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T10:05:23.685455+00:00",
+  "updated_at": "2026-12-07T10:33:27.382815+00:00",
   "count": 500,
   "items": [
     {
@@ -6660,20 +6660,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-178566d25c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-b5cf2377a8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6702,32 +6688,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-79d4bee7c4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-75e2f57f51",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 70,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 70
+      "hatena_count": 72
     },
     {
       "id": "zenn-5af777b807",
@@ -6741,6 +6713,20 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-b66e333435",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWS Context をマネジメントコンソールでひと通り触ってみた",
+      "url": "https://zenn.dev/aws_japan/articles/f150a96c913d8a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 09:02:48 GMT",
       "hatena_count": 0
     },
     {
@@ -6939,6 +6925,20 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-ddc543166d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LLMアプリケーション評価のアンチパターン7選",
+      "url": "https://zenn.dev/aishift/articles/7246500ac3064f",
+      "score": 17,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 01 Dec 2026 22:00:06 GMT",
+      "hatena_count": 17
     },
     {
       "id": "techracho-60ccf7d64a",
