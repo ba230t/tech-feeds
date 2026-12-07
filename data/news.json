@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T23:05:27.500310+00:00",
+  "updated_at": "2026-12-07T23:33:10.621544+00:00",
   "count": 500,
   "items": [
     {
@@ -6674,13 +6674,13 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 23,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 23
+      "hatena_count": 24
     },
     {
       "id": "zenn-401fd283af",
@@ -6744,13 +6744,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-87b4be6b94",
@@ -6800,13 +6800,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 84,
+      "score": 85,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 84
+      "hatena_count": 85
     },
     {
       "id": "zenn-21de046e0e",
@@ -6898,13 +6898,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 300,
+      "score": 301,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 300
+      "hatena_count": 301
     },
     {
       "id": "zenn-06fcec31f3",
