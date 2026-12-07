@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T05:06:10.017539+00:00",
+  "updated_at": "2026-12-07T05:34:22.772627+00:00",
   "count": 500,
   "items": [
     {
@@ -6671,6 +6671,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-87b4be6b94",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+      "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 23:00:06 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-75e2f57f51",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「パッチが出てから守る」では遅い。フロンティアAI時代のセキュリティ設計を考える",
+      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
+      "score": 54,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 15:00:07 GMT",
+      "hatena_count": 54
+    },
+    {
       "id": "zenn-b66e333435",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6713,20 +6741,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-cbe7a4871b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Apps Scriptをローカルで開発する",
-      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-6d292b65f0",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6739,20 +6753,6 @@
       ],
       "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-10f9e54273",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「設計書って何を書いたらいいの？」と思ったときに読む本で考えたこと",
-      "url": "https://zenn.dev/yoshipon_tech/articles/e075532c1e9b71",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 23:48:36 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-54cbb3845c",
@@ -6781,6 +6781,21 @@
       ],
       "date": "Sat, 05 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-552d1bbe4e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性検知ツール作ってみた",
+      "url": "https://zenn.dev/wwwave/articles/25eedc6bb7a468",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 09:14:00 GMT",
+      "severity": "high",
+      "hatena_count": 2
     },
     {
       "id": "zenn-8da36a8974",
@@ -6922,20 +6937,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-fadaa52fca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravity で始めるエージェントスウォーム開発（前編）：なぜスウォームなのか、/swarm で何ができるか",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part1",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 08:17:22 GMT",
-      "hatena_count": 40
     },
     {
       "id": "zenn-ddc543166d",
