@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T03:06:04.093366+00:00",
+  "updated_at": "2026-12-08T03:33:22.502516+00:00",
   "count": 500,
   "items": [
     {
@@ -6716,13 +6716,13 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 11,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 11
+      "hatena_count": 14
     },
     {
       "id": "zenn-0e037c11da",
@@ -6758,13 +6758,13 @@
       "sub_source": "Zenn",
       "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
       "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-02ee5f5d94",
@@ -6828,13 +6828,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 40,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 40
+      "hatena_count": 51
     },
     {
       "id": "zenn-87b4be6b94",

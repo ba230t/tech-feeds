@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 172,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 146,
     "jpcert": 16,
@@ -55,6 +55,20 @@
       "hatena_count": 86
     },
     {
+      "id": "zenn-b5cf2377a8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "score": 51,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "hatena_count": 51
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -68,20 +82,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-b5cf2377a8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 40
     },
     {
       "id": "zenn-178566d25c",
@@ -103,13 +103,27 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 11,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 11
+      "hatena_count": 14
+    },
+    {
+      "id": "zenn-401fd283af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -125,20 +139,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-401fd283af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
