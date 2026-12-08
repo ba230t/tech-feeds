@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 19,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 19
+      "hatena_count": 24
     },
     {
       "id": "zenn-00a4cfef06",
@@ -103,13 +103,13 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -254,6 +254,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-6eba03fe8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに任せて作った個人ツールたち",
+      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 15:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-95694090b8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -281,20 +295,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "qiita-5d8e306169",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
-      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
