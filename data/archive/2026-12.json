@@ -70,6 +70,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-b5cf2377a8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "score": 31,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "hatena_count": 31
+    },
+    {
       "id": "zenn-178566d25c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -82,20 +96,6 @@
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
       "hatena_count": 26
-    },
-    {
-      "id": "zenn-b5cf2377a8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 24,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 24
     },
     {
       "id": "zenn-00a4cfef06",
@@ -170,34 +170,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-6d292b65f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "各社 ontology プロダクトの思想を比較する",
-      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-dd55b23480",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Skill / MCP と計測でたわむれる",
-      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 01:00:16 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
@@ -254,20 +226,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-6eba03fe8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに任せて作った個人ツールたち",
-      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 15:00:07 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-95694090b8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -295,6 +253,48 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "qiita-5d8e306169",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
+      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:04:36+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-2df33e7284",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "そろそろ Active Directory は終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-04T17:35:58+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
