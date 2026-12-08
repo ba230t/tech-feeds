@@ -75,13 +75,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 31,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 31
+      "hatena_count": 37
     },
     {
       "id": "zenn-178566d25c",
@@ -103,13 +103,13 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -167,6 +167,34 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 16:13:16 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-6d292b65f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "各社 ontology プロダクトの思想を比較する",
+      "url": "https://zenn.dev/aishift/articles/22a98ea5311bed",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-dd55b23480",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Skill / MCP と計測でたわむれる",
+      "url": "https://zenn.dev/google_cloud_jp/articles/8a7c677525092b",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 01:00:16 GMT",
       "hatena_count": 3
     },
     {
@@ -266,34 +294,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],
