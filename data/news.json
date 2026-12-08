@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T11:05:16.375353+00:00",
+  "updated_at": "2026-12-08T11:33:15.632598+00:00",
   "count": 500,
   "items": [
     {
@@ -6655,6 +6655,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-c3f17ca7c2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
+      "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 23:30:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-08df0be836",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6674,13 +6688,27 @@
       "sub_source": "Zenn",
       "title": "僕の考える最強の競馬AI",
       "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-b7e2ad07a0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Strands Evals Harness Optimization でエージェントを最適化しよう",
+      "url": "https://zenn.dev/aws_japan/articles/strands-harness-optimizer",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 14:52:25 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-f8fc0c4f5e",
@@ -6702,13 +6730,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-00a4cfef06",
@@ -6723,34 +6751,6 @@
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
       "hatena_count": 32
-    },
-    {
-      "id": "zenn-c6cdc2d22e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Laravel Rustの開発生産性を検証していたら、本家のコンパイル性能を改善することになった",
-      "url": "https://zenn.dev/shm_7ec/articles/laravel-rust-compile-time",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 11:13:34 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-0e037c11da",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
-      "url": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 07:00:05 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-178566d25c",
@@ -6781,18 +6781,18 @@
       "hatena_count": 8
     },
     {
-      "id": "zenn-43f724435e",
+      "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
-      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
-      "score": 2,
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
-      "hatena_count": 2
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-5b3f477222",
@@ -6814,13 +6814,27 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 69,
+      "score": 70,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 69
+      "hatena_count": 70
+    },
+    {
+      "id": "zenn-7dc6d0103b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
+      "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+      "score": 29,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:06 GMT",
+      "hatena_count": 29
     },
     {
       "id": "zenn-87b4be6b94",
@@ -6884,27 +6898,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 111,
+      "score": 112,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 111
-    },
-    {
-      "id": "zenn-0f6abac850",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "PRレビューのダブルミートプロキシ問題",
-      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
-      "score": 99,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 08:02:32 GMT",
-      "hatena_count": 99
+      "hatena_count": 112
     },
     {
       "id": "zenn-9761f238ea",
