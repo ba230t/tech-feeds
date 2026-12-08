@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T16:33:19.409125+00:00",
+  "updated_at": "2026-12-08T17:05:16.549840+00:00",
   "count": 500,
   "items": [
     {
@@ -6669,6 +6669,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-46f1f74979",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Is QA dead?",
+      "url": "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 02:31:11 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-cecf56310f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する",
+      "url": "https://zenn.dev/dataheroes/articles/6977e495d6e046",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 01:07:19 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-c3f17ca7c2",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6688,13 +6716,13 @@
       "sub_source": "Zenn",
       "title": "SOC2レポート取得にまつわるあれこれ",
       "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 16:16:50 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-8d35e0b6cb",
@@ -6709,34 +6737,6 @@
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-776c4ef82a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Projects の指示と skill を1つの GitHub リポジトリでそろえる「projects-core」",
-      "url": "https://zenn.dev/u1/articles/projects-core-config-sync",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 15:23:23 GMT",
-      "hatena_count": 11
-    },
-    {
-      "id": "zenn-b7e2ad07a0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Strands Evals Harness Optimization でエージェントを最適化しよう",
-      "url": "https://zenn.dev/aws_japan/articles/strands-harness-optimizer",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 14:52:25 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-f8fc0c4f5e",
@@ -6781,6 +6781,20 @@
       "hatena_count": 34
     },
     {
+      "id": "zenn-911add6d20",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
+      "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 09:24:34 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-178566d25c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6795,18 +6809,18 @@
       "hatena_count": 30
     },
     {
-      "id": "zenn-401fd283af",
+      "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 8,
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 8
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-5b3f477222",
@@ -6863,20 +6877,6 @@
       ],
       "date": "Sun, 06 Dec 2026 16:13:16 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-75e2f57f51",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
-      "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 88,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 88
     },
     {
       "id": "zenn-21de046e0e",
