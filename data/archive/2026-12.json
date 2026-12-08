@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 172,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (3件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. ハーネスエンジニアリングの定義を知っておこう\n\n5. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 146,
     "jpcert": 16,
@@ -41,6 +41,20 @@
       "hatena_count": 110
     },
     {
+      "id": "zenn-0f6abac850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "score": 97,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 08:02:32 GMT",
+      "hatena_count": 97
+    },
+    {
       "id": "zenn-75e2f57f51",
       "source": "sns",
       "sub_source": "Zenn",
@@ -60,13 +74,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 55,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 55
+      "hatena_count": 60
     },
     {
       "id": "techracho-10e1220cbf",
@@ -103,13 +117,13 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 23,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 23
+      "hatena_count": 25
     },
     {
       "id": "zenn-401fd283af",
@@ -117,13 +131,13 @@
       "sub_source": "Zenn",
       "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
       "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -139,6 +153,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-79d4bee7c4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
+      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
@@ -167,34 +195,6 @@
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-7c9a03c054",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-79d4bee7c4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
       "hatena_count": 3
     },
     {
