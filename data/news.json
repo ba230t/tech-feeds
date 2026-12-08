@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T07:33:36.475282+00:00",
+  "updated_at": "2026-12-08T08:06:43.416635+00:00",
   "count": 500,
   "items": [
     {
@@ -6716,13 +6716,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-00a4cfef06",
@@ -6814,13 +6814,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 66,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 66
+      "hatena_count": 67
     },
     {
       "id": "zenn-87b4be6b94",
