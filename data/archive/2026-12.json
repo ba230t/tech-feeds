@@ -46,13 +46,13 @@
       "sub_source": "Zenn",
       "title": "「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える",
       "url": "https://zenn.dev/nttdata_tech/articles/4df5c4e7577f64",
-      "score": 85,
+      "score": 86,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 15:00:07 GMT",
-      "hatena_count": 85
+      "hatena_count": 86
     },
     {
       "id": "techracho-10e1220cbf",
@@ -75,13 +75,13 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 24,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 24
+      "hatena_count": 26
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -89,13 +89,13 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 15,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 15
+      "hatena_count": 19
     },
     {
       "id": "zenn-00a4cfef06",
@@ -103,13 +103,13 @@
       "sub_source": "Zenn",
       "title": "ハーネスエンジニアリングの定義を知っておこう",
       "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -212,6 +212,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-43f724435e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-87b4be6b94",
       "source": "sns",
       "sub_source": "Zenn",
@@ -237,20 +251,6 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-6eba03fe8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに任せて作った個人ツールたち",
-      "url": "https://zenn.dev/babyjob/articles/introduction-to-personal-tools",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 05 Dec 2026 15:00:07 GMT",
       "hatena_count": 2
     },
     {
