@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T21:33:13.021715+00:00",
+  "updated_at": "2026-12-08T22:04:12.003350+00:00",
   "count": 500,
   "items": [
     {
@@ -6758,13 +6758,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 35,
+      "score": 36,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 35
+      "hatena_count": 36
     },
     {
       "id": "zenn-00a4cfef06",
@@ -6912,13 +6912,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 303,
+      "score": 304,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 303
+      "hatena_count": 304
     },
     {
       "id": "zenn-95694090b8",
