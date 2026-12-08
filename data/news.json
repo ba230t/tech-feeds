@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:33:09.108788+00:00",
+  "updated_at": "2026-12-08T20:05:24.683245+00:00",
   "count": 500,
   "items": [
     {
@@ -6809,6 +6809,20 @@
       "hatena_count": 30
     },
     {
+      "id": "zenn-401fd283af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "hatena_count": 8
+    },
+    {
       "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6863,20 +6877,6 @@
       ],
       "date": "Sun, 06 Dec 2026 23:00:06 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-79d4bee7c4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
-      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-21de046e0e",
