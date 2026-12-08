@@ -1,7 +1,49 @@
 {
-  "updated_at": "2026-12-08T20:05:24.683245+00:00",
+  "updated_at": "2026-12-08T20:33:29.104515+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-ffd3e09590",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "最近私が知ったMicrosoft Copilotで認知負荷を減らす方法を君たちはまだ知らない",
+      "url": "https://qiita.com/yuyanz/items/c6b957ed738457b2057e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-08T22:21:54+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4d3362d0ae",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "徳丸本第3版発刊のお知らせ",
+      "url": "https://qiita.com/ockeghem/items/4299d694903a32296018?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-08T16:13:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-74d60c915b",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【AWS re:Invent 2026 まとめ】結局どれが大事？厳選50アップデート＆注目5機能を実機検証してみた",
+      "url": "https://qiita.com/KyoyaNishida/items/0c1c506240fec978caf0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-08T14:34:13+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-6298a3a9f3",
       "source": "sns",
@@ -42,6 +84,34 @@
         "Qiita"
       ],
       "date": "2026-12-08T07:12:54+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a3650ea33e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "blueMSX+ を開発・公開した話",
+      "url": "https://qiita.com/hesoten_msx/items/e0ddf61fa8857c4e135d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-08T07:12:08+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-f18c45e7d0",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【本気で学ぶOCI】動画や音楽をOCIのObject Storageだけで配信してみた",
+      "url": "https://qiita.com/na-tamura/items/b9d4e961efec5692ca22?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-08T07:10:38+09:00",
       "hatena_count": 0
     },
     {
@@ -6270,48 +6340,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-3fd0eed193",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "SharePoint リスト – 新アプリ生成テンプレート",
-      "url": "https://qiita.com/yamad365/items/573a361f3680522808b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-19T08:03:50+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-5d60ee0f54",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "紫のうさぎ3DモデルとアニメーションPurple Rabbit",
-      "url": "https://qiita.com/yangon/items/82ccc38c04c3ea1e8d3b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-19T07:04:51+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-216e2aea56",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ソフトウェアは生き物である。",
-      "url": "https://qiita.com/ruui/items/7f5692b58c295959ab48?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-19T07:03:55+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-155c365440",
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）",
@@ -6340,34 +6368,6 @@
       "severity": "medium",
       "date": "2026-11-19T00:00:00+09:00",
       "hatena_count": 57
-    },
-    {
-      "id": "qiita-2f4a7defd4",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AWS JumpStart2026参加レポート",
-      "url": "https://qiita.com/inorin__62/items/68fcb017ab4b6bfd9c08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-18T23:12:33+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-630aa2abd5",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【実験】Direct Connectの片系を落とすと、実際どれくらいで切り替わり、行きと戻りはどの回線を通るのか",
-      "url": "https://qiita.com/sh_fukatsu/items/5a069f9fce99a86efb05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-18T22:42:33+09:00",
-      "hatena_count": 0
     },
     {
       "id": "ipa-3630a63272",
