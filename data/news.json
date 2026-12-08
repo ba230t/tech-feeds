@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T19:04:37.149989+00:00",
+  "updated_at": "2026-12-08T19:33:09.108788+00:00",
   "count": 500,
   "items": [
     {
@@ -6730,13 +6730,13 @@
       "sub_source": "Zenn",
       "title": "僕の考える最強の競馬AI",
       "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-f8fc0c4f5e",
@@ -6758,13 +6758,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 33,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 33
+      "hatena_count": 34
     },
     {
       "id": "zenn-00a4cfef06",
@@ -6809,32 +6809,18 @@
       "hatena_count": 30
     },
     {
-      "id": "zenn-401fd283af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 8
-    },
-    {
       "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
       "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 02:47:00 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-5b3f477222",
@@ -6877,6 +6863,20 @@
       ],
       "date": "Sun, 06 Dec 2026 23:00:06 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-79d4bee7c4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-21de046e0e",

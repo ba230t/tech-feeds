@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 186,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n5. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. GitHub AppのSingle fileパーミッションが地味に便利な件\n\n6. Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
   "source_counts": {
     "sns": 160,
     "jpcert": 16,
@@ -70,6 +70,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-13f150e0e6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
+      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
+      "score": 34,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 14:02:27 GMT",
+      "hatena_count": 34
+    },
+    {
       "id": "zenn-00a4cfef06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -84,20 +98,6 @@
       "hatena_count": 34
     },
     {
-      "id": "zenn-13f150e0e6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 33
-    },
-    {
       "id": "zenn-178566d25c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -110,20 +110,6 @@
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
       "hatena_count": 30
-    },
-    {
-      "id": "zenn-401fd283af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
-      "hatena_count": 8
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -141,6 +127,34 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-7c9a03c054",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 4
+    },
+    {
+      "id": "zenn-79d4bee7c4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+      "url": "https://zenn.dev/google_cloud_jp/articles/software-factory-gke-01",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 16:13:16 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -154,6 +168,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-8d35e0b6cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "僕の考える最強の競馬AI",
+      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 15:33:08 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-911add6d20",
@@ -170,20 +198,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-7c9a03c054",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-95694090b8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -196,20 +210,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-8d35e0b6cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "僕の考える最強の競馬AI",
-      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-5b3f477222",
