@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T10:33:42.628704+00:00",
+  "updated_at": "2026-12-08T11:05:16.375353+00:00",
   "count": 500,
   "items": [
     {
@@ -6655,20 +6655,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-c3f17ca7c2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
-      "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 23:30:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-08df0be836",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6695,20 +6681,6 @@
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-b7e2ad07a0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Strands Evals Harness Optimization でエージェントを最適化しよう",
-      "url": "https://zenn.dev/aws_japan/articles/strands-harness-optimizer",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 14:52:25 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-f8fc0c4f5e",
@@ -6753,18 +6725,32 @@
       "hatena_count": 32
     },
     {
-      "id": "zenn-911add6d20",
+      "id": "zenn-c6cdc2d22e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
-      "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
+      "title": "Laravel Rustの開発生産性を検証していたら、本家のコンパイル性能を改善することになった",
+      "url": "https://zenn.dev/shm_7ec/articles/laravel-rust-compile-time",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 09:24:34 GMT",
+      "date": "Mon, 07 Dec 2026 11:13:34 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-0e037c11da",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
+      "url": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 07:00:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-178566d25c",
@@ -6795,18 +6781,18 @@
       "hatena_count": 8
     },
     {
-      "id": "zenn-7c9a03c054",
+      "id": "zenn-43f724435e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-      "score": 3,
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
-      "hatena_count": 3
+      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-5b3f477222",
@@ -6907,18 +6893,32 @@
       "hatena_count": 111
     },
     {
+      "id": "zenn-0f6abac850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "score": 99,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 08:02:32 GMT",
+      "hatena_count": 99
+    },
+    {
       "id": "zenn-9761f238ea",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 302,
+      "score": 303,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 302
+      "hatena_count": 303
     },
     {
       "id": "zenn-95694090b8",

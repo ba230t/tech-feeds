@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 186,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. PRレビューのダブルミートプロキシ問題\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n5. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
   "source_counts": {
     "sns": 160,
     "jpcert": 16,
@@ -18,13 +18,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 302,
+      "score": 303,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 302
+      "hatena_count": 303
     },
     {
       "id": "zenn-54cbb3845c",
@@ -39,6 +39,20 @@
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
       "hatena_count": 111
+    },
+    {
+      "id": "zenn-0f6abac850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "PRレビューのダブルミートプロキシ問題",
+      "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+      "score": 99,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 08:02:32 GMT",
+      "hatena_count": 99
     },
     {
       "id": "zenn-75e2f57f51",
@@ -184,20 +198,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-7c9a03c054",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-95694090b8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -210,6 +210,20 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-43f724435e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
+      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-5b3f477222",
@@ -280,20 +294,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
     }
   ],
