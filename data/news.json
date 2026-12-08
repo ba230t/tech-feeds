@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-08T22:33:19.253144+00:00",
+  "updated_at": "2026-12-08T23:05:07.401071+00:00",
   "count": 500,
   "items": [
     {
@@ -6669,17 +6669,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-acb4a7c8d4",
+      "id": "zenn-46f1f74979",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Aurora PostgreSQL のデータベースブランチと Lambda Web Functions で PR ごとのプレビュー環境を作る",
-      "url": "https://zenn.dev/aws_japan/articles/aurora-branch-lambda-web-preview",
+      "title": "Is QA dead?",
+      "url": "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 03:20:38 GMT",
+      "date": "Tue, 08 Dec 2026 02:31:11 GMT",
       "hatena_count": 0
     },
     {
@@ -6758,13 +6758,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "zenn-00a4cfef06",
@@ -6809,6 +6809,20 @@
       "hatena_count": 30
     },
     {
+      "id": "zenn-401fd283af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "hatena_count": 8
+    },
+    {
       "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6849,20 +6863,6 @@
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
       "hatena_count": 73
-    },
-    {
-      "id": "zenn-7dc6d0103b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
-      "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
-      "score": 30,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:06 GMT",
-      "hatena_count": 30
     },
     {
       "id": "zenn-87b4be6b94",
