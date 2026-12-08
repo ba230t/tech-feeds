@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 172,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n4. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. マンションの屋上にStarlinkを置かせてもらった話\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. Google Cloud で作るソフトウェアファクトリー #1：エージェントの実行基盤構築編",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 「パッチが出てから守る」では遅い。AI時代のセキュリティ設計を考える\n\n**AI・機械学習動向 (4件)**\n\n1. 仕様書を、AI が読める形にした：取得・整形・振り分けの設計\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. 「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
   "source_counts": {
     "sns": 146,
     "jpcert": 16,
@@ -32,13 +32,13 @@
       "sub_source": "Zenn",
       "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
       "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
-      "score": 107,
+      "score": 108,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 05 Dec 2026 22:00:05 GMT",
-      "hatena_count": 107
+      "hatena_count": 108
     },
     {
       "id": "zenn-75e2f57f51",
@@ -84,18 +84,32 @@
       "hatena_count": 24
     },
     {
-      "id": "zenn-06fcec31f3",
+      "id": "zenn-b5cf2377a8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "マンションの屋上にStarlinkを置かせてもらった話",
-      "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-      "score": 21,
+      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
+      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 03 Dec 2026 20:00:57 GMT",
-      "hatena_count": 21
+      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
+      "hatena_count": 15
+    },
+    {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 6
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -113,6 +127,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-401fd283af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
+      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -126,20 +154,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-b5cf2377a8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-79d4bee7c4",
@@ -184,17 +198,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-401fd283af",
+      "id": "zenn-7c9a03c054",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "「コミュニティに間借りしている」ことを忘れない。カンファレンス協賛で大切にしていること",
-      "url": "https://zenn.dev/wn_engineering/articles/6209a82321294f",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 04:00:05 GMT",
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
       "hatena_count": 2
     },
     {
@@ -223,20 +237,6 @@
         "Zenn"
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-cbe7a4871b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Apps Scriptをローカルで開発する",
-      "url": "https://zenn.dev/bita/articles/a78c1aac88a69b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 06 Dec 2026 00:00:07 GMT",
       "hatena_count": 2
     },
     {
