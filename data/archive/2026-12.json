@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 221,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み\n\n5. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n3. ハーネスエンジニアリングの定義を知っておこう\n\n4. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n5. 最近の自分の開発スタイルについて\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 29,
     "sns": 180,
@@ -58,6 +58,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-a4b81c00dc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
+      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
+      "score": 41,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 01:50:28 GMT",
+      "hatena_count": 41
+    },
+    {
       "id": "zenn-13f150e0e6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -91,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 31,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 31
+      "hatena_count": 32
     },
     {
       "id": "zenn-d64cf9aeca",
@@ -200,20 +214,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-95694090b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -257,6 +257,21 @@
       "hatena_count": 2
     },
     {
+      "id": "ipa-b124d0be6a",
+      "source": "ipa",
+      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-09T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "qiita-5d8e306169",
       "source": "sns",
       "sub_source": "Qiita",
@@ -282,20 +297,6 @@
         "Qiita"
       ],
       "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],

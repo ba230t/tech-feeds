@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:06:47.541324+00:00",
+  "updated_at": "2026-12-09T14:36:21.519311+00:00",
   "count": 500,
   "items": [
     {
@@ -328,7 +328,7 @@
       "source": "ipa",
       "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
-      "score": 0,
+      "score": 1,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -336,7 +336,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-09T00:00:00+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -6665,6 +6665,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-dc6fbf452f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Terraform で URL Map から外したバックエンドサービスを削除出来ない理由",
+      "url": "https://zenn.dev/mochilike/articles/be1e28b553c22f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 10:02:12 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6691,6 +6705,20 @@
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-a4b81c00dc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
+      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
+      "score": 41,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 01:50:28 GMT",
+      "hatena_count": 41
     },
     {
       "id": "zenn-51919cc80a",
@@ -6775,20 +6803,6 @@
       ],
       "date": "Tue, 08 Dec 2026 12:41:49 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-7e34eef2ef",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
-      "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 11:37:51 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-6e0b8d9bd4",
@@ -6894,13 +6908,13 @@
       "sub_source": "Zenn",
       "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
       "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 31,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 31
+      "hatena_count": 32
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -6929,20 +6943,6 @@
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
       "hatena_count": 303
-    },
-    {
-      "id": "zenn-95694090b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustでLaravel作んな、PHPで所有権作んぞ",
-      "url": "https://zenn.dev/uzuraming/articles/31049cd841c436",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 03 Dec 2026 10:23:30 GMT",
-      "hatena_count": 3
     },
     {
       "id": "techracho-60ccf7d64a",
