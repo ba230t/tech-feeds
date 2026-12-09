@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T11:06:12.350077+00:00",
+  "updated_at": "2026-12-09T11:34:31.975616+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,20 +6665,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-a346fe60df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
-      "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-75789e0557",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6707,32 +6693,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-58febc14fe",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部",
-      "url": "https://zenn.dev/kubell/articles/24ee426fe76eca",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 23:55:25 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-c9a7cdd8a4",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "TLA+とTLC入門：順番によって起きるバグを形式検証で発見する",
       "url": "https://zenn.dev/polysoft/articles/613da360ca673c",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 23:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-922987f333",
@@ -6763,31 +6735,45 @@
       "hatena_count": 18
     },
     {
-      "id": "zenn-cf46364f0d",
+      "id": "zenn-e5cc82a9f6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリーを実践してみた感想",
-      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
-      "score": 3,
+      "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
+      "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
-      "hatena_count": 3
+      "date": "Tue, 08 Dec 2026 08:49:22 GMT",
+      "hatena_count": 11
     },
     {
-      "id": "zenn-7e34eef2ef",
+      "id": "zenn-ccdd2a85b7",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
-      "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
+      "title": "【Vue Fes Japan 2026】AI時代のソフトウェア開発について考えさせられたカンファレンス参加レポート",
+      "url": "https://zenn.dev/kakkokari_gtyih/articles/838cf8290e762d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 08:00:07 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-ad37f2b6af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ダークモードアイコンは設定しておこう",
+      "url": "https://zenn.dev/sdb_blog/articles/ios-dark-mode-app-icon",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 11:37:51 GMT",
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
       "hatena_count": 0
     },
     {
@@ -6810,13 +6796,13 @@
       "sub_source": "Zenn",
       "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
       "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 03:00:07 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-08df0be836",
@@ -6887,6 +6873,20 @@
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
       "hatena_count": 36
+    },
+    {
+      "id": "zenn-911add6d20",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
+      "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 09:24:34 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-178566d25c",
