@@ -1,11 +1,11 @@
 {
   "month": "2026-12",
-  "total_articles": 206,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "total_articles": 221,
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (3件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (7件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n7. 誰でも作れる時代に、何をもってエンジニアと名乗るのか",
   "source_counts": {
     "jpcert": 29,
+    "sns": 180,
     "ipa": 2,
-    "sns": 165,
     "techracho": 10
   },
   "severity_counts": {
@@ -105,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "最近の自分の開発スタイルについて",
       "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 13,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 13
+      "hatena_count": 14
     },
     {
       "id": "zenn-e5cc82a9f6",
@@ -126,20 +126,6 @@
       ],
       "date": "Tue, 08 Dec 2026 08:49:22 GMT",
       "hatena_count": 11
-    },
-    {
-      "id": "zenn-22807822b3",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した",
-      "url": "https://zenn.dev/exwzd/articles/20261208_web_search_comparison",
-      "score": 9,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 06:49:09 GMT",
-      "hatena_count": 9
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -296,6 +282,20 @@
         "Qiita"
       ],
       "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-2df33e7284",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "そろそろ Active Directory は終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],
