@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T14:36:21.519311+00:00",
+  "updated_at": "2026-12-09T15:06:21.553415+00:00",
   "count": 500,
   "items": [
     {
@@ -6712,13 +6712,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 41,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 41
+      "hatena_count": 46
     },
     {
       "id": "zenn-51919cc80a",
@@ -6746,6 +6746,20 @@
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 23:55:25 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-9df5f9f3c5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go言語+Dockerで家電を自動化してみた",
+      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6789,20 +6803,6 @@
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
       "hatena_count": 20
-    },
-    {
-      "id": "zenn-cf46364f0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリーを実践してみた感想",
-      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-6e0b8d9bd4",
@@ -6936,13 +6936,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 303,
+      "score": 304,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 303
+      "hatena_count": 304
     },
     {
       "id": "techracho-60ccf7d64a",

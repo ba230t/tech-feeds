@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 303,
+      "score": 304,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 303
+      "hatena_count": 304
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 41,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 41
+      "hatena_count": 46
     },
     {
       "id": "zenn-13f150e0e6",
@@ -170,20 +170,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-cf46364f0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリーを実践してみた感想",
-      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-6e0b8d9bd4",
@@ -297,6 +283,20 @@
         "Qiita"
       ],
       "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-2df33e7284",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "そろそろ Active Directory は終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],
