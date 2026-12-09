@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T01:05:52.486263+00:00",
+  "updated_at": "2026-12-09T01:34:17.102314+00:00",
   "count": 500,
   "items": [
     {
@@ -6665,20 +6665,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-d64cf9aeca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "最近の自分の開発スタイルについて",
-      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-6e0b8d9bd4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6707,34 +6693,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-617c64d325",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
-      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 03:00:07 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-46f1f74979",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Is QA dead?",
-      "url": "https://zenn.dev/kauche/articles/c8f4b762ee60bf",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 02:31:11 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-cecf56310f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6746,6 +6704,20 @@
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 01:07:19 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c3f17ca7c2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ABEJA-CC-JAより新しい2026年9月の日本語データセットを公開。品質・カテゴリータグ付き",
+      "url": "https://zenn.dev/yukito_lmlab/articles/cc-ja-tagged-2026-39",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 23:30:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6903,6 +6875,20 @@
       "hatena_count": 30
     },
     {
+      "id": "zenn-87b4be6b94",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GoのドメインモデルをRustに変換してLeanで形式検証してみました",
+      "url": "https://zenn.dev/polysoft/articles/7ae6a5f8386fcc",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 06 Dec 2026 23:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-21de046e0e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6915,6 +6901,20 @@
       ],
       "date": "Sun, 06 Dec 2026 02:01:28 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-54cbb3845c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "仕様書を、AI が読める形にした：取得・整形・振り分けの設計",
+      "url": "https://zenn.dev/mediba/articles/8ac621d40b67da",
+      "score": 113,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 05 Dec 2026 22:00:05 GMT",
+      "hatena_count": 113
     },
     {
       "id": "zenn-9761f238ea",
