@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T10:06:32.212188+00:00",
+  "updated_at": "2026-12-09T10:36:11.852284+00:00",
   "count": 500,
   "items": [
     {
@@ -6707,32 +6707,32 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-d64cf9aeca",
+      "id": "zenn-922987f333",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "最近の自分の開発スタイルについて",
-      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 14
-    },
-    {
-      "id": "zenn-7e34eef2ef",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "招待メールに、なぜ大阪の話が？ローカルAIとクラウドAIの「AI-Team」は気づくか",
-      "url": "https://zenn.dev/onepiece/articles/e4d9405556825a",
+      "title": "Macで完結する音声評価：TTSで作った会議で文字起こし・話者分離を比べてみよう",
+      "url": "https://zenn.dev/mkj/articles/c67217c43a135a",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 11:37:51 GMT",
+      "date": "Tue, 08 Dec 2026 15:00:08 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-d64cf9aeca",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "score": 16,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+      "hatena_count": 16
     },
     {
       "id": "zenn-e5cc82a9f6",
@@ -6761,6 +6761,20 @@
       ],
       "date": "Tue, 08 Dec 2026 08:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-ad37f2b6af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ダークモードアイコンは設定しておこう",
+      "url": "https://zenn.dev/sdb_blog/articles/ios-dark-mode-app-icon",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 08:00:00 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-6e0b8d9bd4",
@@ -6873,20 +6887,6 @@
       ],
       "date": "Mon, 07 Dec 2026 09:24:34 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-0e037c11da",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Gateway + Workers：欲しい機能を「自分で書ける」セキュア Web ゲートウェイ（SWG）",
-      "url": "https://zenn.dev/oymk/articles/689cb2a60f2a92",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 07:00:05 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-178566d25c",
