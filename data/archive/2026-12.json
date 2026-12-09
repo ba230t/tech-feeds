@@ -214,20 +214,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-08df0be836",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "SOC2レポート取得にまつわるあれこれ",
-      "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 16:16:50 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -297,6 +283,20 @@
         "Qiita"
       ],
       "date": "2026-12-04T17:35:58+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-0c7904cfdf",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
+      "url": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-03T12:33:27+09:00",
       "hatena_count": 1
     }
   ],
