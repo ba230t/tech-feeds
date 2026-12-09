@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントのハーネスは自作せよ（このように）",
       "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 304,
+      "score": 303,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 304
+      "hatena_count": 303
     },
     {
       "id": "zenn-b5cf2377a8",
@@ -105,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "最近の自分の開発スタイルについて",
       "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 10,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 10
+      "hatena_count": 13
     },
     {
       "id": "zenn-e5cc82a9f6",
@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "Ruby 4 でメモリが増え続けて一度戻したけど、4.0.10 で上げ直せた話",
       "url": "https://zenn.dev/rentio/articles/ruby4-memory-take-two",
-      "score": 9,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 08:49:22 GMT",
-      "hatena_count": 9
+      "hatena_count": 11
     },
     {
       "id": "zenn-22807822b3",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "LLMにWeb検索を持たせる4つの方法を、精度・コスト・速度で比較した",
       "url": "https://zenn.dev/exwzd/articles/20261208_web_search_comparison",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 06:49:09 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "techracho-1b08ae4a11",
