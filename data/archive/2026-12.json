@@ -1,17 +1,17 @@
 {
   "month": "2026-12",
-  "total_articles": 204,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n5. 僕の考える最強の競馬AI\n\n**技術トレンド (5件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n5. GitHub AppのSingle fileパーミッションが地味に便利な件",
+  "total_articles": 206,
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (6件)**\n\n1. コーディングエージェントのハーネスは自作せよ（このように）\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. GitHub AppのSingle fileパーミッションが地味に便利な件\n\n5. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）\n\n6. 誰でも作れる時代に、何をもってエンジニアと名乗るのか",
   "source_counts": {
-    "jpcert": 27,
+    "jpcert": 29,
     "ipa": 2,
     "sns": 165,
     "techracho": 10
   },
   "severity_counts": {
+    "high": 6,
     "info": 26,
-    "medium": 2,
-    "high": 4
+    "medium": 2
   },
   "top_articles": [
     {
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 37,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 37
+      "hatena_count": 38
     },
     {
       "id": "zenn-00a4cfef06",
@@ -100,6 +100,20 @@
       "hatena_count": 31
     },
     {
+      "id": "zenn-7c9a03c054",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
+      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -115,17 +129,17 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-7c9a03c054",
+      "id": "zenn-911add6d20",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "GitHub AppのSingle fileパーミッションが地味に便利な件",
-      "url": "https://zenn.dev/tmknom/articles/github-single-file-permission",
+      "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
+      "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
       "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 02:47:00 GMT",
+      "date": "Mon, 07 Dec 2026 09:24:34 GMT",
       "hatena_count": 4
     },
     {
@@ -144,6 +158,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-d64cf9aeca",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-8d35e0b6cb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -155,20 +183,6 @@
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-911add6d20",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "誰でも作れる時代に、何をもってエンジニアと名乗るのか",
-      "url": "https://zenn.dev/nakakiiro/articles/engineering-starts-with-taking-things-apart",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 09:24:34 GMT",
       "hatena_count": 3
     },
     {
@@ -184,20 +198,6 @@
       ],
       "date": "Thu, 03 Dec 2026 10:23:30 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-d64cf9aeca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "最近の自分の開発スタイルについて",
-      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-6e0b8d9bd4",
@@ -225,6 +225,20 @@
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 03:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-08df0be836",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SOC2レポート取得にまつわるあれこれ",
+      "url": "https://zenn.dev/eugenek9969/articles/829a7441120ab6",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 16:16:50 GMT",
       "hatena_count": 2
     },
     {
@@ -283,23 +297,39 @@
       ],
       "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
+    {
+      "id": "jpcert-ca2dae647e",
+      "source": "jpcert",
+      "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-09T12:11+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-3392a2b9ce",
+      "source": "jpcert",
+      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-09T12:11+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-5c0051828b",
       "source": "sns",
