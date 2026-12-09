@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-09T20:06:27.540536+00:00",
+  "updated_at": "2026-12-09T20:34:39.435835+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-8e8ba1ebfe",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
+      "url": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T23:57:54+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-42ac789fec",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "『言語化のきっかけ』を言語化する",
+      "url": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T19:04:33+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-ca2dae647e",
       "source": "jpcert",
@@ -240,6 +268,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-0ab1791e4a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIが生成したSQLをLeanで形式検証してみた！ - NL2SQLに業務ルールを守らせる",
+      "url": "https://qiita.com/yuji-arakawa/items/f3e36061a023408c2d23?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T08:32:46+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-bb50edb7e5",
       "source": "sns",
       "sub_source": "Qiita",
@@ -282,6 +324,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-224a324ca3",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ドキュメントとコードのずれを、AI で棚卸しする仕組みを作った",
+      "url": "https://qiita.com/yangzaiqi/items/9d2cfb37ca7c65711b5a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T07:08:50+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-84bcee8a90",
       "source": "sns",
       "sub_source": "Qiita",
@@ -310,6 +366,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-c27ce95749",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ローカル音声合成(TTS)はどれを選ぶ？ 6種類の生成時間とPCへの負荷を比べてみた",
+      "url": "https://qiita.com/naoto714714/items/39059294fb9deb925d3e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T07:05:36+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-255face8da",
       "source": "sns",
       "sub_source": "Qiita",
@@ -321,6 +391,20 @@
         "Qiita"
       ],
       "date": "2026-12-09T04:46:34+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3818f7ba41",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "仕様書のいらない、AI時代の新開発フロー作ってみた",
+      "url": "https://qiita.com/shouheitakai/items/2fa8fadb7ec7758c1890?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-09T04:43:34+09:00",
       "hatena_count": 0
     },
     {
@@ -6295,62 +6379,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-e8318b0bca",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIコーディングで本格的なプロダクト開発をするために知っておきたいこと",
-      "url": "https://qiita.com/ditchcrimson/items/0b312db230db8d0bb566?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T15:41:20+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ab77dc6f99",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "日本の法律をGitで管理してみた。法改正を `git diff` で追跡できる「houritsu」を作った",
-      "url": "https://qiita.com/bactay511/items/bc2958e730df68c49643?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T15:21:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e518a74369",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI に作らせた Skill を「期待値」で評価する",
-      "url": "https://qiita.com/rioriver/items/17308685b10b3a413427?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T15:03:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-3b02dc1d7f",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【紫のうさぎ ホラーゲーム】終電後の「新宿駅B1F＆地下街全域（180m×116m）」を外部画像ゼロ・プロシージャルPBRで超精密再現した3Dサバイバルホラーを作ってGitHub Pagesに公開した",
-      "url": "https://qiita.com/yangon/items/0f4a8fce9954e472e70d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T13:44:59+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-30cd0d7475",
       "source": "jpcert",
       "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
@@ -6364,35 +6392,6 @@
       "severity": "high",
       "date": "2026-11-20T13:40+09:00",
       "hatena_count": 12
-    },
-    {
-      "id": "qiita-4ba96a49db",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "PHP が再び重大な脆弱性を修正。その修正版はもうあなたの PHP に届いているのか、公開から9時間で6つの入手先を調べたら、Ubuntu と brew install php はまだだった",
-      "url": "https://qiita.com/suwa_nobu/items/83e35e3be86b236cc807?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T12:16:58+09:00",
-      "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-90822535e9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "New Relic Change TrackingでBlue/Greenの変更履歴を整理してみた",
-      "url": "https://qiita.com/seamoooooo/items/38b03472b8d1c3d501c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-20T11:09:33+09:00",
-      "hatena_count": 0
     },
     {
       "id": "ipa-f9b4febdfb",
