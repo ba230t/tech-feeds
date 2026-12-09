@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:37:19.378984+00:00",
+  "updated_at": "2026-12-09T17:05:15.816574+00:00",
   "count": 500,
   "items": [
     {
@@ -6712,13 +6712,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 50,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 50
+      "hatena_count": 51
     },
     {
       "id": "zenn-51919cc80a",
@@ -6782,13 +6782,13 @@
       "sub_source": "Zenn",
       "title": "最近の自分の開発スタイルについて",
       "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-6e0b8d9bd4",
