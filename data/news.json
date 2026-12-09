@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T15:35:34.081718+00:00",
+  "updated_at": "2026-12-09T16:07:00.510445+00:00",
   "count": 500,
   "items": [
     {
@@ -6712,13 +6712,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 48,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 48
+      "hatena_count": 49
     },
     {
       "id": "zenn-51919cc80a",
@@ -6749,20 +6749,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-9df5f9f3c5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go言語+Dockerで家電を自動化してみた",
-      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-c9a7cdd8a4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6777,17 +6763,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-922987f333",
+      "id": "zenn-9df5f9f3c5",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Macで完結する音声評価：TTSで作った会議で文字起こし・話者分離を比べてみよう",
-      "url": "https://zenn.dev/mkj/articles/c67217c43a135a",
+      "title": "Go言語+Dockerで家電を自動化してみた",
+      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 15:00:08 GMT",
+      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6831,6 +6817,20 @@
       ],
       "date": "Tue, 08 Dec 2026 03:00:07 GMT",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-7e7669c6e6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "いつもの会話のどこに暴力は宿るのか？",
+      "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 03:00:05 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-08df0be836",
