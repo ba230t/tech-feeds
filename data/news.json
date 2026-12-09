@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T03:40:46.377036+00:00",
+  "updated_at": "2026-12-09T04:06:45.268015+00:00",
   "count": 500,
   "items": [
     {
@@ -6693,20 +6693,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-5fdfdddb8e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Playwright CLI は本当に MCP より軽いのか、動作確認で 5 ツールを測ってみた",
-      "url": "https://zenn.dev/timetree/articles/892c21792a1467",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 03:44:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-acb4a7c8d4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6735,20 +6721,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-7e7669c6e6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "いつもの会話のどこに暴力は宿るのか？",
-      "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-46f1f74979",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6760,6 +6732,20 @@
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 02:31:11 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-cecf56310f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflakeでセマンティックレイヤーを使いこなす：Semantic StudioとDataOpsを両立する",
+      "url": "https://zenn.dev/dataheroes/articles/6977e495d6e046",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 01:07:19 GMT",
       "hatena_count": 0
     },
     {
@@ -6875,17 +6861,17 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-43f724435e",
+      "id": "zenn-5b3f477222",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "A2UI × AG-UI で「エージェントが画面を返す」をモックで組み立ててみた",
-      "url": "https://zenn.dev/aishift/articles/8a72fe2b666ab8",
+      "title": "もっと暇になろう。そして実験をしよう。",
+      "url": "https://zenn.dev/gennei/articles/c930a338308701",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 02:15:36 GMT",
+      "date": "Mon, 07 Dec 2026 01:09:25 GMT",
       "hatena_count": 2
     },
     {
@@ -6894,13 +6880,27 @@
       "sub_source": "Zenn",
       "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
       "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 74,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 74
+      "hatena_count": 75
+    },
+    {
+      "id": "zenn-7dc6d0103b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "原資料を探すRAGと、先に整理するLLM Wikiを比べてみた",
+      "url": "https://zenn.dev/sboai_tech/articles/17f62dbc2cfcff",
+      "score": 31,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 00:00:06 GMT",
+      "hatena_count": 31
     },
     {
       "id": "zenn-21de046e0e",
