@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 74,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 74
+      "hatena_count": 75
     },
     {
       "id": "techracho-10e1220cbf",
@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-f30761e7bf",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
       "url": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
-      "score": 5,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 14:02:46 GMT",
-      "hatena_count": 5
+      "hatena_count": 7
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -242,20 +242,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-8d35e0b6cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "僕の考える最強の競馬AI",
-      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 15:33:08 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -297,6 +283,20 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
     }
   ],
