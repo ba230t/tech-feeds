@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T20:06:20.342234+00:00",
+  "updated_at": "2026-12-10T20:34:02.751326+00:00",
   "count": 500,
   "items": [
     {
@@ -30,6 +30,34 @@
       ],
       "severity": "high",
       "date": "2026-12-10T15:50+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-87d9e351c9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "MicrosoftのAI製品はどれを使えばいいの？（M365 Copilot・Cowork・Code・Copilot Studio・Foundry 選定ディシジョンツリー）",
+      "url": "https://qiita.com/katohiro_fi/items/c6014e1b6d8319d3e5c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-10T15:25:20+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-e4040300cf",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Fable5.2で自動車教習所ドライビングスクールを作った",
+      "url": "https://qiita.com/yangon/items/2fb1d6902bc7a6f6e534?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-10T11:41:46+09:00",
       "hatena_count": 0
     },
     {
@@ -86,6 +114,20 @@
         "Qiita"
       ],
       "date": "2026-12-10T07:08:29+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-60b715231e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ベーシストがAI音楽を批判しようとしたら、思ったよりすごくて困った話",
+      "url": "https://qiita.com/Hayashi-sapeet/items/127ecec7a13f6ede3f73?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-10T07:08:17+09:00",
       "hatena_count": 0
     },
     {
@@ -212,6 +254,34 @@
         "Qiita"
       ],
       "date": "2026-12-10T07:02:54+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-ab9567bd27",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claude Codeにラズパイを1台あげたので、Tailscaleでどこからでも安全に繋げられるようにしてみた",
+      "url": "https://qiita.com/tosuri13/items/7b0e8eb558418427bbb1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-10T02:32:59+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-2a06dde8ef",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
+      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-10T00:40:17+09:00",
       "hatena_count": 0
     },
     {
@@ -6324,76 +6394,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-b0efd1e528",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIに任せた仕事が散らからなくなった。LinearとDotsで個人開発を進めてみた",
-      "url": "https://qiita.com/Tachiuo/items/dde9afe6a6d2a3aa8618?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-21T15:44:18+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-295c14f66c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AWS構成図を毎回同じ形で出したい！ コード5行で図になるコマンドを作りました",
-      "url": "https://qiita.com/sagochiko/items/86cc8715558c0e93a296?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-21T15:39:39+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-24f6f6a47f",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Geminiに「Cargry言語とはなんですか」と聞いたら、LLMの弊害を感じた",
-      "url": "https://qiita.com/compalog/items/a538b606b3aa1d138108?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-21T13:58:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ff162228d0",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【AWS】AgentCore Gatewayにおけるアクセスコントロールとメタデータフィルタリング",
-      "url": "https://qiita.com/yakumo_09/items/ea2debc1e73e27caa6a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-21T13:21:02+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c2c5920c74",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【pre:Inventまとめ】AWSのAIエージェント認証がいろいろ進化！MCPサーバー構築を例に一挙解説",
-      "url": "https://qiita.com/minorun365/items/bd6091f2599a0f37326b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-21T13:03:14+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-30cd0d7475",
       "source": "jpcert",
       "title": "注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)",
@@ -6776,20 +6776,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-52ac8f2895",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "いま、あえて手でコードを書いてみる",
-      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-ba27563f4d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6871,6 +6857,20 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 00:23:16 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-9df5f9f3c5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go言語+Dockerで家電を自動化してみた",
+      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
