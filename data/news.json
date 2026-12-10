@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T15:34:18.512822+00:00",
+  "updated_at": "2026-12-10T16:06:54.841378+00:00",
   "count": 500,
   "items": [
     {
@@ -219,7 +219,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 2,
+      "score": 4,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -227,7 +227,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-10T00:00:00+09:00",
-      "hatena_count": 2
+      "hatena_count": 4
     },
     {
       "id": "qiita-8e8ba1ebfe",
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-8a2f081bdc",

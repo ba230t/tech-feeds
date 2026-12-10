@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 244,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (3件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (7件)**\n\n1. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n6. e2e ServicesでメールもOAuthもSlackもテストしちゃおう\n\n7. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (6件)**\n\n1. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n6. e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
   "source_counts": {
     "jpcert": 30,
     "sns": 202,
@@ -142,6 +142,20 @@
       "hatena_count": 8
     },
     {
+      "id": "zenn-b27c6130fc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -157,17 +171,18 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-b27c6130fc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "id": "ipa-bf1fb5b784",
+      "source": "ipa",
+      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
       "score": 4,
-      "author": "Zenn",
+      "author": "IPA",
       "tags": [
-        "Zenn"
+        "IPA",
+        "セキュリティ"
       ],
-      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
+      "severity": "medium",
+      "date": "2026-12-10T00:00:00+09:00",
       "hatena_count": 4
     },
     {
@@ -240,21 +255,6 @@
       ],
       "date": "Tue, 08 Dec 2026 07:41:28 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "ipa-bf1fb5b784",
-      "source": "ipa",
-      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 2,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-10T00:00:00+09:00",
-      "hatena_count": 2
     },
     {
       "id": "techracho-35cef3b03b",
