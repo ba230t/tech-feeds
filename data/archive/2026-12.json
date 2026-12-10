@@ -1,11 +1,11 @@
 {
   "month": "2026-12",
-  "total_articles": 228,
+  "total_articles": 244,
   "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (3件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n**技術トレンド (7件)**\n\n1. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n6. e2e ServicesでメールもOAuthもSlackもテストしちゃおう\n\n7. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 30,
+    "sns": 202,
     "ipa": 2,
-    "sns": 186,
     "techracho": 10
   },
   "severity_counts": {
@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-f30761e7bf",
@@ -157,6 +157,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-cf46364f0d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ソフトウェアファクトリーを実践してみた感想",
+      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -172,6 +186,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-8a2f081bdc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "生成AIを使ってちゃんとテックブログを書く",
+      "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 03:00:08 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-d98f258674",
       "source": "sns",
       "sub_source": "Zenn",
@@ -183,6 +211,20 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-75789e0557",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
       "hatena_count": 3
     },
     {
@@ -212,20 +254,6 @@
       ],
       "date": "Mon, 07 Dec 2026 15:33:08 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-75789e0557",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
-      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 2
     },
     {
       "id": "techracho-35cef3b03b",
@@ -269,34 +297,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],
