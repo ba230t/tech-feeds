@@ -128,6 +128,20 @@
       "hatena_count": 24
     },
     {
+      "id": "zenn-617c64d325",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
+      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 03:00:07 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -143,17 +157,17 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-617c64d325",
+      "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
-      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
+      "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
+      "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
       "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 08 Dec 2026 03:00:07 GMT",
+      "date": "Wed, 09 Dec 2026 05:18:37 GMT",
       "hatena_count": 4
     },
     {
@@ -184,20 +198,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-a346fe60df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
-      "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-6e0b8d9bd4",
