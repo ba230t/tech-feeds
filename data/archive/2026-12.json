@@ -157,20 +157,6 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-cf46364f0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリーを実践してみた感想",
-      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -297,6 +283,20 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
     }
   ],

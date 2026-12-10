@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T12:43:23.807260+00:00",
+  "updated_at": "2026-12-10T13:07:15.799460+00:00",
   "count": 500,
   "items": [
     {
@@ -6748,6 +6748,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-1ac2d2d9f9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "メタヒューリスティクスはどう探索する？ 5つの手法をGIF可視化してみた",
+      "url": "https://zenn.dev/dalab/articles/99e4a772e58a1e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-82b38c3d75",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6858,20 +6872,6 @@
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
       "hatena_count": 25
-    },
-    {
-      "id": "zenn-cf46364f0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ソフトウェアファクトリーを実践してみた感想",
-      "url": "https://zenn.dev/wwwave/articles/b77bc357329a5d",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:41:49 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-6e0b8d9bd4",
