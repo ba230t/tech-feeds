@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T22:34:10.311216+00:00",
+  "updated_at": "2026-12-10T23:06:16.886589+00:00",
   "count": 500,
   "items": [
     {
@@ -289,7 +289,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 18,
+      "score": 22,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -297,7 +297,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-10T00:00:00+09:00",
-      "hatena_count": 18
+      "hatena_count": 22
     },
     {
       "id": "qiita-8e8ba1ebfe",
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 14,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 14
+      "hatena_count": 17
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "生成AIを使ってちゃんとテックブログを書く",
       "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 03:00:08 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-400d50d596",
@@ -6790,6 +6790,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-1ac2d2d9f9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "メタヒューリスティクスはどう探索する？ 5つの手法をGIF可視化してみた",
+      "url": "https://zenn.dev/dalab/articles/99e4a772e58a1e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-ba27563f4d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6837,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 3,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 3
+      "hatena_count": 5
     },
     {
       "id": "zenn-75789e0557",
@@ -6851,13 +6865,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 3,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 3
+      "hatena_count": 5
     },
     {
       "id": "zenn-4675017b19",
@@ -6914,20 +6928,6 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 40
-    },
-    {
-      "id": "zenn-00a4cfef06",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ハーネスエンジニアリングの定義を知っておこう",
-      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 36,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 36
     },
     {
       "id": "zenn-178566d25c",
