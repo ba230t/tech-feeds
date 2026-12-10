@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T05:07:17.829987+00:00",
+  "updated_at": "2026-12-10T05:37:48.597908+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-2f331cd646",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "完全にAIに実装を任せるようになるまで",
+      "url": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-301f2aa61b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6675,6 +6689,34 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 22:47:08 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-f30761e7bf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
+      "url": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 14:02:46 GMT",
+      "hatena_count": 5
+    },
+    {
+      "id": "zenn-8dd580e680",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "音声入力をそのまま送れる文章へ。Whisper + Gemma の音声入力アプリを自作した話",
+      "url": "https://zenn.dev/mugi31415/articles/3c0ee60c8ee1fd",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 12:50:11 GMT",
       "hatena_count": 0
     },
     {
@@ -6725,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-75789e0557",
@@ -6748,20 +6790,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-6ae372eabf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "PHPカンファレンス新潟2026に行ってきた — 型の話と、日本酒がデプロイされた日",
-      "url": "https://zenn.dev/kubell/articles/f6c1981481209c",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 02:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a4b81c00dc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6774,6 +6802,34 @@
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
       "hatena_count": 73
+    },
+    {
+      "id": "zenn-4675017b19",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "BQMLではじめる機械学習・MLOps入門",
+      "url": "https://zenn.dev/kmiki/books/bqml-mlops-book",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 00:23:16 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-9df5f9f3c5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go言語+Dockerで家電を自動化してみた",
+      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d64cf9aeca",
@@ -6802,48 +6858,6 @@
       ],
       "date": "Tue, 08 Dec 2026 07:41:28 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-617c64d325",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ドデカかったClaudeのキャッシュ書き込みを半分に削減した取り組み",
-      "url": "https://zenn.dev/flinters_blog/articles/cfd7b08c2a43c1",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 03:00:07 GMT",
-      "hatena_count": 5
-    },
-    {
-      "id": "zenn-7e7669c6e6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "いつもの会話のどこに暴力は宿るのか？",
-      "url": "https://zenn.dev/knowledgework/articles/d09f6f6bf508d6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-1b569880ec",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Figmaをやめて、デモサイトを「動く仕様書」にした",
-      "url": "https://zenn.dev/counterworks/articles/5507ba4406d7d8",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 02:00:08 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-8d35e0b6cb",
@@ -6928,20 +6942,6 @@
       ],
       "date": "Mon, 07 Dec 2026 00:00:08 GMT",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-9761f238ea",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コーディングエージェントのハーネスは自作せよ（このように）",
-      "url": "https://zenn.dev/finatext/articles/5f8e8dc8a4bc41",
-      "score": 304,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 04 Dec 2026 12:03:52 GMT",
-      "hatena_count": 304
     },
     {
       "id": "techracho-60ccf7d64a",
