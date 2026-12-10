@@ -172,6 +172,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-b27c6130fc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-8a2f081bdc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -228,20 +242,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-b27c6130fc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -255,6 +255,21 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "ipa-bf1fb5b784",
+      "source": "ipa",
+      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-10T00:00:00+09:00",
+      "hatena_count": 1
     },
     {
       "id": "ipa-b124d0be6a",
@@ -283,20 +298,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
     }
   ],
