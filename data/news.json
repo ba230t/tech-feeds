@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T02:39:49.575901+00:00",
+  "updated_at": "2026-12-10T03:07:24.840728+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-301f2aa61b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "トレンド判定ルールを、LLMで自動改善する仕組み",
+      "url": "https://zenn.dev/y8dectir/articles/c329ecdd3389d6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 22:47:08 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-dc6fbf452f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6697,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-d98f258674",
@@ -6734,6 +6748,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-6ae372eabf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "PHPカンファレンス新潟2026に行ってきた — 型の話と、日本酒がデプロイされた日",
+      "url": "https://zenn.dev/kubell/articles/f6c1981481209c",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 02:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a4b81c00dc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6746,34 +6774,6 @@
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
       "hatena_count": 72
-    },
-    {
-      "id": "zenn-51919cc80a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "本番でDatabricksのLakebaseを動かす前に、知っておきたかった5つのこと",
-      "url": "https://zenn.dev/herobushi/articles/bf39dff1d07e9c",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 01:43:28 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-58febc14fe",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "K8sで数百Podのローリングアップデートを、最悪30分超から約2分に縮めるまでにやったこと全部",
-      "url": "https://zenn.dev/kubell/articles/24ee426fe76eca",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 23:55:25 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-d64cf9aeca",
