@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 244,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (6件)**\n\n1. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて\n\n5. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n6. e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 駆け出しエンジニアがAI承認マシーンにならないために\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (6件)**\n\n1. ハーネスエンジニアリングの定義を知っておこう\n\n2. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n3. 最近の自分の開発スタイルについて\n\n4. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n5. e2e ServicesでメールもOAuthもSlackもテストしちゃおう\n\n6. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 30,
     "sns": 202,
@@ -14,34 +14,6 @@
     "info": 26
   },
   "top_articles": [
-    {
-      "id": "zenn-b5cf2377a8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 76,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 76
-    },
-    {
-      "id": "zenn-a4b81c00dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
-      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 75,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 75
-    },
     {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
@@ -114,6 +86,20 @@
       "hatena_count": 25
     },
     {
+      "id": "zenn-400d50d596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 02:00:07 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -147,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 5,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 5
+      "hatena_count": 6
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -299,6 +285,20 @@
       ],
       "severity": "medium",
       "date": "2026-12-09T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-5d8e306169",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
+      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 1
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T16:06:54.841378+00:00",
+  "updated_at": "2026-12-10T16:35:39.228086+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 5,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 5
+      "hatena_count": 6
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6706,6 +6706,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-400d50d596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
+      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 02:00:07 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-66d683f9aa",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6717,6 +6731,20 @@
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 01:00:09 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-2f331cd646",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "完全にAIに実装を任せるようになるまで",
+      "url": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
       "hatena_count": 1
     },
     {
@@ -6734,31 +6762,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-2f331cd646",
+      "id": "zenn-ba27563f4d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "完全にAIに実装を任せるようになるまで",
-      "url": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-1ac2d2d9f9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "メタヒューリスティクスはどう探索する？ 5つの手法をGIF可視化してみた",
-      "url": "https://zenn.dev/dalab/articles/99e4a772e58a1e",
+      "title": "マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発",
+      "url": "https://zenn.dev/upgradetech/articles/c4e757a47af66e",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 10 Dec 2026 00:00:06 GMT",
+      "date": "Wed, 09 Dec 2026 23:46:31 GMT",
       "hatena_count": 0
     },
     {
@@ -6832,20 +6846,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-a4b81c00dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
-      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 75,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 75
-    },
-    {
       "id": "zenn-4675017b19",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6857,6 +6857,20 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 00:23:16 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-9df5f9f3c5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go言語+Dockerで家電を自動化してみた",
+      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6928,20 +6942,6 @@
       ],
       "date": "Mon, 07 Dec 2026 06:00:05 GMT",
       "hatena_count": 36
-    },
-    {
-      "id": "zenn-b5cf2377a8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ミドルレンジGPUで動くローカルLLMは、1年でどこまで賢くなったか",
-      "url": "https://zenn.dev/dalab/articles/574b7fd4c42313",
-      "score": 76,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 00:00:08 GMT",
-      "hatena_count": 76
     },
     {
       "id": "techracho-60ccf7d64a",
