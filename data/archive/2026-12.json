@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
       "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "techracho-10e1220cbf",
@@ -157,6 +157,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-1b569880ec",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Figmaをやめて、デモサイトを「動く仕様書」にした",
+      "url": "https://zenn.dev/counterworks/articles/5507ba4406d7d8",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 02:00:08 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -186,6 +200,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-8d35e0b6cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "僕の考える最強の競馬AI",
+      "url": "https://zenn.dev/ageonsen/articles/15417dfc88eaa5",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 15:33:08 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -197,6 +225,20 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-75789e0557",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
       "hatena_count": 2
     },
     {
@@ -255,48 +297,6 @@
         "Qiita"
       ],
       "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-0c7904cfdf",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
-      "url": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T12:33:27+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-8df68bc7e3",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜパスキーは安全だと言われている？自分の言葉で説明できますか？",
-      "url": "https://qiita.com/TooMe/items/d7a8c1821456a5db8464?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:09:28+09:00",
       "hatena_count": 1
     }
   ],
