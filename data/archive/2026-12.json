@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-a346fe60df",
@@ -112,6 +112,21 @@
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
       "hatena_count": 13
+    },
+    {
+      "id": "ipa-bf1fb5b784",
+      "source": "ipa",
+      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
+      "score": 11,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-10T00:00:00+09:00",
+      "hatena_count": 11
     },
     {
       "id": "zenn-b27c6130fc",
@@ -141,21 +156,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "ipa-bf1fb5b784",
-      "source": "ipa",
-      "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 4,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-10T00:00:00+09:00",
-      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
