@@ -1,7 +1,37 @@
 {
-  "updated_at": "2026-12-10T07:07:55.739918+00:00",
+  "updated_at": "2026-12-10T07:37:46.096762+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-373cdb7433",
+      "source": "jpcert",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-10T15:56+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-801eab789d",
+      "source": "jpcert",
+      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-10T15:50+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
@@ -2735,21 +2765,6 @@
         "Qiita"
       ],
       "date": "2026-12-01T21:26:21+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-801eab789d",
-      "source": "jpcert",
-      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260036.html",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-01T13:20+09:00",
       "hatena_count": 0
     },
     {
@@ -6499,21 +6514,6 @@
       "hatena_count": 21
     },
     {
-      "id": "jpcert-382a807b6d",
-      "source": "jpcert",
-      "title": "注意喚起: BrotliのC言語実装における境界外書き込みの脆弱性（CVE-2026-111497）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260034.html",
-      "score": 6,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-10-26T16:25+09:00",
-      "hatena_count": 6
-    },
-    {
       "id": "ipa-6e5c697bce",
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について",
@@ -6669,13 +6669,13 @@
       "sub_source": "Zenn",
       "title": "完全にAIに実装を任せるようになるまで",
       "url": "https://zenn.dev/morikauche/articles/200afa8ab676ee",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 01:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-301f2aa61b",
@@ -6753,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 10,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 10
+      "hatena_count": 11
     },
     {
       "id": "zenn-d98f258674",
@@ -6767,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-75789e0557",
@@ -6893,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
       "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
       "id": "zenn-00a4cfef06",
