@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T11:06:36.680747+00:00",
+  "updated_at": "2026-12-10T11:34:43.939793+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-a30beb4bc4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
+      "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 07:55:53 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-b27c6130fc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-8a2f081bdc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6720,18 +6748,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-ddf2243e46",
+      "id": "zenn-82b38c3d75",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "仕様書なしのVue 2→3移行で、AIにリグレッションテストまで作ってもらった話",
-      "url": "https://zenn.dev/litalico/articles/5e5ee73ec2815d",
-      "score": 1,
+      "title": "ふつうのプロダクト",
+      "url": "https://zenn.dev/orihorih/articles/72b73dbf446c1b",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 09 Dec 2026 15:00:06 GMT",
-      "hatena_count": 1
+      "date": "Wed, 09 Dec 2026 22:30:44 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-f30761e7bf",
@@ -6746,20 +6774,6 @@
       ],
       "date": "Wed, 09 Dec 2026 14:02:46 GMT",
       "hatena_count": 8
-    },
-    {
-      "id": "zenn-ce28186053",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TypeScript 7（tsgo）を約半年、実運用してみて",
-      "url": "https://zenn.dev/luup_developers/articles/server-kuri-tsgo-20261209",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 08:00:06 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-a346fe60df",
@@ -6829,20 +6843,6 @@
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 00:23:16 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-9df5f9f3c5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go言語+Dockerで家電を自動化してみた",
-      "url": "https://zenn.dev/agent_grow/articles/c911ed17c98bae",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
