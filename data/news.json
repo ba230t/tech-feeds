@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:38:41.907329+00:00",
+  "updated_at": "2026-12-11T02:08:59.734309+00:00",
   "count": 500,
   "items": [
     {
@@ -6748,6 +6748,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-cc7b3a0018",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-2f331cd646",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6762,17 +6776,17 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-cc7b3a0018",
+      "id": "zenn-e8a152f7d4",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "title": "スクラムマスターにいつも期待しちゃうこと",
+      "url": "https://zenn.dev/yoshiyoshifujii/articles/what-i-hope-for-in-a-scrum-master",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
+      "date": "Thu, 10 Dec 2026 00:00:09 GMT",
       "hatena_count": 0
     },
     {
@@ -6801,34 +6815,6 @@
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-ba27563f4d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マクロってClaude Codeで編集できるの？ ── AI活用によるマクロ開発",
-      "url": "https://zenn.dev/upgradetech/articles/c4e757a47af66e",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 23:46:31 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-82b38c3d75",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ふつうのプロダクト",
-      "url": "https://zenn.dev/orihorih/articles/72b73dbf446c1b",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 22:30:44 GMT",
       "hatena_count": 0
     },
     {
@@ -6865,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 6,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 6
+      "hatena_count": 10
     },
     {
       "id": "zenn-4675017b19",
@@ -6928,6 +6914,20 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 40
+    },
+    {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 36
     },
     {
       "id": "zenn-178566d25c",
