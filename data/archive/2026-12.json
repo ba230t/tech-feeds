@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 262,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n4. 駆け出しエンジニアがAI承認マシーンにならないために\n\n5. 生成AIを使ってちゃんとテックブログを書く\n\n**技術トレンド (4件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. 最近の自分の開発スタイルについて\n\n3. Progate の演習環境はブラウザーの中の自作 OS で動いている\n\n4. e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n6. 生成AIを使ってちゃんとテックブログを書く\n\n**技術トレンド (3件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. 最近の自分の開発スタイルについて\n\n3. Progate の演習環境はブラウザーの中の自作 OS で動いている",
   "source_counts": {
     "jpcert": 30,
     "sns": 220,
@@ -14,6 +14,20 @@
     "info": 26
   },
   "top_articles": [
+    {
+      "id": "zenn-3053186204",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "score": 66,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 02:41:16 GMT",
+      "hatena_count": 66
+    },
     {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
@@ -44,18 +58,18 @@
       "hatena_count": 40
     },
     {
-      "id": "zenn-13f150e0e6",
+      "id": "zenn-d98f258674",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話",
-      "url": "https://zenn.dev/harumikun/articles/9b0af8c027cc2d",
-      "score": 40,
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 07 Dec 2026 14:02:27 GMT",
-      "hatena_count": 40
+      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
+      "hatena_count": 39
     },
     {
       "id": "zenn-b27c6130fc",
@@ -76,7 +90,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 30,
+      "score": 31,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -84,7 +98,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-d64cf9aeca",
@@ -127,20 +141,6 @@
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-f30761e7bf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
-      "url": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 14:02:46 GMT",
-      "hatena_count": 8
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -201,6 +201,35 @@
       "hatena_count": 3
     },
     {
+      "id": "jpcert-373cdb7433",
+      "source": "jpcert",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-11T13:30+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-d249465850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-46b9211f6a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -244,21 +273,6 @@
       "hatena_count": 2
     },
     {
-      "id": "jpcert-373cdb7433",
-      "source": "jpcert",
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-11T13:30+09:00",
-      "hatena_count": 1
-    },
-    {
       "id": "ipa-b124d0be6a",
       "source": "ipa",
       "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
@@ -286,20 +300,6 @@
       ],
       "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
@@ -308,7 +308,7 @@
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
       "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "score": 1,
+      "score": 2,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -316,7 +316,7 @@
       ],
       "severity": "high",
       "date": "2026-12-11T13:30+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "jpcert-801eab789d",
