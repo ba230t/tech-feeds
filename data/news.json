@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T11:34:11.914531+00:00",
+  "updated_at": "2026-12-11T12:08:46.159555+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,32 +6664,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-5040bd60b8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる",
-      "url": "https://zenn.dev/kauche/articles/1f9c1f993164ee",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 00:21:26 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9c26333856",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2026年に技術横断チームで起きた変化",
       "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 22:48:19 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-998238a897",
@@ -6739,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "今、セキュリティチームに必要なこと",
       "url": "https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-fdd86db99c",
@@ -6760,6 +6746,34 @@
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-511f0f7747",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "アプリのリリースフローを改善した話",
+      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-aaa0f2ef1d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました",
+      "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 07:59:32 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6809,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 21,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 21
+      "hatena_count": 22
     },
     {
       "id": "zenn-66d683f9aa",
@@ -6860,20 +6874,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-f30761e7bf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "e2e ServicesでメールもOAuthもSlackもテストしちゃおう",
-      "url": "https://zenn.dev/ubie_dev/articles/d247e898e01050",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 14:02:46 GMT",
-      "hatena_count": 8
-    },
-    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6893,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 35,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 35
+      "hatena_count": 37
     },
     {
       "id": "zenn-4675017b19",
