@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 249,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n4. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. QuintとLeanで生成コードを決定論的に収束させる方法\n\n4. 最近の自分の開発スタイルについて",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n4. 駆け出しエンジニアがAI承認マシーンにならないために\n\n5. 生成AIを使ってちゃんとテックブログを書く\n\n**技術トレンド (4件)**\n\n1. ハーネスエンジニアリングの定義を知っておこう\n\n2. QuintとLeanで生成コードを決定論的に収束させる方法\n\n3. 最近の自分の開発スタイルについて\n\n4. Progate の演習環境はブラウザーの中の自作 OS で動いている",
   "source_counts": {
     "jpcert": 30,
     "ipa": 2,
@@ -44,20 +44,6 @@
       "hatena_count": 40
     },
     {
-      "id": "zenn-178566d25c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 37,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 37
-    },
-    {
       "id": "zenn-00a4cfef06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -84,20 +70,6 @@
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
       "hatena_count": 34
-    },
-    {
-      "id": "zenn-d98f258674",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 33
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -148,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-a346fe60df",
@@ -299,6 +271,34 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-2df33e7284",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "そろそろ Active Directory は終わりにしようか",
+      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 1
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T06:47:22.424546+00:00",
+  "updated_at": "2026-12-11T07:07:26.344758+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-9c26333856",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年に技術横断チームで起きた変化",
+      "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 22:48:19 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-691d5d2953",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6748,6 +6762,20 @@
       "hatena_count": 34
     },
     {
+      "id": "zenn-bd054ed260",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude語との格闘記",
+      "url": "https://zenn.dev/ispec_inc/articles/246d924e179939",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 06:21:02 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-8a2f081bdc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6767,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-66d683f9aa",
@@ -6830,20 +6858,6 @@
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-d98f258674",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 33
     },
     {
       "id": "zenn-75789e0557",
@@ -6928,20 +6942,6 @@
       ],
       "date": "Mon, 07 Dec 2026 12:27:56 GMT",
       "hatena_count": 36
-    },
-    {
-      "id": "zenn-178566d25c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 37,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 37
     },
     {
       "id": "techracho-60ccf7d64a",
