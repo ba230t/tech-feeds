@@ -30,6 +30,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-75789e0557",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
+      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
+      "score": 40,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
+      "hatena_count": 40
+    },
+    {
       "id": "zenn-13f150e0e6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -55,20 +69,6 @@
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 38
-    },
-    {
-      "id": "zenn-75789e0557",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
-      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 38,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
       "hatena_count": 38
     },
     {
