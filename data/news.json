@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T10:35:38.239450+00:00",
+  "updated_at": "2026-12-11T11:06:29.463751+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "CREからテックリードになったら",
       "url": "https://zenn.dev/koyo/articles/9621332f792bb2",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 17:16:29 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-691d5d2953",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "今、セキュリティチームに必要なこと",
       "url": "https://zenn.dev/safie_inc/articles/6fcaf62d4ebb0b",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fdd86db99c",
@@ -6795,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6893,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 33,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 33
+      "hatena_count": 35
     },
     {
       "id": "zenn-4675017b19",
