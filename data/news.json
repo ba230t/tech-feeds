@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T20:33:41.043664+00:00",
+  "updated_at": "2026-12-11T21:06:01.920616+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-3053186204",
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 108,
+      "score": 111,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 108
+      "hatena_count": 111
     },
     {
       "id": "zenn-5040bd60b8",
@@ -6719,17 +6719,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-fdd86db99c",
+      "id": "zenn-46b9211f6a",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "64bit の Excel が Application.Run で落ちるバグ",
-      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
+      "title": "CREからテックリードになったら",
+      "url": "https://zenn.dev/koyo/articles/9621332f792bb2",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 10 Dec 2026 15:00:07 GMT",
+      "date": "Thu, 10 Dec 2026 17:16:29 GMT",
       "hatena_count": 2
     },
     {
