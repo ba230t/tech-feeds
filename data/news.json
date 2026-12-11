@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T03:08:10.427901+00:00",
+  "updated_at": "2026-12-11T03:40:25.579402+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 31,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 31
+      "hatena_count": 32
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6837,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 20,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 20
+      "hatena_count": 26
     },
     {
       "id": "zenn-75789e0557",
@@ -6851,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 15,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 15
+      "hatena_count": 18
     },
     {
       "id": "zenn-a4b81c00dc",
