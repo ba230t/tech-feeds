@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 115,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 115
+      "hatena_count": 118
     },
     {
       "id": "techracho-10e1220cbf",
@@ -185,6 +185,20 @@
       "hatena_count": 13
     },
     {
+      "id": "zenn-d249465850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "zenn-8a2f081bdc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -197,20 +211,6 @@
       ],
       "date": "Thu, 10 Dec 2026 03:00:08 GMT",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-d249465850",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
-      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-1b08ae4a11",
