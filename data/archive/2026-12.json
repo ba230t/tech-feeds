@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 111,
+      "score": 115,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 111
+      "hatena_count": 115
     },
     {
       "id": "techracho-10e1220cbf",
@@ -258,17 +258,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-46b9211f6a",
+      "id": "zenn-fdd86db99c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "CREからテックリードになったら",
-      "url": "https://zenn.dev/koyo/articles/9621332f792bb2",
+      "title": "64bit の Excel が Application.Run で落ちるバグ",
+      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 10 Dec 2026 17:16:29 GMT",
+      "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 2
     },
     {
