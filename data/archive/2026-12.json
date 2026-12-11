@@ -76,7 +76,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 29,
+      "score": 30,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -84,7 +84,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 29
+      "hatena_count": 30
     },
     {
       "id": "zenn-d64cf9aeca",

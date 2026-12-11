@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T09:37:18.283413+00:00",
+  "updated_at": "2026-12-11T10:06:38.459032+00:00",
   "count": 500,
   "items": [
     {
@@ -162,7 +162,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 29,
+      "score": 30,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -170,7 +170,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 29
+      "hatena_count": 30
     },
     {
       "id": "qiita-678cbe0d72",
