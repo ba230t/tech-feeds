@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T22:06:05.738578+00:00",
+  "updated_at": "2026-12-11T22:33:09.905363+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "zenn-3053186204",
@@ -6682,13 +6682,27 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 118,
+      "score": 123,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 118
+      "hatena_count": 123
+    },
+    {
+      "id": "zenn-79d5639268",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Rust の統合テストを1本のバイナリに束ねたらうれしいことだらけだった",
+      "url": "https://zenn.dev/estie/articles/45f10970472d52",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 01:00:10 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-5040bd60b8",
@@ -6702,20 +6716,6 @@
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 00:21:26 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-998238a897",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
-      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 18:04:18 GMT",
       "hatena_count": 0
     },
     {
