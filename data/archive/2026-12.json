@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 249,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n4. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. 【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. QuintとLeanで生成コードを決定論的に収束させる方法\n\n4. 最近の自分の開発スタイルについて",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n2. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n3. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n4. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. QuintとLeanで生成コードを決定論的に収束させる方法\n\n4. 最近の自分の開発スタイルについて",
   "source_counts": {
     "jpcert": 30,
     "ipa": 2,
@@ -14,20 +14,6 @@
     "info": 26
   },
   "top_articles": [
-    {
-      "id": "zenn-a4b81c00dc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【書評】『Ontology Pipeline』を読み始める前に知っておくと面白くなる、図書館情報学とオントロジーの話",
-      "url": "https://zenn.dev/shisyu_gaku/articles/1a0b070ac5cd00",
-      "score": 76,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 01:50:28 GMT",
-      "hatena_count": 76
-    },
     {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
@@ -58,6 +44,20 @@
       "hatena_count": 40
     },
     {
+      "id": "zenn-178566d25c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "score": 37,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
+      "hatena_count": 37
+    },
+    {
       "id": "zenn-00a4cfef06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -86,11 +86,25 @@
       "hatena_count": 34
     },
     {
+      "id": "zenn-d98f258674",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "score": 33,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
+      "hatena_count": 33
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 30,
+      "score": 29,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -98,21 +112,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 30
-    },
-    {
-      "id": "zenn-d98f258674",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 30,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 30
+      "hatena_count": 29
     },
     {
       "id": "zenn-75789e0557",
@@ -120,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 26,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 26
+      "hatena_count": 28
     },
     {
       "id": "zenn-d64cf9aeca",
