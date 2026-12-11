@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T23:33:21.366446+00:00",
+  "updated_at": "2026-12-11T00:15:25.955663+00:00",
   "count": 500,
   "items": [
     {
@@ -289,7 +289,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 22,
+      "score": 28,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -297,7 +297,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-10T00:00:00+09:00",
-      "hatena_count": 22
+      "hatena_count": 28
     },
     {
       "id": "qiita-8e8ba1ebfe",
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 17,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 17
+      "hatena_count": 23
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "生成AIを使ってちゃんとテックブログを書く",
       "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
-      "score": 4,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 03:00:08 GMT",
-      "hatena_count": 4
+      "hatena_count": 6
     },
     {
       "id": "zenn-400d50d596",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "zenn-66d683f9aa",
@@ -6781,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 0,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "id": "zenn-1ac2d2d9f9",
@@ -6851,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 5,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 5
+      "hatena_count": 9
     },
     {
       "id": "zenn-75789e0557",
