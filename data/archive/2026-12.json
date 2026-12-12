@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 192,
+      "score": 194,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 192
+      "hatena_count": 194
     },
     {
       "id": "techracho-10e1220cbf",
@@ -134,13 +134,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 20,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 20
+      "hatena_count": 22
     },
     {
       "id": "zenn-a346fe60df",
@@ -229,20 +229,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-88b7557a45",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年の締めくくりに、バズワード『オントロジー』を整理してみる",
-      "url": "https://zenn.dev/nttdata_tech/articles/4a6d886e088d7c",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 09:00:14 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -255,6 +241,20 @@
       ],
       "severity": "high",
       "date": "2026-12-11T13:30+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-3f8c5c121f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
       "hatena_count": 2
     },
     {
