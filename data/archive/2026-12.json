@@ -9,7 +9,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 7,
+    "high": 8,
     "medium": 2,
     "info": 26
   },
@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 171,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 171
+      "hatena_count": 173
     },
     {
       "id": "techracho-10e1220cbf",
@@ -190,13 +190,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -302,6 +302,21 @@
     }
   ],
   "security_highlights": [
+    {
+      "id": "zenn-7e4ece5c61",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "severity": "high",
+      "hatena_count": 1
+    },
     {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",

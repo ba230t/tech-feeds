@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T04:06:33.357915+00:00",
+  "updated_at": "2026-12-12T04:37:43.117266+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,28 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
+    },
+    {
+      "id": "zenn-7e4ece5c61",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "severity": "high",
+      "hatena_count": 1
     },
     {
       "id": "zenn-e88a610396",
@@ -6682,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-3053186204",
@@ -6696,26 +6711,26 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 171,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 171
+      "hatena_count": 173
     },
     {
-      "id": "zenn-5040bd60b8",
+      "id": "zenn-998238a897",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる",
-      "url": "https://zenn.dev/kauche/articles/1f9c1f993164ee",
+      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
+      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 11 Dec 2026 00:21:26 GMT",
+      "date": "Thu, 10 Dec 2026 18:04:18 GMT",
       "hatena_count": 0
     },
     {
@@ -6800,20 +6815,6 @@
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 01:00:09 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-cc7b3a0018",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
       "hatena_count": 1
     },
     {
