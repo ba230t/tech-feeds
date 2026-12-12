@@ -148,13 +148,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-a346fe60df",
@@ -272,6 +272,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-cc7b3a0018",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -285,21 +299,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "ipa-b124d0be6a",
-      "source": "ipa",
-      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-09T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
