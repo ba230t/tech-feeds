@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T09:06:29.240350+00:00",
+  "updated_at": "2026-12-12T09:34:30.007475+00:00",
   "count": 500,
   "items": [
     {
@@ -6662,18 +6662,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-c68e009961",
+      "id": "zenn-8ffd630151",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コンテキストスイッチとの戦い",
-      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
-      "score": 0,
+      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 11 Dec 2026 21:10:15 GMT",
-      "hatena_count": 0
+      "date": "Fri, 11 Dec 2026 11:48:55 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-d249465850",
@@ -6705,20 +6705,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-3f8c5c121f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-e88a610396",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6738,13 +6724,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 187,
+      "score": 188,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 187
+      "hatena_count": 188
     },
     {
       "id": "zenn-fdd86db99c",
@@ -6759,20 +6745,6 @@
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-511f0f7747",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アプリのリリースフローを改善した話",
-      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6831,18 +6803,32 @@
       "hatena_count": 24
     },
     {
+      "id": "zenn-66d683f9aa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "電話番号って、調べると面倒くさい",
+      "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:09 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-52ac8f2895",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-a346fe60df",
@@ -6859,18 +6845,32 @@
       "hatena_count": 14
     },
     {
+      "id": "zenn-d98f258674",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "score": 41,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
+      "hatena_count": 41
+    },
+    {
       "id": "zenn-75789e0557",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
     },
     {
       "id": "zenn-4675017b19",
