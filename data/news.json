@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T17:33:52.517299+00:00",
+  "updated_at": "2026-12-12T18:06:37.654407+00:00",
   "count": 500,
   "items": [
     {
@@ -6690,21 +6690,6 @@
       "hatena_count": 23
     },
     {
-      "id": "zenn-7e4ece5c61",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
-      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
-      "severity": "high",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3f8c5c121f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6761,20 +6746,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-fdd86db99c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "64bit の Excel が Application.Run で落ちるバグ",
-      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-a30beb4bc4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6800,6 +6771,20 @@
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
+      "hatena_count": 39
+    },
+    {
+      "id": "zenn-464f722f3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "score": 39,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 05:17:30 GMT",
       "hatena_count": 39
     },
     {
@@ -6843,20 +6828,6 @@
       ],
       "date": "Thu, 10 Dec 2026 01:00:09 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-cc7b3a0018",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-52ac8f2895",
@@ -6941,6 +6912,34 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 41
+    },
+    {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 37,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 37
+    },
+    {
+      "id": "zenn-178566d25c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
+      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
+      "score": 39,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
+      "hatena_count": 39
     },
     {
       "id": "techracho-60ccf7d64a",
