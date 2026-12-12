@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T13:05:31.701551+00:00",
+  "updated_at": "2026-12-12T13:33:52.512629+00:00",
   "count": 500,
   "items": [
     {
@@ -6695,42 +6695,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 22,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 22
-    },
-    {
-      "id": "zenn-7e4ece5c61",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
-      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
-      "severity": "high",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-3f8c5c121f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
-      "hatena_count": 2
+      "hatena_count": 23
     },
     {
       "id": "zenn-e88a610396",
@@ -6738,13 +6709,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-3053186204",
@@ -6801,6 +6772,20 @@
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-511f0f7747",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "アプリのリリースフローを改善した話",
+      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6864,13 +6849,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 14,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 14
+      "hatena_count": 17
     },
     {
       "id": "zenn-a346fe60df",
@@ -6941,6 +6926,20 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 41
+    },
+    {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 37,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 37
     },
     {
       "id": "techracho-60ccf7d64a",
