@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:09:07.367889+00:00",
+  "updated_at": "2026-12-12T06:43:47.807128+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,18 +6663,32 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-8ffd630151",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 11:48:55 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 15,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 17
     },
     {
       "id": "zenn-7e4ece5c61",
@@ -6711,27 +6725,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 178,
+      "score": 183,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 178
-    },
-    {
-      "id": "zenn-998238a897",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
-      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 18:04:18 GMT",
-      "hatena_count": 0
+      "hatena_count": 183
     },
     {
       "id": "zenn-fdd86db99c",
