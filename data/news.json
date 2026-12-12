@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T05:06:34.583584+00:00",
+  "updated_at": "2026-12-12T05:36:14.180973+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,28 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 15,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 12
+    },
+    {
+      "id": "zenn-7e4ece5c61",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "severity": "high",
+      "hatena_count": 1
     },
     {
       "id": "zenn-e88a610396",
@@ -6682,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 2,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 2
+      "hatena_count": 1
     },
     {
       "id": "zenn-3053186204",
@@ -6696,27 +6711,27 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 174,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 174
+      "hatena_count": 173
     },
     {
-      "id": "zenn-5040bd60b8",
+      "id": "zenn-998238a897",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "iOS開発におけるSoftware Factory の実現に向けてIntegration Test を拡充させる",
-      "url": "https://zenn.dev/kauche/articles/1f9c1f993164ee",
-      "score": 1,
+      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
+      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 11 Dec 2026 00:21:26 GMT",
-      "hatena_count": 1
+      "date": "Thu, 10 Dec 2026 18:04:18 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-fdd86db99c",
@@ -6724,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "64bit の Excel が Application.Run で落ちるバグ",
       "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
-      "score": 3,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "hatena_count": 3
+      "hatena_count": 2
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6752,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 39,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 39
+      "hatena_count": 38
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6780,13 +6795,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 24,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 24
+      "hatena_count": 23
     },
     {
       "id": "zenn-66d683f9aa",
@@ -6803,32 +6818,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-cc7b3a0018",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-52ac8f2895",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 3,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 3
+      "hatena_count": 2
     },
     {
       "id": "zenn-a346fe60df",
@@ -6836,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 14,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 14
+      "hatena_count": 13
     },
     {
       "id": "zenn-d98f258674",
@@ -6850,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
       "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 41,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 41
+      "hatena_count": 40
     },
     {
       "id": "zenn-75789e0557",
@@ -6864,13 +6865,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 43,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 43
+      "hatena_count": 42
     },
     {
       "id": "zenn-4675017b19",
@@ -6892,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "最近の自分の開発スタイルについて",
       "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 27,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 27
+      "hatena_count": 26
     },
     {
       "id": "zenn-13f150e0e6",

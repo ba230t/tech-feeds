@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 272,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n4. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n5. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (4件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. ローカルLLMに「システム障害の一次対応」を任せられるか？\n\n5. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (4件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. TanStack Oracles を導入して、仕様を法則で守るテストを始めました\n\n4. 最近の自分の開発スタイルについて",
   "source_counts": {
     "sns": 230,
     "jpcert": 30,
@@ -9,7 +9,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 7,
+    "high": 8,
     "medium": 2,
     "info": 26
   },
@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 174,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 174
+      "hatena_count": 173
     },
     {
       "id": "techracho-10e1220cbf",
@@ -49,27 +49,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 43,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 43
-    },
-    {
-      "id": "zenn-d98f258674",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 41,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 41
+      "hatena_count": 42
     },
     {
       "id": "zenn-13f150e0e6",
@@ -86,18 +72,32 @@
       "hatena_count": 41
     },
     {
+      "id": "zenn-d98f258674",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
+      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
+      "score": 40,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
+      "hatena_count": 40
+    },
+    {
       "id": "zenn-b27c6130fc",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 39,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 39
+      "hatena_count": 38
     },
     {
       "id": "zenn-00a4cfef06",
@@ -148,13 +148,13 @@
       "sub_source": "Zenn",
       "title": "最近の自分の開発スタイルについて",
       "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 27,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 27
+      "hatena_count": 26
     },
     {
       "id": "zenn-400d50d596",
@@ -162,27 +162,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 24,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 24
-    },
-    {
-      "id": "zenn-d249465850",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
-      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 15,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 23
     },
     {
       "id": "zenn-a346fe60df",
@@ -190,13 +176,27 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 14,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 14
+      "hatena_count": 13
+    },
+    {
+      "id": "zenn-d249465850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "score": 12,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
+      "hatena_count": 12
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -243,34 +243,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-fdd86db99c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "64bit の Excel が Application.Run で落ちるバグ",
-      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 15:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-52ac8f2895",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "いま、あえて手でコードを書いてみる",
-      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -286,21 +258,65 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-e88a610396",
+      "id": "zenn-fdd86db99c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
-      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "title": "64bit の Excel が Application.Run で落ちるバグ",
+      "url": "https://zenn.dev/prizmprograms/articles/excel-run-crash-64bit",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 11 Dec 2026 06:09:51 GMT",
+      "date": "Thu, 10 Dec 2026 15:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-52ac8f2895",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "いま、あえて手でコードを書いてみる",
+      "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 00:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
   "security_highlights": [
+    {
+      "id": "zenn-7e4ece5c61",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "severity": "high",
+      "hatena_count": 1
+    },
     {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
