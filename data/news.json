@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:06:00.664790+00:00",
+  "updated_at": "2026-12-12T14:33:56.717396+00:00",
   "count": 500,
   "items": [
     {
@@ -6695,13 +6695,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 24,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 24
+      "hatena_count": 23
     },
     {
       "id": "zenn-7e4ece5c61",
