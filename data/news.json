@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T06:43:47.807128+00:00",
+  "updated_at": "2026-12-12T07:06:14.144350+00:00",
   "count": 500,
   "items": [
     {
@@ -288,7 +288,7 @@
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 31,
+      "score": 32,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -296,7 +296,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 31
+      "hatena_count": 32
     },
     {
       "id": "qiita-678cbe0d72",
@@ -6663,18 +6663,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-8ffd630151",
+      "id": "zenn-c68e009961",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
-      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
-      "score": 1,
+      "title": "コンテキストスイッチとの戦い",
+      "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 11 Dec 2026 11:48:55 GMT",
-      "hatena_count": 1
+      "date": "Fri, 11 Dec 2026 21:10:15 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d249465850",
@@ -6704,6 +6704,20 @@
       "date": "Fri, 11 Dec 2026 07:39:11 GMT",
       "severity": "high",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-3f8c5c121f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
+      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-e88a610396",
@@ -6746,6 +6760,20 @@
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-511f0f7747",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "アプリのリリースフローを改善した話",
+      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6804,32 +6832,18 @@
       "hatena_count": 24
     },
     {
-      "id": "zenn-66d683f9aa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "電話番号って、調べると面倒くさい",
-      "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:09 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-52ac8f2895",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-a346fe60df",
@@ -6844,20 +6858,6 @@
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
       "hatena_count": 14
-    },
-    {
-      "id": "zenn-d98f258674",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMに「システム障害の一次対応」を任せられるか？",
-      "url": "https://zenn.dev/nttdata_tech/articles/9744e5e2b1a540",
-      "score": 41,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 04:21:58 GMT",
-      "hatena_count": 41
     },
     {
       "id": "zenn-75789e0557",
