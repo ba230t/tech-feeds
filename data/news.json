@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-12T20:06:11.197450+00:00",
+  "updated_at": "2026-12-12T20:33:45.489727+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-9be266c996",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Actions ログの Secret scanning が GA！マスキングとの違いと、アラートが出たときの初動",
+      "url": "https://qiita.com/shahin0809/items/8a37b7d038e5a888cca7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T23:28:33+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-db2474a484",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIで秘書を10人錬成して1年半。気付いたら自分も1人できていた。",
+      "url": "https://qiita.com/chanyone_0505/items/50d0cf773ff0ec621fb2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T20:48:35+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9a1a7efd4b",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "本当に食いたかったのは絵師の腕なのか",
+      "url": "https://qiita.com/topi_log/items/4ae9ee07fe62bd04abfb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T20:45:24+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-cda7bb4250",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "どうやら、サイバー犯罪の仕事も退屈らしい。ドーパミン出るとは限らんよね。",
+      "url": "https://qiita.com/Sabakan0123/items/0bd234b69d5f973e8480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T15:49:13+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-01f92fb240",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "自分はそれでもCDKではなく、Terraformを使い続ける",
+      "url": "https://qiita.com/hayama17/items/97a0c3092625b73a94cd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T14:14:14+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-319ccc6980",
       "source": "sns",
@@ -14,6 +84,76 @@
         "Qiita"
       ],
       "date": "2026-12-12T12:24:25+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-80d3b31800",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claude Code で使った skill をランキングにしてみた",
+      "url": "https://qiita.com/tomoki-miso/items/4590307b3cf6250e2b64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T11:37:18+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-791f48c052",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI-DLCでゴルフASMRアプリを作ったら、品質担保とSIerのこれからを考え込んでしまった話",
+      "url": "https://qiita.com/ogwkota/items/8087cd9f1470bffa19c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T10:36:22+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-50143141d2",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "メルカリハッカソンえっほえっほ体験記",
+      "url": "https://qiita.com/inoueeeee2025/items/6124d34bebed4bd6a511?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T07:12:43+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-41cf5bfa5f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【再編】Cargryの誕生と設計",
+      "url": "https://qiita.com/compalog/items/6e4ec5761753c592666f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T07:11:57+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-7852d41e58",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "開発チームの朝会に「雑談する時間」を作ってみた ― 朝の10分間から始めるチームビルディング",
+      "url": "https://qiita.com/kb14s/items/e9e697aa15e107d51c59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T07:09:32+09:00",
       "hatena_count": 0
     },
     {
@@ -42,6 +182,34 @@
         "Qiita"
       ],
       "date": "2026-12-12T07:05:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-659e41c7f9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AWS Ops Agent × Datadog × Slackでシームレスにアラートを調査させよう💪",
+      "url": "https://qiita.com/natsumi_a/items/1c09e727fb373ae48104?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T05:36:11+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-52d9af44c3",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIが書いたものを人が書いたように見せる意味",
+      "url": "https://qiita.com/URAPRO/items/2ec7edf19b58867138ad?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-12T01:51:30+09:00",
       "hatena_count": 0
     },
     {
@@ -126,6 +294,20 @@
         "Qiita"
       ],
       "date": "2026-12-11T16:08:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-13ba9653d7",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "GitHub Copilot実装ガイド：エージェント・Skills・Instructionsのテンプレート",
+      "url": "https://qiita.com/ayukiyama/items/a7a94b9484657894cd90?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-11T16:00:37+09:00",
       "hatena_count": 0
     },
     {
@@ -6194,48 +6376,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-35f03fa233",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "リーマン予想の証明がコード生成に投げかける示唆について",
-      "url": "https://qiita.com/yuji-arakawa/items/30e448c50701d00e81e1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-24T07:59:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ac890accf1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜ 11 月に日本のサイバー事故は「爆発」したのか — 605件を数えたら「日本が狙われている」だけではなかった",
-      "url": "https://qiita.com/songchong/items/073f202bb0ca65611b30?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-24T04:05:56+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-88d70fcb71",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "erasableSyntaxOnlyの対応",
-      "url": "https://qiita.com/J-T_ky2g/items/64629d7ae38f8feae15e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-24T00:12:41+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6249,147 +6389,6 @@
       "severity": "medium",
       "date": "2026-11-24T00:00:00+09:00",
       "hatena_count": 3
-    },
-    {
-      "id": "qiita-332dd81138",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Vite + React に Vitest と React Testing Library を導入してテストを書くまで",
-      "url": "https://qiita.com/Tukirukiki/items/45afa7dde5361301015c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T22:45:12+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-889e41a718",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【microCMS × Vercel × Next.js】microCMSの記事を手動デプロイなしで静的ページに更新させる方法",
-      "url": "https://qiita.com/nagi-0106/items/3d25d8f2f5e5e16bcccd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T22:41:11+09:00",
-      "severity": "critical",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-27fdd4e735",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "agf導入でAIエージェントのセッション検索、クラウド実行では0件になった理由",
-      "url": "https://qiita.com/kai_kou/items/2925b5388cc7724d50c9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T20:10:28+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-897a9b6f92",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【JavaScript】イテレータを文字列に変換できるよ！",
-      "url": "https://qiita.com/rana_kualu/items/1bb54c15ab8d1b97d77e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T19:48:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-4d15f5760e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【完全解説】本質から学ぶSOLIDの原則｜なんとなく分かるから完全理解へ【設計シリーズ】",
-      "url": "https://qiita.com/Sicut_study/items/2bbdfbacab915773dad1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T17:02:03+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-1b4e9a491d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！ システム設計 視点の 行動経済学 全10回総復習",
-      "url": "https://qiita.com/maskot1977/items/79d11831a854651543a4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T13:48:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-78d26bfdc2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "おうちミッション ― 話すだけで、お母さんの「覚えておく」「聞かれる」を引き受ける",
-      "url": "https://qiita.com/jksoft/items/06b60aeca5d4050eac0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T13:36:59+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-16c2eeae1a",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 全50回総復習",
-      "url": "https://qiita.com/maskot1977/items/0f5b6d826adc699f0f8e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T13:33:20+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0c5cd6134d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "図書館の貸出業務を、ドメイン記述ミニ言語で表し、コードに落とし込むまで",
-      "url": "https://qiita.com/o68606007/items/32e1178f690a41a7a001?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T13:29:30+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-5445750d44",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "伝説の「VZ Editor」を Rust + egui で現代の Linux (x86_64 / ARM64) 向けに蘇らせた話",
-      "url": "https://qiita.com/Tamane/items/f67fb1745ad81480f75f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T13:14:00+09:00",
-      "hatena_count": 0
     },
     {
       "id": "jpcert-30cd0d7475",
@@ -6794,13 +6793,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "zenn-8a2f081bdc",

@@ -1,17 +1,16 @@
 {
   "month": "2026-11",
-  "total_articles": 204,
+  "total_articles": 191,
   "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (9件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n8. PHPの脆弱性対策について（2026年11月）\n\n9. 注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)\n\n**AI・機械学習動向 (1件)**\n\n1. 2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
   "source_counts": {
-    "sns": 172,
+    "sns": 159,
     "ipa": 8,
     "jpcert": 24
   },
   "severity_counts": {
     "medium": 8,
     "info": 22,
-    "high": 3,
-    "critical": 1
+    "high": 3
   },
   "top_articles": [
     {
@@ -319,21 +318,6 @@
       ],
       "date": "2026-11-25T15:13:19+09:00",
       "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-889e41a718",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【microCMS × Vercel × Next.js】microCMSの記事を手動デプロイなしで静的ページに更新させる方法",
-      "url": "https://qiita.com/nagi-0106/items/3d25d8f2f5e5e16bcccd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-23T22:41:11+09:00",
-      "severity": "critical",
       "hatena_count": 0
     },
     {
