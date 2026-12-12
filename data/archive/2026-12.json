@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 286,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. 最近の自分の開発スタイルについて\n\n3. 富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術\n\n4. Progate の演習環境はブラウザーの中の自作 OS で動いている",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n3. 個人開発したOSSが、知らないうちにOpenAIの研究論文で使われていた話\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. QuintとLeanで生成コードを決定論的に収束させる方法\n\n2. ハーネスエンジニアリングの定義を知っておこう\n\n3. 最近の自分の開発スタイルについて\n\n4. 富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
   "source_counts": {
     "sns": 244,
     "jpcert": 30,
@@ -9,7 +9,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 8,
+    "high": 7,
     "medium": 2,
     "info": 26
   },
@@ -84,6 +84,20 @@
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
       "hatena_count": 39
+    },
+    {
+      "id": "zenn-00a4cfef06",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ハーネスエンジニアリングの定義を知っておこう",
+      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
+      "score": 37,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
+      "hatena_count": 37
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -162,13 +176,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 10,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 10
+      "hatena_count": 11
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -244,20 +258,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-3f8c5c121f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える「仕様と実装の分離」",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-e88a610396",
       "source": "sns",
       "sub_source": "Zenn",
@@ -269,6 +269,20 @@
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-511f0f7747",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "アプリのリリースフローを改善した話",
+      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
       "hatena_count": 2
     },
     {
@@ -285,39 +299,9 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "ipa-b124d0be6a",
-      "source": "ipa",
-      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-09T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-7e4ece5c61",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
-      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
-      "severity": "high",
-      "hatena_count": 1
-    },
     {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
