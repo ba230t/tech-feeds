@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 195,
+      "score": 196,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 195
+      "hatena_count": 196
     },
     {
       "id": "techracho-10e1220cbf",
@@ -272,6 +272,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-cc7b3a0018",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
+      "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 01:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -285,21 +299,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "ipa-b124d0be6a",
-      "source": "ipa",
-      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-09T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
