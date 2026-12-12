@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T11:04:50.112196+00:00",
+  "updated_at": "2026-12-12T11:33:38.693640+00:00",
   "count": 500,
   "items": [
     {
@@ -6704,6 +6704,21 @@
       "hatena_count": 20
     },
     {
+      "id": "zenn-7e4ece5c61",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
+      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
+      "severity": "high",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-e88a610396",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6723,13 +6738,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 191,
+      "score": 192,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 191
+      "hatena_count": 192
     },
     {
       "id": "zenn-19f7b6860c",
@@ -6774,18 +6789,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-511f0f7747",
+      "id": "zenn-88b7557a45",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "アプリのリリースフローを改善した話",
-      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
-      "score": 2,
+      "title": "2026年の締めくくりに、バズワード『オントロジー』を整理してみる",
+      "url": "https://zenn.dev/nttdata_tech/articles/4a6d886e088d7c",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
-      "hatena_count": 2
+      "date": "Thu, 10 Dec 2026 09:00:14 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6849,13 +6864,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-a346fe60df",
@@ -6926,20 +6941,6 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 41
-    },
-    {
-      "id": "zenn-00a4cfef06",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ハーネスエンジニアリングの定義を知っておこう",
-      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 37,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 37
     },
     {
       "id": "techracho-60ccf7d64a",
