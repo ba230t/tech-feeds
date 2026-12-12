@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T10:05:39.605356+00:00",
+  "updated_at": "2026-12-12T10:33:22.187777+00:00",
   "count": 500,
   "items": [
     {
@@ -6676,18 +6676,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-8ffd630151",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あのチャットアプリ、電気通信事業法の届出って必要なんだっけ？",
+      "url": "https://zenn.dev/417/articles/masakazu-random-chat-law-20261211",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 11:48:55 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 17,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 17
+      "hatena_count": 20
     },
     {
       "id": "zenn-7e4ece5c61",
@@ -6738,13 +6752,41 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 187,
+      "score": 191,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 187
+      "hatena_count": 191
+    },
+    {
+      "id": "zenn-19f7b6860c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
+      "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 00:00:11 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-998238a897",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
+      "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 18:04:18 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-fdd86db99c",
@@ -6759,20 +6801,6 @@
       ],
       "date": "Thu, 10 Dec 2026 15:00:07 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-511f0f7747",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "アプリのリリースフローを改善した話",
-      "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 08:32:38 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-a30beb4bc4",
@@ -6836,13 +6864,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 8,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 8
+      "hatena_count": 10
     },
     {
       "id": "zenn-a346fe60df",
@@ -6864,13 +6892,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
     },
     {
       "id": "zenn-4675017b19",
@@ -6913,34 +6941,6 @@
       ],
       "date": "Mon, 07 Dec 2026 14:02:27 GMT",
       "hatena_count": 41
-    },
-    {
-      "id": "zenn-00a4cfef06",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ハーネスエンジニアリングの定義を知っておこう",
-      "url": "https://zenn.dev/finatext/articles/a6d0bed1c06f90",
-      "score": 37,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 12:27:56 GMT",
-      "hatena_count": 37
-    },
-    {
-      "id": "zenn-178566d25c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TanStack Oracles を導入して、仕様を法則で守るテストを始めました",
-      "url": "https://zenn.dev/dress_code/articles/113cf87a4b76e6",
-      "score": 38,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 07 Dec 2026 06:00:05 GMT",
-      "hatena_count": 38
     },
     {
       "id": "techracho-60ccf7d64a",
