@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:15:07.233913+00:00",
+  "updated_at": "2026-12-12T00:54:40.670134+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,13 @@
       "sub_source": "Zenn",
       "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
       "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-3053186204",
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 148,
+      "score": 157,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 148
+      "hatena_count": 157
     },
     {
       "id": "zenn-79d5639268",
@@ -6864,13 +6864,13 @@
       "sub_source": "Zenn",
       "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
       "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 41,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 41
+      "hatena_count": 42
     },
     {
       "id": "zenn-4675017b19",
