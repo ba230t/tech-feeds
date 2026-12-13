@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T07:06:29.921606+00:00",
+  "updated_at": "2026-12-13T07:34:52.784717+00:00",
   "count": 500,
   "items": [
     {
@@ -6675,17 +6675,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a6525844b1",
+      "id": "zenn-a15cb1f8c6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "劣モジュラ最適化の紹介！",
-      "url": "https://zenn.dev/jiro3141/articles/ecbaf9e25efb51",
+      "title": "#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)",
+      "url": "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 12 Dec 2026 09:58:56 GMT",
+      "date": "Sat, 12 Dec 2026 11:31:56 GMT",
       "hatena_count": 0
     },
     {
@@ -6736,13 +6736,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 104,
+      "score": 110,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 104
+      "hatena_count": 110
     },
     {
       "id": "zenn-3053186204",
@@ -6806,13 +6806,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 130,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 130
+      "hatena_count": 131
     },
     {
       "id": "zenn-400d50d596",
@@ -6834,13 +6834,13 @@
       "sub_source": "Zenn",
       "title": "いま、あえて手でコードを書いてみる",
       "url": "https://zenn.dev/xtm_blog/articles/e06cda9644182f",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
     },
     {
       "id": "zenn-a346fe60df",
