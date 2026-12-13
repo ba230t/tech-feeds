@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 199,
+      "score": 200,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 199
+      "hatena_count": 200
     },
     {
       "id": "zenn-464f722f3c",
@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 70,
+      "score": 81,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 70
+      "hatena_count": 81
     },
     {
       "id": "techracho-10e1220cbf",
@@ -213,6 +213,20 @@
       "hatena_count": 14
     },
     {
+      "id": "zenn-e88a610396",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 06:09:51 GMT",
+      "hatena_count": 9
+    },
+    {
       "id": "zenn-8a2f081bdc",
       "source": "sns",
       "sub_source": "Zenn",
@@ -240,20 +254,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-e88a610396",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
-      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
