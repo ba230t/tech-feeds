@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 157,
+      "score": 161,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 157
+      "hatena_count": 161
     },
     {
       "id": "zenn-464f722f3c",
@@ -227,20 +227,6 @@
       "hatena_count": 14
     },
     {
-      "id": "zenn-bfc0abf0b7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 12,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 12
-    },
-    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -269,6 +255,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 3
     },
     {
       "id": "jpcert-373cdb7433",
