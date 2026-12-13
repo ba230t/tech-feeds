@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 203,
+      "score": 205,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 203
+      "hatena_count": 205
     },
     {
       "id": "zenn-464f722f3c",
@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 118,
+      "score": 126,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 118
+      "hatena_count": 126
     },
     {
       "id": "techracho-10e1220cbf",
@@ -232,13 +232,13 @@
       "sub_source": "Zenn",
       "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
       "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -286,17 +286,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-3f8c5c121f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える仕様と実装を揃える工夫",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
       "score": 2,
-      "author": "Zenn",
+      "author": "Techracho",
       "tags": [
-        "Zenn"
+        "Ruby",
+        "Rails",
+        "日本語"
       ],
-      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],

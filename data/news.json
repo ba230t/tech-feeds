@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T09:34:59.396227+00:00",
+  "updated_at": "2026-12-13T10:05:54.686333+00:00",
   "count": 500,
   "items": [
     {
@@ -6662,6 +6662,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-10eb1a62af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
+      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-73ac2d07c4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6690,18 +6704,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-bfc0abf0b7",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
       "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "zenn-d249465850",
@@ -6718,32 +6746,18 @@
       "hatena_count": 23
     },
     {
-      "id": "zenn-3f8c5c121f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI が書いたコードを人間はどこまで把握すべきか？ Lean 4 と PBT から考える仕様と実装を揃える工夫",
-      "url": "https://zenn.dev/lambda_funtaro/articles/lean4-spec-and-impl-separation",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:26:26 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-e88a610396",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 118,
+      "score": 126,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 118
+      "hatena_count": 126
     },
     {
       "id": "zenn-3053186204",
@@ -6751,13 +6765,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 203,
+      "score": 205,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 203
+      "hatena_count": 205
     },
     {
       "id": "zenn-19f7b6860c",
@@ -6771,20 +6785,6 @@
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 00:00:11 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-a30beb4bc4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "DGX Spark2台でDeepSeek-V4.1-Flashを高速化した記録",
-      "url": "https://zenn.dev/bita/articles/504ba1c06f18f3",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 07:55:53 GMT",
       "hatena_count": 1
     },
     {
