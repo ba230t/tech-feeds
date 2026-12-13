@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T05:06:20.514971+00:00",
+  "updated_at": "2026-12-13T05:35:07.394831+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,6 +6661,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-a15cb1f8c6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)",
+      "url": "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 12 Dec 2026 11:31:56 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6709,13 +6723,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 87,
+      "score": 90,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 87
+      "hatena_count": 90
     },
     {
       "id": "zenn-3053186204",
@@ -6779,13 +6793,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 121,
+      "score": 124,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 121
+      "hatena_count": 124
     },
     {
       "id": "zenn-8a2f081bdc",
@@ -6814,20 +6828,6 @@
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
       "hatena_count": 25
-    },
-    {
-      "id": "zenn-66d683f9aa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "電話番号って、調べると面倒くさい",
-      "url": "https://zenn.dev/dress_code/articles/phone-number-validation",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 01:00:09 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-52ac8f2895",
