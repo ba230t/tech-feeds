@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 133,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 133
+      "hatena_count": 136
     },
     {
       "id": "zenn-e88a610396",
@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 126,
+      "score": 135,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 126
+      "hatena_count": 135
     },
     {
       "id": "techracho-10e1220cbf",
@@ -176,13 +176,13 @@
       "sub_source": "Zenn",
       "title": "駆け出しエンジニアがAI承認マシーンにならないために",
       "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 25
+      "hatena_count": 26
     },
     {
       "id": "zenn-52ac8f2895",
@@ -286,18 +286,17 @@
       "hatena_count": 2
     },
     {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
       "score": 2,
-      "author": "Techracho",
+      "author": "Zenn",
       "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
+        "Zenn"
       ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
       "hatena_count": 2
     }
   ],
