@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:06:03.827754+00:00",
+  "updated_at": "2026-12-13T14:33:49.282787+00:00",
   "count": 500,
   "items": [
     {
@@ -6662,20 +6662,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-9cbb025b4e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 03:33:01 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-10eb1a62af",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6732,6 +6718,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-bfc0abf0b7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "score": 17,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
+      "hatena_count": 17
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6751,13 +6751,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 161,
+      "score": 162,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 161
+      "hatena_count": 162
     },
     {
       "id": "zenn-3053186204",
