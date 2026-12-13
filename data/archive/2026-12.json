@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 168,
+      "score": 167,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 168
+      "hatena_count": 167
     },
     {
       "id": "zenn-464f722f3c",
@@ -62,13 +62,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 53,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 53
+      "hatena_count": 49
     },
     {
       "id": "techracho-10e1220cbf",
@@ -190,26 +190,12 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 7,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 7
-    },
-    {
-      "id": "zenn-7eb9302b8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
       "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
       "hatena_count": 6
     },
     {
@@ -226,6 +212,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-7eb9302b8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
+      "hatena_count": 4
     },
     {
       "id": "techracho-ee4018c786",
