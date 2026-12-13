@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:39:27.726148+00:00",
+  "updated_at": "2026-12-13T03:07:24.037664+00:00",
   "count": 500,
   "items": [
     {
@@ -6723,13 +6723,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 51,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 51
+      "hatena_count": 53
     },
     {
       "id": "zenn-3053186204",
@@ -6793,13 +6793,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 111,
+      "score": 113,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 111
+      "hatena_count": 113
     },
     {
       "id": "zenn-8a2f081bdc",
