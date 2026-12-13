@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 165,
+      "score": 164,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 165
+      "hatena_count": 164
     },
     {
       "id": "zenn-464f722f3c",
@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 140,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 140
+      "hatena_count": 141
     },
     {
       "id": "techracho-10e1220cbf",
@@ -213,20 +213,6 @@
       "hatena_count": 23
     },
     {
-      "id": "zenn-bfc0abf0b7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 18,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 18
-    },
-    {
       "id": "zenn-a346fe60df",
       "source": "sns",
       "sub_source": "Zenn",
@@ -256,6 +242,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -271,20 +271,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-561323a596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "還暦が見えてきたエンジニアの現実",
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -297,6 +283,20 @@
       ],
       "severity": "high",
       "date": "2026-12-11T13:30+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-9cbb025b4e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
+      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 03:33:01 GMT",
       "hatena_count": 2
     }
   ],
