@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T06:09:18.399066+00:00",
+  "updated_at": "2026-12-13T06:43:51.705310+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,6 +6661,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-73ac2d07c4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "[CTI] 脅威インテリジェンスの教科書を読んだ",
+      "url": "https://zenn.dev/anri99103/articles/736d6a116beb52",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 12 Dec 2026 14:11:11 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a15cb1f8c6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6675,6 +6689,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-bfc0abf0b7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6687,21 +6715,6 @@
       ],
       "date": "Fri, 11 Dec 2026 08:00:06 GMT",
       "hatena_count": 23
-    },
-    {
-      "id": "zenn-7e4ece5c61",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「とりあえずアップデート」で終わらせないために、脆弱性の影響判定エージェントの運用を始めてみる",
-      "url": "https://zenn.dev/mediba/articles/75b93e3cbd04a2",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 07:39:11 GMT",
-      "severity": "high",
-      "hatena_count": 1
     },
     {
       "id": "zenn-3f8c5c121f",
@@ -6723,13 +6736,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 97,
+      "score": 99,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 97
+      "hatena_count": 99
     },
     {
       "id": "zenn-3053186204",
@@ -6793,27 +6806,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 127,
+      "score": 129,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 127
-    },
-    {
-      "id": "zenn-8a2f081bdc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "生成AIを使ってちゃんとテックブログを書く",
-      "url": "https://zenn.dev/levtech/articles/how-to-write-zenn-at-2026-11",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 03:00:08 GMT",
-      "hatena_count": 8
+      "hatena_count": 129
     },
     {
       "id": "zenn-400d50d596",
