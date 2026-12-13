@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T08:38:17.939766+00:00",
+  "updated_at": "2026-12-13T09:06:06.717634+00:00",
   "count": 500,
   "items": [
     {
@@ -6676,17 +6676,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a6525844b1",
+      "id": "zenn-a15cb1f8c6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "劣モジュラ最適化の紹介！",
-      "url": "https://zenn.dev/jiro3141/articles/ecbaf9e25efb51",
+      "title": "#Zennfes Autumn 2026 で登壇しました (Lean 入門 + local LLM)",
+      "url": "https://zenn.dev/microsoft/articles/261212-lean-at-zennfess",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 12 Dec 2026 09:58:56 GMT",
+      "date": "Sat, 12 Dec 2026 11:31:56 GMT",
       "hatena_count": 0
     },
     {
@@ -6737,13 +6737,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 114,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 114
+      "hatena_count": 118
     },
     {
       "id": "zenn-3053186204",
@@ -6807,13 +6807,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 131,
+      "score": 133,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 131
+      "hatena_count": 133
     },
     {
       "id": "zenn-400d50d596",
