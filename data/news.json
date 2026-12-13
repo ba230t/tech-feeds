@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T15:06:06.794147+00:00",
+  "updated_at": "2026-12-13T15:33:55.545357+00:00",
   "count": 500,
   "items": [
     {
@@ -6690,20 +6690,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-73ac2d07c4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "[CTI] 脅威インテリジェンスの教科書を読んだ",
-      "url": "https://zenn.dev/anri99103/articles/736d6a116beb52",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 12 Dec 2026 14:11:11 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a15cb1f8c6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6732,6 +6718,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-bfc0abf0b7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "score": 18,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
+      "hatena_count": 18
+    },
+    {
       "id": "zenn-d249465850",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6751,13 +6751,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 164,
+      "score": 165,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 164
+      "hatena_count": 165
     },
     {
       "id": "zenn-3053186204",
@@ -6807,13 +6807,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 139,
+      "score": 140,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 139
+      "hatena_count": 140
     },
     {
       "id": "zenn-400d50d596",
