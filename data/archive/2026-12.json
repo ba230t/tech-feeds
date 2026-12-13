@@ -185,6 +185,20 @@
       "hatena_count": 14
     },
     {
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -200,20 +214,6 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-561323a596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "還暦が見えてきたエンジニアの現実",
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -227,6 +227,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-7eb9302b8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
+      "hatena_count": 3
     },
     {
       "id": "jpcert-373cdb7433",
@@ -255,20 +269,6 @@
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 03:33:01 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-7eb9302b8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
       "hatena_count": 2
     },
     {
