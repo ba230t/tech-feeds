@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T10:06:30.743912+00:00",
+  "updated_at": "2026-12-14T10:35:50.912513+00:00",
   "count": 500,
   "items": [
     {
@@ -6703,32 +6703,18 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-b46e010f95",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
-      "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 15:00:05 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-e5c56659cf",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 122,
+      "score": 124,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 122
+      "hatena_count": 124
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6792,13 +6778,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 107,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 107
+      "hatena_count": 106
     },
     {
       "id": "zenn-bfc0abf0b7",
@@ -6869,6 +6855,20 @@
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
       "hatena_count": 40
+    },
+    {
+      "id": "zenn-464f722f3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
+      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
+      "score": 150,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 10 Dec 2026 05:17:30 GMT",
+      "hatena_count": 150
     },
     {
       "id": "zenn-400d50d596",
