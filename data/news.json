@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:42:36.778849+00:00",
+  "updated_at": "2026-12-14T04:08:26.739118+00:00",
   "count": 500,
   "items": [
     {
@@ -6662,18 +6662,60 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-ec4c990279",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
+      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-756fa9f273",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "画像版Jev試してみた【imajev】",
+      "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-37573c8e66",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-e5c56659cf",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 116,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 116
+      "hatena_count": 118
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6695,55 +6737,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 82,
+      "score": 89,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 82
-    },
-    {
-      "id": "zenn-1697b4d436",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Snowflake App Runtimeでアプリを作る時のつまずきポイント",
-      "url": "https://zenn.dev/finatext/articles/snowflake-app-runtime-pit-traps",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 00:45:44 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-5caacbffb9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【一発合格】AWS Microcredentialsの全冠に向けた勉強法と受験のコツ",
-      "url": "https://zenn.dev/hrtki/articles/aws-microcredentials-strategy",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 00:30:35 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-44bc55dbda",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LLMとVLAの推論を解剖する ― Token生成からAction生成へ",
-      "url": "https://zenn.dev/nttdata_tech/articles/2bb03e9ae0b0c6",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 00:00:07 GMT",
-      "hatena_count": 1
+      "hatena_count": 89
     },
     {
       "id": "zenn-10eb1a62af",
@@ -6779,13 +6779,27 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 84,
+      "score": 90,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 84
+      "hatena_count": 90
+    },
+    {
+      "id": "zenn-bfc0abf0b7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "score": 24,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
+      "hatena_count": 24
     },
     {
       "id": "zenn-d249465850",
@@ -6807,13 +6821,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 174,
+      "score": 175,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 174
+      "hatena_count": 175
     },
     {
       "id": "zenn-3053186204",
@@ -6821,27 +6835,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 209,
+      "score": 210,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 209
-    },
-    {
-      "id": "zenn-19f7b6860c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code でプロジェクトの業務知識をためて、探す時間を考える時間に変えている",
-      "url": "https://zenn.dev/wisevine/articles/637e3bc236fcb5",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 00:00:11 GMT",
-      "hatena_count": 1
+      "hatena_count": 210
     },
     {
       "id": "zenn-b27c6130fc",
