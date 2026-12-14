@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T01:22:09.829952+00:00",
+  "updated_at": "2026-12-14T01:39:58.166663+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 101,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 101
+      "hatena_count": 106
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6695,13 +6695,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 54,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 54
+      "hatena_count": 59
     },
     {
       "id": "zenn-1697b4d436",
@@ -6751,13 +6751,13 @@
       "sub_source": "Zenn",
       "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
       "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 3,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 3
+      "hatena_count": 5
     },
     {
       "id": "zenn-a15cb1f8c6",
@@ -6779,13 +6779,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 60,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 60
+      "hatena_count": 63
     },
     {
       "id": "zenn-d249465850",
@@ -6849,13 +6849,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
       "id": "zenn-464f722f3c",
@@ -6863,13 +6863,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 141,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 141
+      "hatena_count": 142
     },
     {
       "id": "zenn-400d50d596",
@@ -6928,18 +6928,18 @@
       "hatena_count": 44
     },
     {
-      "id": "zenn-4675017b19",
+      "id": "zenn-d64cf9aeca",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "BQMLではじめる機械学習・MLOps入門",
-      "url": "https://zenn.dev/kmiki/books/bqml-mlops-book",
-      "score": 1,
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 09 Dec 2026 00:23:16 GMT",
-      "hatena_count": 1
+      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+      "hatena_count": 28
     },
     {
       "id": "techracho-60ccf7d64a",

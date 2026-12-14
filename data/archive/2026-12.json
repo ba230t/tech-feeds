@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 141,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 141
+      "hatena_count": 142
     },
     {
       "id": "zenn-e5c56659cf",
@@ -62,13 +62,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 101,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 101
+      "hatena_count": 106
     },
     {
       "id": "zenn-561323a596",
@@ -76,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 60,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 60
+      "hatena_count": 63
     },
     {
       "id": "zenn-7eb9302b8f",
@@ -90,13 +90,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 54,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 54
+      "hatena_count": 59
     },
     {
       "id": "techracho-10e1220cbf",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
       "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -155,6 +155,20 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
+    },
+    {
+      "id": "zenn-d64cf9aeca",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "score": 28,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+      "hatena_count": 28
     },
     {
       "id": "zenn-400d50d596",
@@ -213,6 +227,20 @@
       "hatena_count": 14
     },
     {
+      "id": "zenn-10eb1a62af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
+      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -243,20 +271,6 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-10eb1a62af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
-      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -283,21 +297,6 @@
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 03:33:01 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
