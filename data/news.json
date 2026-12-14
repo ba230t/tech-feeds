@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:07:11.222044+00:00",
+  "updated_at": "2026-12-14T16:35:50.714246+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,60 +6661,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-a8d094c47e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
-      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
-      "score": 15,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:57:04 GMT",
-      "hatena_count": 15
-    },
-    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 27,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 27
-    },
-    {
-      "id": "zenn-0a9b925152",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
-      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 23:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-fa054d4c09",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
-      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
-      "hatena_count": 1
+      "hatena_count": 30
     },
     {
       "id": "zenn-ec4c990279",
@@ -6806,13 +6764,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 105,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 105
+      "hatena_count": 106
     },
     {
       "id": "zenn-10eb1a62af",
@@ -6841,6 +6799,34 @@
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
       "hatena_count": 110
+    },
+    {
+      "id": "zenn-bfc0abf0b7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
+      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
+      "score": 26,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
+      "hatena_count": 26
+    },
+    {
+      "id": "zenn-d249465850",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
+      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
+      "hatena_count": 23
     },
     {
       "id": "zenn-e88a610396",
@@ -6939,6 +6925,20 @@
       ],
       "date": "Wed, 09 Dec 2026 03:14:57 GMT",
       "hatena_count": 44
+    },
+    {
+      "id": "zenn-d64cf9aeca",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "最近の自分の開発スタイルについて",
+      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
+      "score": 28,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
+      "hatena_count": 28
     },
     {
       "id": "techracho-60ccf7d64a",
