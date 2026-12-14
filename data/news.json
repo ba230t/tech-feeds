@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:33:38.195517+00:00",
+  "updated_at": "2026-12-14T22:05:35.170617+00:00",
   "count": 500,
   "items": [
     {
@@ -6675,6 +6675,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-d5bdfcb189",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【Claude Code Remote Control】通勤中に働く分身",
+      "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 06:15:12 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a8d094c47e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6717,20 +6731,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-edd181b492",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。",
-      "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:44:39 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a299e4a589",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6750,13 +6750,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 39,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 39
+      "hatena_count": 43
     },
     {
       "id": "zenn-0a9b925152",
@@ -6792,13 +6792,13 @@
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 10,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 10
+      "hatena_count": 11
     },
     {
       "id": "zenn-e5c56659cf",
