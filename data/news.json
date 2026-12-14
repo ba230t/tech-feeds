@@ -1,7 +1,35 @@
 {
-  "updated_at": "2026-12-14T20:06:36.430132+00:00",
+  "updated_at": "2026-12-14T20:34:13.453992+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-d7cc6657c9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
+      "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T22:17:31+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-c8fea3331e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「新人の僕たちはどう生きる？」",
+      "url": "https://qiita.com/mh-2568/items/f76b9cc32cfd034d4d1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T22:04:09+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-5a59f99129",
       "source": "sns",
@@ -42,6 +70,34 @@
         "Qiita"
       ],
       "date": "2026-12-14T07:06:47+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-50d36b2839",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ITプロジェクトの成功請負人になれる資格",
+      "url": "https://qiita.com/fin85_md15/items/5ec3f9ed7abd1c8f8129?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T07:05:49+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9fb65d1c3e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Gemini Deferred tier】料金ページで「非対応」の Hydrogen が通った",
+      "url": "https://qiita.com/TaichiYamasaki/items/5d554139bfd2526c1f93?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T04:07:33+09:00",
       "hatena_count": 0
     },
     {
@@ -323,6 +379,20 @@
         "Qiita"
       ],
       "date": "2026-12-13T02:07:04+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-0b271d275f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AWS試験で習ったIAM、ユーザーの登録はIdentity Centerを使うべき理由",
+      "url": "https://qiita.com/namatya/items/82c095a549cdcd99fdea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-13T01:07:50+09:00",
       "hatena_count": 0
     },
     {
@@ -6303,76 +6373,6 @@
         "Qiita"
       ],
       "date": "2026-11-25T18:59:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6cd9bfcd88",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【合格体験記】G検定、勉強40時間。本番145問100分はエグい！",
-      "url": "https://qiita.com/Shinn_Matsumoto/items/310d5eff7fcbcbd044f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T18:40:00+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a28b8de403",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "1年ぶりに出す、AWS re:Invent 2025 旅行記",
-      "url": "https://qiita.com/har1101/items/58ee6392cfda0d92521e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T18:17:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-3180f61c7e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Exastro Agentic AIの仕組み：ExastroのAIアシスタントで自然言語の依頼を統制された自動化につなぐ",
-      "url": "https://qiita.com/Exastro-community/items/de9f36b73d004415c041?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T18:12:46+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b456bd1228",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【個人開発】AIでバトルロイヤルゲームを作ってみた",
-      "url": "https://qiita.com/yangon/items/4b0e3752764eb13f15be?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T17:14:14+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-287eec74c1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI コーディングエージェントは、作った会社の製品を勧めるのか。会社を指定せずに125回頼んだら、Codex は全部 OpenAI、Claude は埋め込み以外は全部 Anthropic、Gemini CLI は OpenAI も選んだ",
-      "url": "https://qiita.com/suwa_nobu/items/4eb41b9b2215a2849f4e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T15:53:30+09:00",
       "hatena_count": 0
     },
     {
