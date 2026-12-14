@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T03:08:52.514517+00:00",
+  "updated_at": "2026-12-14T03:42:36.778849+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 114,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 114
+      "hatena_count": 116
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6695,13 +6695,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 78,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 78
+      "hatena_count": 82
     },
     {
       "id": "zenn-1697b4d436",
@@ -6779,13 +6779,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 77,
+      "score": 84,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 77
+      "hatena_count": 84
     },
     {
       "id": "zenn-d249465850",
@@ -6863,13 +6863,13 @@
       "sub_source": "Zenn",
       "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
       "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 145,
+      "score": 147,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 145
+      "hatena_count": 147
     },
     {
       "id": "zenn-400d50d596",
