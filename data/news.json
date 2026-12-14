@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T19:33:59.140734+00:00",
+  "updated_at": "2026-12-14T20:06:36.430132+00:00",
   "count": 500,
   "items": [
     {
@@ -6675,20 +6675,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-d5bdfcb189",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【Claude Code Remote Control】通勤中に働く分身",
-      "url": "https://zenn.dev/upgradetech/articles/3fc9b899552c25",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 06:15:12 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a8d094c47e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6729,6 +6715,20 @@
       ],
       "date": "Mon, 14 Dec 2026 02:42:05 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-edd181b492",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。",
+      "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:44:39 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-a299e4a589",
