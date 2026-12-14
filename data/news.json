@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T16:35:50.714246+00:00",
+  "updated_at": "2026-12-14T17:06:13.819603+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,32 +6661,130 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-50693d407e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KagglerのためのSRE入門",
+      "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 12:41:45 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-a8d094c47e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:57:04 GMT",
+      "hatena_count": 15
+    },
+    {
+      "id": "zenn-333c3a5b3b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHubの設定画面をポチポチする生活から卒業する",
+      "url": "https://zenn.dev/tmknom/articles/repository-configurator",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:52:59 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-5db97a8758",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-edd181b492",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。",
+      "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:44:39 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-a299e4a589",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RustとJavaScriptで学ぶWASI 0.3のstream入門",
+      "url": "https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:40:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
-      "id": "zenn-ec4c990279",
+      "id": "zenn-0a9b925152",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
-      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
-      "score": 3,
+      "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
+      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
-      "hatena_count": 3
+      "date": "Sun, 13 Dec 2026 23:00:07 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-fa054d4c09",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
+      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-37573c8e66",
@@ -6701,34 +6799,6 @@
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
       "hatena_count": 8
-    },
-    {
-      "id": "zenn-756fa9f273",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "画像版Jev試してみた【imajev】",
-      "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-b46e010f95",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Evalsって具体的に何？スライドと文章を12時間評価してみた",
-      "url": "https://zenn.dev/mkj/articles/building-evals-for-writing-and-slides",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 15:00:05 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-e5c56659cf",
@@ -6801,34 +6871,6 @@
       "hatena_count": 110
     },
     {
-      "id": "zenn-bfc0abf0b7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
-      "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 26,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 26
-    },
-    {
-      "id": "zenn-d249465850",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "富岳を超えて：1000GPU超の計算基盤「Gaggle Cluster 2」を構成する技術",
-      "url": "https://zenn.dev/turing_motors/articles/60be102bac7cb4",
-      "score": 23,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 08:00:06 GMT",
-      "hatena_count": 23
-    },
-    {
       "id": "zenn-e88a610396",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6897,48 +6939,6 @@
       ],
       "date": "Thu, 10 Dec 2026 00:00:07 GMT",
       "hatena_count": 25
-    },
-    {
-      "id": "zenn-a346fe60df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
-      "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 16,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 16
-    },
-    {
-      "id": "zenn-75789e0557",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "QuintとLeanで生成コードを決定論的に収束させる方法",
-      "url": "https://zenn.dev/j5ik2o/articles/42b724a8f7b533",
-      "score": 44,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 09 Dec 2026 03:14:57 GMT",
-      "hatena_count": 44
-    },
-    {
-      "id": "zenn-d64cf9aeca",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "最近の自分の開発スタイルについて",
-      "url": "https://zenn.dev/nkpoid/articles/72a65bd95b6356",
-      "score": 28,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 08 Dec 2026 12:53:09 GMT",
-      "hatena_count": 28
     },
     {
       "id": "techracho-60ccf7d64a",
