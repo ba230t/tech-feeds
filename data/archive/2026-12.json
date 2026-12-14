@@ -76,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 105,
+      "score": 104,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 105
+      "hatena_count": 104
     },
     {
       "id": "zenn-7eb9302b8f",
@@ -90,13 +90,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 101,
+      "score": 100,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 101
+      "hatena_count": 100
     },
     {
       "id": "techracho-10e1220cbf",
@@ -246,13 +246,13 @@
       "sub_source": "Zenn",
       "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
       "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 8,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 8
+      "hatena_count": 7
     },
     {
       "id": "techracho-ee4018c786",
