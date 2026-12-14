@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T05:06:44.330592+00:00",
+  "updated_at": "2026-12-14T05:40:05.075237+00:00",
   "count": 500,
   "items": [
     {
@@ -6681,13 +6681,13 @@
       "sub_source": "Zenn",
       "title": "画像版Jev試してみた【imajev】",
       "url": "https://zenn.dev/safie_inc/articles/e5c62da0b92006",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-37573c8e66",
@@ -6737,13 +6737,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 96,
+      "score": 99,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 96
+      "hatena_count": 99
     },
     {
       "id": "zenn-10eb1a62af",
@@ -6751,13 +6751,13 @@
       "sub_source": "Zenn",
       "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
       "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 5,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 5
+      "hatena_count": 6
     },
     {
       "id": "zenn-a15cb1f8c6",
@@ -6779,13 +6779,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 97,
+      "score": 101,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 97
+      "hatena_count": 101
     },
     {
       "id": "zenn-bfc0abf0b7",
