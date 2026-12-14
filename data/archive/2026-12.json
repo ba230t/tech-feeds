@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 322,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (5件)**\n\n1. Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた\n\n2. リグレッションテストほぼ自動化したやで (^_^)v\n\n3. 情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた\n\n4. 還暦が見えてきたエンジニアの現実\n\n5. QuintとLeanで生成コードを決定論的に収束させる方法",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (5件)**\n\n1. Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた\n\n2. リグレッションテストほぼ自動化したやで (^_^)v\n\n3. 還暦が見えてきたエンジニアの現実\n\n4. 情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた\n\n5. QuintとLeanで生成コードを決定論的に収束させる方法",
   "source_counts": {
     "sns": 280,
     "jpcert": 30,
@@ -62,27 +62,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 91,
+      "score": 101,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 91
-    },
-    {
-      "id": "zenn-7eb9302b8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 48,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 48
+      "hatena_count": 101
     },
     {
       "id": "zenn-561323a596",
@@ -90,13 +76,27 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 48,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 48
+      "hatena_count": 60
+    },
+    {
+      "id": "zenn-7eb9302b8f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
+      "score": 54,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
+      "hatena_count": 54
     },
     {
       "id": "techracho-10e1220cbf",
@@ -213,6 +213,21 @@
       "hatena_count": 14
     },
     {
+      "id": "techracho-ee4018c786",
+      "source": "techracho",
+      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
+      "score": 5,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -228,19 +243,18 @@
       "hatena_count": 5
     },
     {
-      "id": "techracho-ee4018c786",
-      "source": "techracho",
-      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 4,
-      "author": "Techracho",
+      "id": "zenn-10eb1a62af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
+      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
+      "score": 3,
+      "author": "Zenn",
       "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
+        "Zenn"
       ],
-      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 4
+      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
+      "hatena_count": 3
     },
     {
       "id": "jpcert-373cdb7433",
@@ -269,20 +283,6 @@
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 03:33:01 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-10eb1a62af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
-      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
       "hatena_count": 2
     },
     {

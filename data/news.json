@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T00:16:02.208057+00:00",
+  "updated_at": "2026-12-14T00:58:58.346377+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 91,
+      "score": 101,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 91
+      "hatena_count": 101
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6695,13 +6695,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 48,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 48
+      "hatena_count": 54
     },
     {
       "id": "zenn-1697b4d436",
@@ -6751,13 +6751,13 @@
       "sub_source": "Zenn",
       "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
       "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-a15cb1f8c6",
@@ -6779,13 +6779,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 48,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 48
+      "hatena_count": 60
     },
     {
       "id": "zenn-d249465850",
@@ -6991,7 +6991,7 @@
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 4,
+      "score": 5,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6999,7 +6999,7 @@
         "日本語"
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "techracho-b051f66e09",
