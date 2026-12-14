@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 335,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (5件)**\n\n1. Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた\n\n2. リグレッションテストほぼ自動化したやで (^_^)v\n\n3. 還暦が見えてきたエンジニアの現実\n\n4. 情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた\n\n5. QuintとLeanで生成コードを決定論的に収束させる方法",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n**技術トレンド (5件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. 還暦が見えてきたエンジニアの現実\n\n3. 情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた\n\n4. QuintとLeanで生成コードを決定論的に収束させる方法\n\n5. 最近の自分の開発スタイルについて",
   "source_counts": {
     "sns": 293,
     "jpcert": 30,
@@ -34,27 +34,13 @@
       "sub_source": "Zenn",
       "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
       "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 177,
+      "score": 178,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 177
-    },
-    {
-      "id": "zenn-464f722f3c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Macのメンテナンスツールを CleanMyMac から Mole へ乗り換えた",
-      "url": "https://zenn.dev/t_kitamura/articles/d4c770661c2dc0",
-      "score": 150,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 05:17:30 GMT",
-      "hatena_count": 150
+      "hatena_count": 178
     },
     {
       "id": "zenn-e5c56659cf",
@@ -62,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 124,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 124
+      "hatena_count": 125
     },
     {
       "id": "zenn-561323a596",
@@ -76,13 +62,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 106,
+      "score": 108,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 106
+      "hatena_count": 108
     },
     {
       "id": "zenn-7eb9302b8f",
@@ -90,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 102,
+      "score": 103,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 102
+      "hatena_count": 103
     },
     {
       "id": "techracho-10e1220cbf",
@@ -190,13 +176,13 @@
       "sub_source": "Zenn",
       "title": "なぜ私はRustを止めてScala(Native)を選んだのか",
       "url": "https://zenn.dev/sunfaded/articles/why-i-stopped-rust-for-scala-native",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 12:45:19 GMT",
-      "hatena_count": 25
+      "hatena_count": 26
     },
     {
       "id": "zenn-52ac8f2895",
@@ -232,13 +218,13 @@
       "sub_source": "Zenn",
       "title": "Progate の演習環境はブラウザーの中の自作 OS で動いている",
       "url": "https://zenn.dev/progate/articles/progate-browser-os-overview",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 09 Dec 2026 05:18:37 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-10eb1a62af",
@@ -253,6 +239,20 @@
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
       "hatena_count": 9
+    },
+    {
+      "id": "zenn-37573c8e66",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
+      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -285,18 +285,18 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-37573c8e66",
+      "id": "zenn-ec4c990279",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 4,
+      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
+      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 4
+      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
