@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T04:08:26.739118+00:00",
+  "updated_at": "2026-12-14T04:42:29.594913+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
       "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:36 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-756fa9f273",
@@ -6709,13 +6709,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 118,
+      "score": 121,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 118
+      "hatena_count": 121
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6737,13 +6737,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 89,
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 89
+      "hatena_count": 96
     },
     {
       "id": "zenn-10eb1a62af",
@@ -6779,13 +6779,13 @@
       "sub_source": "Zenn",
       "title": "還暦が見えてきたエンジニアの現実",
       "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 90,
+      "score": 97,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 90
+      "hatena_count": 97
     },
     {
       "id": "zenn-bfc0abf0b7",
@@ -6835,13 +6835,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 210,
+      "score": 212,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 210
+      "hatena_count": 212
     },
     {
       "id": "zenn-b27c6130fc",
