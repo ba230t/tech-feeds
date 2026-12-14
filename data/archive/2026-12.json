@@ -76,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
       "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 106,
+      "score": 107,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 106
+      "hatena_count": 107
     },
     {
       "id": "techracho-10e1220cbf",
@@ -114,6 +114,20 @@
       "hatena_count": 40
     },
     {
+      "id": "zenn-7f041423f5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
+      "hatena_count": 35
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -126,20 +140,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 33
-    },
-    {
-      "id": "zenn-7f041423f5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
       "hatena_count": 33
     },
     {
