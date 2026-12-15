@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T08:39:51.539852+00:00",
+  "updated_at": "2026-12-15T09:06:49.125677+00:00",
   "count": 500,
   "items": [
     {
@@ -6660,48 +6660,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-76281d6b06",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
-      "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 04:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-68e74d8957",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プレゼンテーションの自己紹介に意図を持たせる",
-      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:00:09 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-035ccb149f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?",
-      "url": "https://zenn.dev/foxtail88/articles/what-is-new-cgo",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:07:49 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-501a312966",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6814,6 +6772,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-5db97a8758",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6840,6 +6812,34 @@
       ],
       "date": "Sun, 13 Dec 2026 23:00:07 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-fa054d4c09",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
+      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-ec4c990279",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
+      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-37573c8e66",
