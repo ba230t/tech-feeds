@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T19:04:42.216338+00:00",
+  "updated_at": "2026-12-15T19:34:03.367515+00:00",
   "count": 500,
   "items": [
     {
@@ -6674,20 +6674,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-6420028784",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
-      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 09:51:25 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-76281d6b06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6784,6 +6770,20 @@
       ],
       "date": "Mon, 14 Dec 2026 06:15:12 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-a8d094c47e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+      "score": 16,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:57:04 GMT",
+      "hatena_count": 16
     },
     {
       "id": "zenn-333c3a5b3b",
