@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-15T20:06:44.262880+00:00",
+  "updated_at": "2026-12-15T20:35:38.239174+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-28116fbab5",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "データサイエンティストの私が愛用するAgent Skills 3選",
+      "url": "https://qiita.com/ALeX_EXVS/items/1b6bb7792a5220468cd2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T17:49:55+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
@@ -18,6 +32,20 @@
       "hatena_count": 2
     },
     {
+      "id": "qiita-31f7dd3dcd",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「運用・開発全てを任せる」AI 時代の競馬 AI",
+      "url": "https://qiita.com/mazrean/items/70b6197de332991eac98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T10:01:40+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-0cb6fae85e",
       "source": "sns",
       "sub_source": "Qiita",
@@ -29,6 +57,20 @@
         "Qiita"
       ],
       "date": "2026-12-15T08:25:18+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-2d9e484272",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "SnowflakeのデータをコピーせずにOracle AI Data Platform（AIDP）の外部カタログからSQLで読んでみてみた",
+      "url": "https://qiita.com/shirok/items/abc040a3c1a95492dc6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:50:17+09:00",
       "hatena_count": 0
     },
     {
@@ -57,6 +99,20 @@
         "Qiita"
       ],
       "date": "2026-12-15T07:12:52+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-0cef10e916",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:10:11+09:00",
       "hatena_count": 0
     },
     {
@@ -102,6 +158,48 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-d578872bbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "デザインと実装の分断を壊したい。1人目デザイナーがCursorとMCPでAIデザインを自動化し、次はコードと繋ぐまで",
+      "url": "https://qiita.com/k_ando/items/1f48415ae53748e5102e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:06:05+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d7544a36a1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "メダカ屋を営むPdMがAIで「好きに熱狂できる場所」を作っている話",
+      "url": "https://qiita.com/HUM1YA/items/89bf11e9474848911df0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:05:41+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a4746c3244",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "既存画面の小さなほつれは、UI/UX 改善の途中で直す",
+      "url": "https://qiita.com/t-kajimoto/items/16fd5788ee690069a736?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:05:15+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-7645f9cc75",
       "source": "sns",
       "sub_source": "Qiita",
@@ -127,6 +225,20 @@
         "Qiita"
       ],
       "date": "2026-12-15T01:38:17+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-ed544283c8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "技術記事が死んだ今、俺はお前の魂の文章が読みたい",
+      "url": "https://qiita.com/sybtxt/items/8753e0bc4f9f43088ac9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T01:18:19+09:00",
       "hatena_count": 0
     },
     {
@@ -197,6 +309,20 @@
         "Qiita"
       ],
       "date": "2026-12-14T22:04:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-cfd64671f6",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIが生成したソースコードがライセンス違反しないためにできること：スキャン編",
+      "url": "https://qiita.com/nao_sato/items/0366b97bf7463329c5b1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T21:38:42+09:00",
       "hatena_count": 0
     },
     {
@@ -6240,141 +6366,6 @@
       "hatena_count": 0
     },
     {
-      "id": "jpcert-f46c76e528",
-      "source": "jpcert",
-      "title": "Weekly Report: プリザンターに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#13",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-ce7eff5a74",
-      "source": "jpcert",
-      "title": "Weekly Report: AutoSys Workload Automationに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#14",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-6fac58fdf8",
-      "source": "jpcert",
-      "title": "Weekly Report: Google Chromeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#15",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a7303cca39",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のOracle製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#16",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a8731bdc57",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#17",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-d26283c060",
-      "source": "jpcert",
-      "title": "Weekly Report: GitLabに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#18",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-e18023de5c",
-      "source": "jpcert",
-      "title": "Weekly Report: ONLYOFFICE Docsに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#19",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-c5baacdf15",
-      "source": "jpcert",
-      "title": "Weekly Report: Apache Shiroに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#20",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-60593be44d",
-      "source": "jpcert",
-      "title": "Weekly Report: nginxにおける複数の脆弱性（CVE-2026-123007など）について",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#21",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6674,20 +6665,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-6420028784",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
-      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 09:51:25 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-76281d6b06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6784,6 +6761,20 @@
       ],
       "date": "Mon, 14 Dec 2026 06:15:12 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-a8d094c47e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
+      "score": 16,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:57:04 GMT",
+      "hatena_count": 16
     },
     {
       "id": "zenn-333c3a5b3b",
