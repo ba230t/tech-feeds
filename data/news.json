@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T02:08:43.005758+00:00",
+  "updated_at": "2026-12-15T02:39:46.360543+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,6 +6661,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-c320b1ce53",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "画像モデルのバックボーンを選ぶときに考えていること",
+      "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-50693d407e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6759,20 +6773,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a299e4a589",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustとJavaScriptで学ぶWASI 0.3のstream入門",
-      "url": "https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:40:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6820,13 +6820,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 127,
+      "score": 128,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 127
+      "hatena_count": 128
     },
     {
       "id": "zenn-9cbb025b4e",
@@ -6857,18 +6857,18 @@
       "hatena_count": 107
     },
     {
-      "id": "zenn-10eb1a62af",
+      "id": "zenn-561323a596",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
-      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 9,
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 110,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 9
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 110
     },
     {
       "id": "zenn-e88a610396",
@@ -6890,13 +6890,13 @@
       "sub_source": "Zenn",
       "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
       "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 217,
+      "score": 218,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 217
+      "hatena_count": 218
     },
     {
       "id": "zenn-b27c6130fc",
