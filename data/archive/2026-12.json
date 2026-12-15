@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 340,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n6. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (3件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. 還暦が見えてきたエンジニアの現実\n\n3. 情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n6. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (3件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. いま、あえて手でコードを書いてみる\n\n3. ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
   "source_counts": {
     "jpcert": 30,
     "sns": 298,
@@ -57,46 +57,18 @@
       "hatena_count": 129
     },
     {
-      "id": "zenn-561323a596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "還暦が見えてきたエンジニアの現実",
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 110,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 110
-    },
-    {
-      "id": "zenn-7eb9302b8f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "情報漏洩の多くは「認可」の書き忘れ？ ── Azure や AWS に任せたら防げるかを調べてみた",
-      "url": "https://zenn.dev/zundamon_it/articles/forgotten-authz-azure-aws",
-      "score": 107,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 02:19:27 GMT",
-      "hatena_count": 107
-    },
-    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 68,
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 68
+      "hatena_count": 69
     },
     {
       "id": "techracho-10e1220cbf",
@@ -229,6 +201,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-fa054d4c09",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
+      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -244,17 +230,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-9cbb025b4e",
+      "id": "zenn-0a9b925152",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Antigravityのスウォーム開発環境にLeanの形式検証を導入する",
-      "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-lean-spec-check",
+      "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
+      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 13 Dec 2026 03:33:01 GMT",
+      "date": "Sun, 13 Dec 2026 23:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -300,6 +286,20 @@
       ],
       "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 0
+    },
+    {
+      "id": "qiita-59e4d59684",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "国内外における Academic OSPO について",
+      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-05T07:06:39+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
