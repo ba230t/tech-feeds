@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 128,
+      "score": 129,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 128
+      "hatena_count": 129
     },
     {
       "id": "zenn-561323a596",
@@ -90,13 +90,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "techracho-10e1220cbf",
@@ -176,13 +176,13 @@
       "sub_source": "Zenn",
       "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
       "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:57:04 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-37573c8e66",
@@ -197,6 +197,20 @@
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
       "hatena_count": 15
+    },
+    {
+      "id": "zenn-10eb1a62af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
+      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
+      "hatena_count": 9
     },
     {
       "id": "techracho-ee4018c786",
@@ -286,20 +300,6 @@
       "severity": "medium",
       "date": "2026-12-09T00:00:00+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-5d8e306169",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
-      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 0
     }
   ],
   "security_highlights": [
