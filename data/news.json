@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:37:59.912181+00:00",
+  "updated_at": "2026-12-15T02:08:43.005758+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,6 +6661,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-50693d407e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KagglerのためのSRE入門",
+      "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 12:41:45 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-d5bdfcb189",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6764,13 +6778,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 61,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 61
+      "hatena_count": 63
     },
     {
       "id": "zenn-0a9b925152",
@@ -6855,20 +6869,6 @@
       ],
       "date": "Sat, 12 Dec 2026 22:47:49 GMT",
       "hatena_count": 9
-    },
-    {
-      "id": "zenn-561323a596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "還暦が見えてきたエンジニアの現実",
-      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
-      "score": 110,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
-      "hatena_count": 110
     },
     {
       "id": "zenn-e88a610396",
