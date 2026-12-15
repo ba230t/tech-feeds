@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-15T04:40:05.068443+00:00",
+  "updated_at": "2026-12-15T05:07:03.379619+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-373cdb7433",
+      "source": "jpcert",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 2
+    },
     {
       "id": "qiita-d7cc6657c9",
       "source": "sns",
@@ -884,21 +899,6 @@
       ],
       "date": "2026-12-11T16:00:37+09:00",
       "hatena_count": 0
-    },
-    {
-      "id": "jpcert-373cdb7433",
-      "source": "jpcert",
-      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "score": 2,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-11T13:30+09:00",
-      "hatena_count": 2
     },
     {
       "id": "qiita-62b821d8ea",
@@ -6661,20 +6661,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-501a312966",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点",
-      "url": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:04:42 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-c320b1ce53",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6687,6 +6673,20 @@
       ],
       "date": "Mon, 14 Dec 2026 15:00:07 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-50693d407e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KagglerのためのSRE入門",
+      "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 12:41:45 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-d5bdfcb189",
@@ -6759,6 +6759,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-edd181b492",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AEL（Agentic Engineering Language）を 個人開発のリポジトリに導入してみた。",
+      "url": "https://zenn.dev/makadam1a/articles/ael-typescript-monorepo-design",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:44:39 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6785,34 +6799,6 @@
       ],
       "date": "Sun, 13 Dec 2026 23:00:07 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-fa054d4c09",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
-      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-ec4c990279",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
-      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-37573c8e66",
@@ -6869,6 +6855,20 @@
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
       "hatena_count": 107
+    },
+    {
+      "id": "zenn-561323a596",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "還暦が見えてきたエンジニアの現実",
+      "url": "https://zenn.dev/moshjp/articles/42dab8d7d0a429",
+      "score": 110,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 23:00:07 GMT",
+      "hatena_count": 110
     },
     {
       "id": "zenn-e88a610396",
