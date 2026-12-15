@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T18:07:42.191645+00:00",
+  "updated_at": "2026-12-15T18:40:51.749642+00:00",
   "count": 500,
   "items": [
     {
@@ -6674,6 +6674,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-6420028784",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 09:51:25 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-76281d6b06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6685,6 +6699,20 @@
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 04:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-93419a3899",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "半年前からCrashlyticsをほぼ開かなくなった話",
+      "url": "https://zenn.dev/kauche/articles/abd42586d7eff0",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 03:55:18 GMT",
       "hatena_count": 0
     },
     {
@@ -6702,6 +6730,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-860c84022d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflakeデータ分析基盤にdbtでデータコントラクトを実装する#1",
+      "url": "https://zenn.dev/dataheroes/articles/8499a9eb0b1179",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 02:19:18 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-7b2d23b4c7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6714,62 +6756,6 @@
       ],
       "date": "Mon, 14 Dec 2026 23:05:50 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-035ccb149f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?",
-      "url": "https://zenn.dev/foxtail88/articles/what-is-new-cgo",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:07:49 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-501a312966",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity 6.6 Content Directories でアセット基盤を組んで分かった、うまくハマった点と課題に感じた点",
-      "url": "https://zenn.dev/watabe_h/articles/unity-content-directories-asset",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:04:42 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-3733215083",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "音声合成のモデルを直接制御する手法を作ってみた",
-      "url": "https://zenn.dev/mkj/articles/b706cbd972e44c",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-c320b1ce53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "画像モデルのバックボーンを選ぶときに考えていること",
-      "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-50f99ee7ab",
@@ -6800,20 +6786,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-a8d094c47e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
-      "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
-      "score": 16,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:57:04 GMT",
-      "hatena_count": 16
-    },
-    {
       "id": "zenn-333c3a5b3b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6828,18 +6800,46 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-5db97a8758",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-edb33aa898",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "zenn-0a9b925152",
