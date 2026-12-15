@@ -216,6 +216,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-edb33aa898",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-0a9b925152",
       "source": "sns",
       "sub_source": "Zenn",
@@ -286,20 +300,6 @@
       ],
       "date": "2026-12-05T07:06:39+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
-      "hatena_count": 0
     }
   ],
   "security_highlights": [
