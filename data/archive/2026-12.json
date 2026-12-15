@@ -258,20 +258,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-fa054d4c09",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
-      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-9cbb025b4e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -299,6 +285,21 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "ipa-b124d0be6a",
+      "source": "ipa",
+      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-09T00:00:00+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [

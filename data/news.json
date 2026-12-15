@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T01:10:25.057408+00:00",
+  "updated_at": "2026-12-15T01:37:59.912181+00:00",
   "count": 500,
   "items": [
     {
@@ -6675,6 +6675,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-96218a00ae",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ChatGPT 以前と以降で NLP ライブラリはどう変わったのか",
+      "url": "https://zenn.dev/taishii/articles/b04b20d61347d3",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 03:14:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a8d094c47e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6771,20 +6785,6 @@
       ],
       "date": "Sun, 13 Dec 2026 23:00:07 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-fa054d4c09",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Duetで頼んだ作業を、Web版Claude Codeに数分で実行させる",
-      "url": "https://zenn.dev/acntechjp/articles/689f7c122b0669",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 22:02:55 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-37573c8e66",
