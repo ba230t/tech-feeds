@@ -1,10 +1,10 @@
 {
   "month": "2026-12",
-  "total_articles": 340,
+  "total_articles": 341,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. 社内で毎週30分のAIキャッチアップ会を16回やって、やめた話\n\n3. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n6. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (3件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. いま、あえて手でコードを書いてみる\n\n3. ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
   "source_counts": {
     "jpcert": 30,
-    "sns": 298,
+    "sns": 299,
     "ipa": 2,
     "techracho": 10
   },
@@ -162,13 +162,13 @@
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "techracho-ee4018c786",
@@ -212,6 +212,20 @@
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 22:02:55 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-ec4c990279",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
+      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
       "hatena_count": 3
     },
     {
@@ -286,20 +300,6 @@
       ],
       "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 0
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [

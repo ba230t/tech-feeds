@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T07:38:19.939012+00:00",
+  "updated_at": "2026-12-15T08:08:20.502354+00:00",
   "count": 500,
   "items": [
     {
@@ -43,6 +43,20 @@
         "Qiita"
       ],
       "date": "2026-12-14T22:04:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-2b1e426ed4",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "寝ながらスマホで仕事をしたいEMのための「ソフトウェアファクトリー」を作ってみた！",
+      "url": "https://qiita.com/nokonoko_1203/items/8da58a7bb6420cf91ef1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T08:25:42+09:00",
       "hatena_count": 0
     },
     {
@@ -6362,20 +6376,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-e58394e086",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Xでバズっている、AIに一文ごとの執筆意図を書かせる文章生成・校正スキル「tsuzuri」を普通の文章生成と比べてみた",
-      "url": "https://qiita.com/inoyu-qiita/items/c073f8b67716610c738e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-25T18:59:17+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6661,34 +6661,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-68e74d8957",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プレゼンテーションの自己紹介に意図を持たせる",
-      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:00:09 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-035ccb149f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go1.28で実験的に導入予定のCツールチェーン不要なcgoとは?",
-      "url": "https://zenn.dev/foxtail88/articles/what-is-new-cgo",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:07:49 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-501a312966",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6801,6 +6773,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-5db97a8758",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6843,18 +6829,32 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-ec4c990279",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "あなたのおっしゃるレビューってどの手法のことかしら(令和版)",
+      "url": "https://zenn.dev/mima_ita/articles/b2f3f1ee76fe57",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 15:00:36 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-37573c8e66",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-e5c56659cf",
