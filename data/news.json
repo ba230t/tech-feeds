@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T03:07:19.844488+00:00",
+  "updated_at": "2026-12-15T03:40:40.809288+00:00",
   "count": 500,
   "items": [
     {
@@ -6661,6 +6661,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-c320b1ce53",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "画像モデルのバックボーンを選ぶときに考えていること",
+      "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-50693d407e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "KagglerのためのSRE入門",
+      "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 12:41:45 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-d5bdfcb189",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6745,32 +6773,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-a299e4a589",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RustとJavaScriptで学ぶWASI 0.3のstream入門",
-      "url": "https://zenn.dev/chikoski/articles/wasi-0-3-stream-intro",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:40:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 64,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 64
+      "hatena_count": 65
     },
     {
       "id": "zenn-0a9b925152",
@@ -6841,20 +6855,6 @@
       ],
       "date": "Sun, 13 Dec 2026 02:19:27 GMT",
       "hatena_count": 107
-    },
-    {
-      "id": "zenn-10eb1a62af",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Android CLIの隠し機能apksimで、エミュレータなしにAPKを動かしてCIでUIテストを回す",
-      "url": "https://zenn.dev/syarihu/articles/bbfb782fef0ebc",
-      "score": 9,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 12 Dec 2026 22:47:49 GMT",
-      "hatena_count": 9
     },
     {
       "id": "zenn-561323a596",
