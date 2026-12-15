@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T15:06:18.649274+00:00",
+  "updated_at": "2026-12-15T15:35:53.301551+00:00",
   "count": 500,
   "items": [
     {
@@ -6660,6 +6660,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-de7d3f33d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-76281d6b06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6686,6 +6700,20 @@
       ],
       "date": "Tue, 15 Dec 2026 03:00:09 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-7b2d23b4c7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
+      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 23:05:50 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-035ccb149f",
@@ -6716,20 +6744,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-c320b1ce53",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "画像モデルのバックボーンを選ぶときに考えていること",
-      "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-3733215083",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6744,6 +6758,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-c320b1ce53",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "画像モデルのバックボーンを選ぶときに考えていること",
+      "url": "https://zenn.dev/ca_kagglers/articles/image-backbone-selection",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-50f99ee7ab",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6756,20 +6784,6 @@
       ],
       "date": "Mon, 14 Dec 2026 14:27:22 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-50693d407e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "KagglerのためのSRE入門",
-      "url": "https://zenn.dev/pomcho555/articles/dda506eb3b45e6",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 12:41:45 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-d5bdfcb189",
@@ -6868,20 +6882,6 @@
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
       "hatena_count": 130
-    },
-    {
-      "id": "zenn-e88a610396",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
-      "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
-      "score": 178,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 06:09:51 GMT",
-      "hatena_count": 178
     },
     {
       "id": "zenn-3053186204",
