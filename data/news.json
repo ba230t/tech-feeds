@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:04:23.922267+00:00",
+  "updated_at": "2026-12-16T19:34:41.548891+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,20 +6663,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-2ad5c2c881",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
-      "url": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 10:04:24 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-e428905657",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6688,20 +6674,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 07:56:24 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c4c78f04b6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Computer Useは人間に頼むようなざっくりとした指示でPCを操作できるのか？実際に試してみた",
-      "url": "https://zenn.dev/nttdata_tech/articles/6bf7acaa11df48",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 07:53:49 GMT",
       "hatena_count": 0
     },
     {
@@ -6738,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 34,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 34
+      "hatena_count": 37
     },
     {
       "id": "zenn-75bd330b68",
@@ -6773,6 +6745,20 @@
       ],
       "date": "Tue, 15 Dec 2026 23:06:30 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-d9dfbb4bb8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:38:50 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-e2ac7a1581",
@@ -6885,6 +6871,20 @@
       ],
       "date": "Mon, 14 Dec 2026 02:52:59 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-edb33aa898",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
+      "hatena_count": 47
     },
     {
       "id": "zenn-7f041423f5",
