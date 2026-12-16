@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-16T20:04:19.497764+00:00",
+  "updated_at": "2026-12-16T20:32:56.942028+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-ced48c10c0",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "PR artifacts と Agent Mergeを試した：エージェントが作った PR を、証跡つきでレビューする",
+      "url": "https://qiita.com/shahin0809/items/9e0bf9daed8d313f064d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T00:22:27+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-28d6e9e969",
       "source": "sns",
@@ -31,6 +45,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-7829e3e66d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "C++ コンパイル時ワンタイムパスワード認証　〜#embed で遊ぶ〜",
+      "url": "https://qiita.com/Raclamusi/items/907d027e27948908ca64?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T12:17:37+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-59f3b34250",
       "source": "sns",
       "sub_source": "Qiita",
@@ -56,6 +84,20 @@
         "Qiita"
       ],
       "date": "2026-12-16T10:03:45+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-279fd6fdf4",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "生成AIへの画像プロンプトインジェクションを、Google Cloud Model Armorで止められるか試してみた",
+      "url": "https://qiita.com/y-miyake/items/9f51d2dd1eb037b28863?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T09:21:04+09:00",
       "hatena_count": 0
     },
     {
@@ -419,6 +461,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-3209a18931",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "LLM に「判断」を任せるために、LLM の手前でやるべきこと ― Cisco/Splunk で作る Autonomous Network Level 4 デモ",
+      "url": "https://qiita.com/yutsasak/items/36bfce6e4f0578911f2f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T08:55:14+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-d954936226",
       "source": "sns",
       "sub_source": "Qiita",
@@ -486,6 +542,48 @@
         "Qiita"
       ],
       "date": "2026-12-16T07:08:10+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-165e52844a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Implem.Pleasanter.Manualについて",
+      "url": "https://qiita.com/hmine-implem/items/0abc1ef961df4160a219?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T07:07:24+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a6fa8ddc64",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI駆動開発は、経験の浅いエンジニアにとって「優しい敵」となりえる。",
+      "url": "https://qiita.com/DXO-Miyoshi/items/829a7c52addf606974f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T07:05:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6dc8896def",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "OpenClaw×Meraki MCP×Spotifyで未知端末の接続を音楽で通知してみた",
+      "url": "https://qiita.com/mtateish/items/8d365b6a8e30ed4406d6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T07:04:11+09:00",
       "hatena_count": 0
     },
     {
@@ -6277,104 +6375,6 @@
         "Qiita"
       ],
       "date": "2026-11-28T09:00:18+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e6059931e2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Microsoft Copilot Chat の「フェアユース」 公正使用の制限について",
-      "url": "https://qiita.com/makinono/items/2a224ce24f6674bc27f1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T08:06:16+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-370713e5d2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【GitHub日報】初登場ゼロが8日連続、spec-kitが再ランクイン — 2026-11-28",
-      "url": "https://qiita.com/Git_Dayori/items/fbd342d5ad92c7552e29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T07:32:35+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-50026070c5",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "2027 Japan All AWS Credentials Engineersを目指してMicrocredentials「AWS アプリケーションネットワークの実証」を受けてみた",
-      "url": "https://qiita.com/haniwa_qiita/items/9d14fe2e42195cb038ea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-27T23:54:53+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-f0f55f4b44",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "WebAssemblyに最適な言語は？Rust?C++?アセンブリ?機械語?.wasm生成?",
-      "url": "https://qiita.com/yangon/items/054180b01a7caf4fc735?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-27T22:53:58+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-fd87aa72ee",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【初心者向け】CrowdStrikeについてわかりやすく解説する",
-      "url": "https://qiita.com/R_Takei/items/17125ea74ff7688649d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-27T21:36:32+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-24f40ef2a7",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Rails初学者向け】Ransackの日付範囲検索で、終了日当日のデータまで取得する仕組みを調べてみた",
-      "url": "https://qiita.com/Iriei/items/1c08ef5a4ba0857d0e9a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-27T21:36:30+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-400a8589c9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【JISSEN】ドメイン記述ミニ言語",
-      "url": "https://qiita.com/J-T_ky2g/items/206b9a8d29982ff089c0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-27T20:51:04+09:00",
       "hatena_count": 0
     },
     {
