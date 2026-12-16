@@ -106,13 +106,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 22,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 22
+      "hatena_count": 26
     },
     {
       "id": "zenn-37573c8e66",
@@ -202,20 +202,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-333c3a5b3b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHubの設定画面をポチポチする生活から卒業する",
-      "url": "https://zenn.dev/tmknom/articles/repository-configurator",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:52:59 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -300,6 +286,20 @@
       ],
       "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 0
+    },
+    {
+      "id": "qiita-0c7904cfdf",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot Chat にもスキルが来たので エージェントとスキルの使い分けを整理してみる",
+      "url": "https://qiita.com/Takashi_Masumori/items/fe06fe3d29959baf4480?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-03T12:33:27+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
