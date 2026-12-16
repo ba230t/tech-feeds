@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T01:05:01.004538+00:00",
+  "updated_at": "2026-12-16T01:34:03.366037+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,6 +6677,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-6420028784",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+      "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 09:51:25 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-7cf0db5bd7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントの品質評価 ～ここがむずかしいよAIエージェント～",
+      "url": "https://zenn.dev/simplex/articles/f420835fd98a65",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 06:20:08 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-76281d6b06",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6730,34 +6758,6 @@
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 02:19:18 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-7b2d23b4c7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
-      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 23:05:50 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-50f99ee7ab",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
-      "url": "https://zenn.dev/kobao/articles/f94bc10f92f0ef",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 14:27:22 GMT",
       "hatena_count": 0
     },
     {
@@ -6822,13 +6822,27 @@
       "sub_source": "Zenn",
       "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
       "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 18,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 18
+      "hatena_count": 21
+    },
+    {
+      "id": "zenn-9001c2a6a1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "PRのマージに伴う開発者の負担を軽減するためにGitHubのmerge queueを導入した話",
+      "url": "https://zenn.dev/wn_engineering/articles/005c13e1ed176d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 01:00:06 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-7f041423f5",
@@ -6843,20 +6857,6 @@
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
       "hatena_count": 75
-    },
-    {
-      "id": "zenn-0a9b925152",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Playwright で操作マニュアルを自動生成する (1/3) — 設計編：マニュアル修正の手間を 3 つに分けて仕組みで軽減する",
-      "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-1",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 23:00:07 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-37573c8e66",
