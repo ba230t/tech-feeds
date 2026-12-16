@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T22:33:03.048111+00:00",
+  "updated_at": "2026-12-16T23:04:24.661821+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,34 +6663,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-8c50692e8b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
-      "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 19:38:54 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-ca31d6e27a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
-      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 13:58:16 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-e428905657",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6702,6 +6674,20 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 07:56:24 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-89d022ccb8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+      "url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 07:31:41 GMT",
       "hatena_count": 0
     },
     {
@@ -6724,13 +6710,27 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 53,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 53
+      "hatena_count": 54
+    },
+    {
+      "id": "zenn-88a0d9b22f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "一人で1,000PRの大型リリースでも、スピードと質を両立させる開発プロセス",
+      "url": "https://zenn.dev/kauche/articles/kauche-launch-speed-and-quality",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 03:00:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-75bd330b68",
@@ -6759,6 +6759,20 @@
       ],
       "date": "Tue, 15 Dec 2026 23:06:30 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-d9dfbb4bb8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:38:50 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-e2ac7a1581",
@@ -6871,20 +6885,6 @@
       ],
       "date": "Mon, 14 Dec 2026 02:52:59 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-edb33aa898",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 47,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 47
     },
     {
       "id": "zenn-7f041423f5",
