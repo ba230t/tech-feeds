@@ -1,17 +1,17 @@
 {
   "month": "2026-12",
-  "total_articles": 365,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n6. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n**技術トレンド (3件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. いま、あえて手でコードを書いてみる\n\n3. ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
+  "total_articles": 389,
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n**技術トレンド (4件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. いま、あえて手でコードを書いてみる\n\n3. エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた\n\n4. ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
   "source_counts": {
+    "jpcert": 54,
     "sns": 323,
-    "jpcert": 30,
     "ipa": 2,
     "techracho": 10
   },
   "severity_counts": {
+    "info": 50,
     "high": 8,
-    "medium": 2,
-    "info": 26
+    "medium": 2
   },
   "top_articles": [
     {
@@ -129,6 +129,20 @@
       "hatena_count": 25
     },
     {
+      "id": "zenn-edb33aa898",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
+      "score": 18,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
+      "hatena_count": 18
+    },
+    {
       "id": "zenn-a8d094c47e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -155,20 +169,6 @@
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
       "hatena_count": 17
-    },
-    {
-      "id": "zenn-edb33aa898",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 11
     },
     {
       "id": "techracho-ee4018c786",
@@ -273,6 +273,20 @@
       "hatena_count": 2
     },
     {
+      "id": "qiita-0cef10e916",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:10:11+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "ipa-b124d0be6a",
       "source": "ipa",
       "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
@@ -286,20 +300,6 @@
       "severity": "medium",
       "date": "2026-12-09T00:00:00+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-5d8e306169",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "自治体システム標準化と文字 ― 行政事務標準文字を PythonとJava で確かめてみた",
-      "url": "https://qiita.com/mogu64000/items/334f2514caaf829d1ec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 0
     }
   ],
   "security_highlights": [

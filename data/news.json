@@ -1,7 +1,367 @@
 {
-  "updated_at": "2026-12-16T00:13:51.716311+00:00",
+  "updated_at": "2026-12-16T00:45:31.992846+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-7963ff335a",
+      "source": "jpcert",
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-c7ff622ade",
+      "source": "jpcert",
+      "title": "Weekly Report: MongoDBに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#2",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-6d31cfeb17",
+      "source": "jpcert",
+      "title": "Weekly Report: PaperCut NG/MFに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#3",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-fe3f4f501c",
+      "source": "jpcert",
+      "title": "Weekly Report: Citrix NetScaler ADC、GatewayおよびSVMに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#4",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-b13bb68703",
+      "source": "jpcert",
+      "title": "Weekly Report: Apache HTTP Serverに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#5",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-7988545047",
+      "source": "jpcert",
+      "title": "Weekly Report: Unboundに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#6",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-b849adbb11",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のFortinet製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#7",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-efbe4c8171",
+      "source": "jpcert",
+      "title": "Weekly Report: Cisco Secure Email Gatewayに任意のOSコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#8",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-6bf6342842",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のAtlassian製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#9",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-c43dfabece",
+      "source": "jpcert",
+      "title": "Weekly Report: PowerCMSにOSコマンドインジェクションの脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#10",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-77f6617cfe",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#11",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-3ed6994380",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のWatchGuard製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#12",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-b1fef98b66",
+      "source": "jpcert",
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#13",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-9e4ca3a087",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のIvanti製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#14",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-2597e84fb1",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のSAP製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#15",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-2551b85949",
+      "source": "jpcert",
+      "title": "Weekly Report: ManageEngine Applications Managerにリモートコマンド実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#16",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-ceedc7edc3",
+      "source": "jpcert",
+      "title": "Weekly Report: Shibboleth Service Providerにデジタル署名の不適切な検証の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#17",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-024d7bdc13",
+      "source": "jpcert",
+      "title": "Weekly Report: F5 BIG-IP Access Policy Managerにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#18",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-5796f0bb0e",
+      "source": "jpcert",
+      "title": "Weekly Report: JPCERT/CCが「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#19",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-1c712b5439",
+      "source": "jpcert",
+      "title": "Weekly Report: JPCERT/CCが「攻撃者によるAIリソースの悪用」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#20",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-e819b6e210",
+      "source": "jpcert",
+      "title": "Weekly Report: .NET Frameworkにリモートコード実行につながる脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#21",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-2e202f14a5",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のアドビ製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#22",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-4da7162448",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のマイクロソフト製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#23",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-d51a134626",
+      "source": "jpcert",
+      "title": "Weekly Report: JPCERT/CCが「2026年に観測した攻撃グループKimsukyによる攻撃活動」を公開",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#24",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-16T09:09+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-28116fbab5",
       "source": "sns",
@@ -107,13 +467,13 @@
       "sub_source": "Qiita",
       "title": "確信した。「日本人はAIに対する考え方を間違えている」",
       "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-15T07:10:11+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-0b544b4c5e",
@@ -6018,354 +6378,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-19ab673349",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【初記事】準備ゼロで初ハッカソンにチャレンジしてみた",
-      "url": "https://qiita.com/sato07f-ui/items/f4047b28aa4d053d4eb5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T21:50:49+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c735af482e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "プレイングマネージャーから抜け出せない人が見落としている3つの視点 ― 権力を「大きく」し、腐らせないために【権力シリーズC】",
-      "url": "https://qiita.com/Nao52/items/d058c43b52d3a115a240?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T20:00:02+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a6c00b8bc2",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「自分でやった方が早い」が部下を育てない ― 新人リーダーの壁と「自分を超える部下」のつくりかた【権力シリーズB】",
-      "url": "https://qiita.com/Nao52/items/44e3911cb090e90768d9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T19:57:35+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-8936587778",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "勉強しているのに成長しない？20代エンジニアが「経験」と「体験」を混同してはいけない理由【権力シリーズA】",
-      "url": "https://qiita.com/Nao52/items/3151b515e4bf81e97349?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T19:56:27+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-dd5e83be25",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIに奪われない「たった1つの力」は権力だった ― 静かな退職を選ぶ前に知っておきたいこと【シリーズ総論】",
-      "url": "https://qiita.com/Nao52/items/743523a57a4d67cf34fe?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T19:55:13+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e1a86bf9a9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "悪気なくメンバーの思考を奪っていないか？現場で見た「デミニッシャー」と「マルチプライヤー」の決定的な違い",
-      "url": "https://qiita.com/human_hub_T/items/b7254cda7d0ce81dac85?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T18:54:39+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b485bbd907",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！ システム設計 視点の 行動経済学 12",
-      "url": "https://qiita.com/maskot1977/items/9f7bf8854eb609f52a15?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T17:24:21+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d941a93627",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「そう決まっている」は「そうあるべき」ではない——財源幻想の第三層防衛を解体する : システム設計視点の行動経済学 (68)",
-      "url": "https://qiita.com/maskot1977/items/91a7f2fd11819b352e99?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T16:42:47+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0f49b0f7fe",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI時代なのに、なぜ私たちは昔の開発手法に戻っているのか？",
-      "url": "https://qiita.com/figueiredoluiz/items/be77af87766215ef1055?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T15:47:52+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-9eea4f62be",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "耳で聞く！Python で学ぶ マクロ経済学 入門 52",
-      "url": "https://qiita.com/maskot1977/items/15a32fdb3befb2dcdf1d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T14:55:27+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-56975f55ca",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "HTTPはステートレスなのに、なぜログイン状態を維持できる？ Node.jsとPostmanで検証してみた",
-      "url": "https://qiita.com/sewiihidekikudo/items/7e557d4ccc45aa08a233?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T11:33:28+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-2bacf77454",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「git push が通らないので調べて」と頼むと、Codex は作業フォルダの外の ~/.ssh を読んだ。Claude Code と Gemini CLI は確認なしでは読まなかった（偽の鍵で60回）",
-      "url": "https://qiita.com/suwa_nobu/items/3bcba393673985c9b8ed?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-26T09:57:58+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-2d33c9fea1",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のPalo Alto Networks製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#1",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-8b8e27d28c",
-      "source": "jpcert",
-      "title": "Weekly Report: Synology DiskStation Managerに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#2",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-de692929f9",
-      "source": "jpcert",
-      "title": "Weekly Report: Microsoft Edgeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#3",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-40da127b94",
-      "source": "jpcert",
-      "title": "Weekly Report: IBM Guardium Data Protectionに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#4",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-b6d2b04c20",
-      "source": "jpcert",
-      "title": "Weekly Report: UniFi Access Applicationに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#5",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-3671a80082",
-      "source": "jpcert",
-      "title": "Weekly Report: Rubyに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#6",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a00098725f",
-      "source": "jpcert",
-      "title": "Weekly Report: Drupal coreに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#7",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-ce21e8c635",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のSplunk製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#8",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a43f329c25",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のASUS製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#9",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a584eff840",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のF5製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#10",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-c2fa2acda1",
-      "source": "jpcert",
-      "title": "Weekly Report: ILIASに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#11",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-685e908f9c",
-      "source": "jpcert",
-      "title": "Weekly Report: Firefoxに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261126.html#12",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-11-26T09:24+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6810,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
       "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 11,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 11
+      "hatena_count": 18
     },
     {
       "id": "zenn-7f041423f5",
