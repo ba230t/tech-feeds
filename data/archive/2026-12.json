@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "リグレッションテストほぼ自動化したやで (^_^)v",
       "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 130,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 130
+      "hatena_count": 131
     },
     {
       "id": "zenn-7f041423f5",
@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 74,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 74
+      "hatena_count": 75
     },
     {
       "id": "techracho-10e1220cbf",
@@ -162,13 +162,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
       "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 7,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 7
+      "hatena_count": 11
     },
     {
       "id": "techracho-ee4018c786",
@@ -244,6 +244,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-5db97a8758",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
+      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -286,20 +300,6 @@
       ],
       "date": "2026-12-06T07:04:36+09:00",
       "hatena_count": 0
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
