@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T23:04:24.661821+00:00",
+  "updated_at": "2026-12-16T23:32:42.860849+00:00",
   "count": 500,
   "items": [
     {
@@ -6710,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 54,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 54
+      "hatena_count": 55
     },
     {
       "id": "zenn-88a0d9b22f",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
       "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-de7d3f33d8",
