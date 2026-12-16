@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T04:32:55.218235+00:00",
+  "updated_at": "2026-12-16T05:04:41.819570+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,13 @@
       "sub_source": "Zenn",
       "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
       "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-de7d3f33d8",
@@ -6724,13 +6724,13 @@
       "sub_source": "Zenn",
       "title": "AIエージェントの品質評価 ～ここがむずかしいよAIエージェント～",
       "url": "https://zenn.dev/simplex/articles/f420835fd98a65",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 06:20:08 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-76281d6b06",
@@ -6850,13 +6850,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
       "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 30,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 30
+      "hatena_count": 41
     },
     {
       "id": "zenn-7f041423f5",
@@ -6878,13 +6878,13 @@
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-e5c56659cf",
