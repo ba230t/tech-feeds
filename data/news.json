@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:37:38.231112+00:00",
+  "updated_at": "2026-12-16T07:05:19.621728+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,6 +6677,48 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-d9dfbb4bb8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "決済画面のリニューアルで、コミットの95.3%がAIとの共著になった話",
+      "url": "https://zenn.dev/ryh_nkmr/articles/3b86c0bc90c06a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:38:50 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-e2ac7a1581",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:00:08 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-f36e4a285e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Android端末上のLinux(AVF)とClaude Codeで、PWAを作ってAPKまでビルドした話",
+      "url": "https://zenn.dev/reality_tech/articles/615bf45b19724e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-7a601bfde4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6703,6 +6745,20 @@
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-26dfc0760c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-de7d3f33d8",
@@ -6775,34 +6831,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-76281d6b06",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
-      "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 04:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-93419a3899",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "半年前からCrashlyticsをほぼ開かなくなった話",
-      "url": "https://zenn.dev/kauche/articles/abd42586d7eff0",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:55:18 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-68e74d8957",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6814,20 +6842,6 @@
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 03:00:09 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-50f99ee7ab",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
-      "url": "https://zenn.dev/kobao/articles/f94bc10f92f0ef",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 14:27:22 GMT",
       "hatena_count": 0
     },
     {
@@ -6845,32 +6859,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-333c3a5b3b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHubの設定画面をポチポチする生活から卒業する",
-      "url": "https://zenn.dev/tmknom/articles/repository-configurator",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:52:59 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-edb33aa898",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
       "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
     },
     {
       "id": "zenn-7f041423f5",
