@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 389,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (7件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 駆け出しエンジニアがAI承認マシーンにならないために\n\n6. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n7. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (2件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. 地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 人類とAIにuseEffectは早すぎたのでLintで禁止した\n\n5. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 54,
     "sns": 323,
@@ -115,20 +115,6 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-400d50d596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
-      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 27,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 27
-    },
-    {
       "id": "zenn-37573c8e66",
       "source": "sns",
       "sub_source": "Zenn",
@@ -188,17 +174,31 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-5db97a8758",
+      "id": "zenn-e2ac7a1581",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
-      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
+      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
+      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
+      "date": "Tue, 15 Dec 2026 15:00:08 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-26dfc0760c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
       "hatena_count": 2
     },
     {
