@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:05:28.777973+00:00",
+  "updated_at": "2026-12-16T09:33:03.711365+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,6 +6663,62 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-2ec1733e77",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-30af845763",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "E2EをAIに丸投げする前の整備",
+      "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 03:00:06 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-75bd330b68",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-cfd489b487",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Enveda CASMI 2026 参加記録",
+      "url": "https://zenn.dev/dalab/articles/5bde541ee04715",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 23:22:14 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-fd330d1078",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6705,18 +6761,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-f36e4a285e",
+      "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Android端末上のLinux(AVF)とClaude Codeで、PWAを作ってAPKまでビルドした話",
-      "url": "https://zenn.dev/reality_tech/articles/615bf45b19724e",
-      "score": 0,
+      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
+      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 15 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
+      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-7a601bfde4",
@@ -6731,20 +6787,6 @@
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-bb9beee5f7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
-      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-26dfc0760c",
@@ -6801,34 +6843,6 @@
       ],
       "date": "Tue, 15 Dec 2026 06:35:50 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-4406a5fd7d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Snowflake Semantic Viewで識別子をどう守る？Projection Policyとハッシュ化を比較してみた",
-      "url": "https://zenn.dev/nttdata_tech/articles/39d038be4de685",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 06:21:26 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-7cf0db5bd7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェントの品質評価 ～ここがむずかしいよAIエージェント～",
-      "url": "https://zenn.dev/simplex/articles/f420835fd98a65",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 06:20:08 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-68e74d8957",
@@ -6927,20 +6941,6 @@
       ],
       "date": "Fri, 11 Dec 2026 02:41:16 GMT",
       "hatena_count": 218
-    },
-    {
-      "id": "zenn-b27c6130fc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-      "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 07:27:28 GMT",
-      "hatena_count": 40
     },
     {
       "id": "techracho-60ccf7d64a",
