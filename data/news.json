@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T05:33:28.414762+00:00",
+  "updated_at": "2026-12-16T06:07:36.333200+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,6 +6663,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-fd330d1078",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
+      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 23:06:30 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-7a601bfde4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Unity 7 の ECS for All とその裏側",
+      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6719,6 +6747,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-4406a5fd7d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflake Semantic Viewで識別子をどう守る？Projection Policyとハッシュ化を比較してみた",
+      "url": "https://zenn.dev/nttdata_tech/articles/39d038be4de685",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 06:21:26 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-7cf0db5bd7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6761,20 +6803,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a029ade497",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Rustで電卓を作った",
-      "url": "https://zenn.dev/matcha_445/articles/b3fef2bbde1086",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:14:26 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-68e74d8957",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6789,18 +6817,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-5c3948db95",
+      "id": "zenn-50f99ee7ab",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "人のコードレビューを必須にしない運用を 2 か月試してみた",
-      "url": "https://zenn.dev/aishift/articles/9e56800d48ccc4",
-      "score": 1,
+      "title": "Claude Codeに作らせた300のbot、運用したら一週間で一千万負けた話",
+      "url": "https://zenn.dev/kobao/articles/f94bc10f92f0ef",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 15 Dec 2026 03:00:07 GMT",
-      "hatena_count": 1
+      "date": "Mon, 14 Dec 2026 14:27:22 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d5bdfcb189",
@@ -6829,20 +6857,6 @@
       ],
       "date": "Mon, 14 Dec 2026 02:52:59 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-5db97a8758",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "60超の事業・約6,500テーブルを支えるDMMのデータ基盤、OKFとモノレポでメタデータ管理を始めました",
-      "url": "https://zenn.dev/dmmdata/articles/dmm-metadata-management",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:42:05 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-edb33aa898",
@@ -6927,20 +6941,6 @@
       ],
       "date": "Thu, 10 Dec 2026 07:27:28 GMT",
       "hatena_count": 40
-    },
-    {
-      "id": "zenn-400d50d596",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "駆け出しエンジニアがAI承認マシーンにならないために",
-      "url": "https://zenn.dev/counterworks/articles/5859b9b190a47f",
-      "score": 27,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 10 Dec 2026 02:00:07 GMT",
-      "hatena_count": 27
     },
     {
       "id": "techracho-60ccf7d64a",
