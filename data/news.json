@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:07:39.146600+00:00",
+  "updated_at": "2026-12-17T06:38:26.785507+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,34 +6663,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-cd025ba34c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにAWSを触らせるなら、先に権限と課金を設計しろ。無料アカウントではGPUが立たなかった実践記録",
-      "url": "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 04:21:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-9ec5b53218",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-2c36eed8cb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6761,20 +6733,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-527386c3df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
-      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-c6786c24ac",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6800,6 +6758,20 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 07:31:41 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-2ec1733e77",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
       "hatena_count": 0
     },
     {
@@ -6831,6 +6803,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-75bd330b68",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-fd330d1078",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6857,6 +6843,20 @@
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-26dfc0760c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "score": 26,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
+      "hatena_count": 26
     },
     {
       "id": "zenn-de7d3f33d8",
