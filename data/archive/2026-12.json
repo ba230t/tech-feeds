@@ -11,8 +11,7 @@
   "severity_counts": {
     "high": 9,
     "medium": 3,
-    "info": 50,
-    "critical": 1
+    "info": 50
   },
   "top_articles": [
     {
@@ -174,6 +173,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-de7d3f33d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -217,20 +230,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-75bd330b68",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -242,20 +241,6 @@
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-de7d3f33d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
-      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
       "hatena_count": 2
     },
     {
@@ -301,24 +286,24 @@
       ],
       "date": "2026-12-15T07:10:11+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "ipa-b124d0be6a",
+      "source": "ipa",
+      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-09T00:00:00+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-0da27b37ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
-      "severity": "critical",
-      "hatena_count": 0
-    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
