@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:33:01.840858+00:00",
+  "updated_at": "2026-12-17T18:04:52.386406+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,6 +6663,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-5b4bac660e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-68747e1762",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6696,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-0da27b37ad",
@@ -6773,20 +6787,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 23:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c5096d74f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
-      "url": "https://zenn.dev/kohets/articles/cf3a0b66670055",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 22:00:05 GMT",
       "hatena_count": 0
     },
     {
