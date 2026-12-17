@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:04:19.318889+00:00",
+  "updated_at": "2026-12-17T22:32:50.706498+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,18 +6663,60 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-e7d91dc848",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-73c526362d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-1e5e412d5f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-5b4bac660e",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-68747e1762",
@@ -6696,13 +6738,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6719,21 +6761,6 @@
       "hatena_count": 11
     },
     {
-      "id": "zenn-0da27b37ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
-      "severity": "critical",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-37f16b7eb9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6745,20 +6772,6 @@
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:54:45 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-17f762312e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自分の認知特性にあったアウトプットを探求する",
-      "url": "https://zenn.dev/moshjp/articles/b6963d76f3b190",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:48:48 GMT",
       "hatena_count": 1
     },
     {
@@ -6829,20 +6842,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 15:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-2ec1733e77",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
-      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
       "hatena_count": 0
     },
     {

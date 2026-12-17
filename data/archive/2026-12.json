@@ -11,8 +11,7 @@
   "severity_counts": {
     "high": 9,
     "medium": 3,
-    "info": 50,
-    "critical": 1
+    "info": 50
   },
   "top_articles": [
     {
@@ -121,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "techracho-ee4018c786",
@@ -231,6 +230,34 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-1e5e412d5f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-5b4bac660e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-68747e1762",
       "source": "sns",
       "sub_source": "Zenn",
@@ -273,53 +300,9 @@
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "ipa-a7c1745772",
-      "source": "ipa",
-      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-17T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-0cef10e916",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:10:11+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-0da27b37ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
-      "severity": "critical",
-      "hatena_count": 0
-    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
