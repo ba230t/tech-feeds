@@ -62,13 +62,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 64,
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 64
+      "hatena_count": 69
     },
     {
       "id": "zenn-edb33aa898",
@@ -134,13 +134,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
       "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 8,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 8
+      "hatena_count": 12
     },
     {
       "id": "techracho-ee4018c786",
@@ -199,6 +199,34 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-75bd330b68",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-de7d3f33d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
       "hatena_count": 2
     },
     {
@@ -271,34 +299,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T07:04:36+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-59e4d59684",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "国内外における Academic OSPO について",
-      "url": "https://qiita.com/shojikajita/items/2ba455d347736c5e71fb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-05T07:06:39+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-2df33e7284",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "そろそろ Active Directory は終わりにしようか",
-      "url": "https://qiita.com/murasamelabo/items/df5879377310054004a7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T17:35:58+09:00",
       "hatena_count": 0
     }
   ],

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:04:50.867871+00:00",
+  "updated_at": "2026-12-17T01:33:55.342670+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,17 +6663,31 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-8c50692e8b",
+      "id": "zenn-0bb4d6646b",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
-      "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+      "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
+      "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 19:38:54 GMT",
+      "date": "Wed, 16 Dec 2026 23:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-21e6116eec",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Orcaでworktreeを作るだけで、Claude・Codex・Geminiのオーケストレーションを始められるようにした",
+      "url": "https://zenn.dev/naokimat/articles/31d156a8b7f3fe",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 21:35:07 GMT",
       "hatena_count": 0
     },
     {
@@ -6724,13 +6738,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 64,
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 64
+      "hatena_count": 69
     },
     {
       "id": "zenn-75bd330b68",
@@ -6738,13 +6752,13 @@
       "sub_source": "Zenn",
       "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
       "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 01:19:45 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fd330d1078",
@@ -6789,32 +6803,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-7a601bfde4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity 7 の ECS for All とその裏側",
-      "url": "https://zenn.dev/ruccho/articles/unity-7-ecs-status",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-26dfc0760c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
       "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 8,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 8
+      "hatena_count": 12
     },
     {
       "id": "zenn-de7d3f33d8",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
       "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 10:41:22 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-a029ade497",
