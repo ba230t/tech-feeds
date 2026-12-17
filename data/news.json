@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T23:04:08.061088+00:00",
+  "updated_at": "2026-12-17T23:33:00.284383+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,20 +6677,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-73c526362d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-1e5e412d5f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6710,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-68747e1762",
@@ -6738,13 +6724,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 12,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 12
+      "hatena_count": 19
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6752,13 +6738,28 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
+    },
+    {
+      "id": "zenn-0da27b37ad",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
+      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
+      "severity": "critical",
+      "hatena_count": 0
     },
     {
       "id": "zenn-37f16b7eb9",
@@ -6772,6 +6773,20 @@
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:54:45 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-17f762312e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自分の認知特性にあったアウトプットを探求する",
+      "url": "https://zenn.dev/moshjp/articles/b6963d76f3b190",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:48:48 GMT",
       "hatena_count": 1
     },
     {
@@ -6857,20 +6872,6 @@
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-6e38236435",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
-      "url": "https://zenn.dev/counterworks/articles/boundboundbound",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 02:00:05 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-bb9beee5f7",
