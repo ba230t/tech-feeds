@@ -11,8 +11,7 @@
   "severity_counts": {
     "high": 9,
     "medium": 3,
-    "info": 50,
-    "critical": 1
+    "info": 50
   },
   "top_articles": [
     {
@@ -160,6 +159,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-527386c3df",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
+      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-6e38236435",
       "source": "sns",
       "sub_source": "Zenn",
@@ -214,34 +227,6 @@
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:46:12 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-527386c3df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
-      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-75bd330b68",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
       "hatena_count": 2
     },
     {
@@ -302,24 +287,23 @@
       "severity": "medium",
       "date": "2026-12-17T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-0cef10e916",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:10:11+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-0da27b37ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
-      "severity": "critical",
-      "hatena_count": 0
-    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
