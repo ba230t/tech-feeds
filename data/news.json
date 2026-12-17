@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T01:33:55.342670+00:00",
+  "updated_at": "2026-12-17T02:06:21.673908+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,6 +6677,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-c5096d74f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
+      "url": "https://zenn.dev/kohets/articles/cf3a0b66670055",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 22:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-21e6116eec",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6688,6 +6702,20 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 21:35:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-530c24eb02",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今年計算機に使った費用が100万円くらいになってしまった話",
+      "url": "https://zenn.dev/fufufukakaka/articles/1a58f70c776555",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 20:22:47 GMT",
       "hatena_count": 0
     },
     {
@@ -6705,17 +6733,31 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-e428905657",
+      "id": "zenn-2ad5c2c881",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Two-TowerモデルとElasticsearchで実現する検索結果のパーソナライズ",
-      "url": "https://zenn.dev/dmmdata/articles/d5992a0ac55087",
+      "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
+      "url": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 10:04:24 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-89d022ccb8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "C# の object に不正な参照を格納したときの .NET GC の挙動",
+      "url": "https://zenn.dev/aakei/articles/dotnet-invalid-object-reference",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 07:56:24 GMT",
+      "date": "Wed, 16 Dec 2026 07:31:41 GMT",
       "hatena_count": 0
     },
     {
@@ -6738,13 +6780,27 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 69,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 69
+      "hatena_count": 71
+    },
+    {
+      "id": "zenn-6e38236435",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
+      "url": "https://zenn.dev/counterworks/articles/boundboundbound",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 02:00:05 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-75bd330b68",
@@ -6775,20 +6831,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e2ac7a1581",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIで仕事は速くなったのに、なぜ私たちは疲れるのか",
-      "url": "https://zenn.dev/mkj/articles/f7dd45ec09a336",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:00:08 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6801,20 +6843,6 @@
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-26dfc0760c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
-      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 12,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 12
     },
     {
       "id": "zenn-de7d3f33d8",
@@ -6859,46 +6887,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-333c3a5b3b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHubの設定画面をポチポチする生活から卒業する",
-      "url": "https://zenn.dev/tmknom/articles/repository-configurator",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:52:59 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-edb33aa898",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアに信頼されるPdMになるために、私はシステム構成図を書いた",
-      "url": "https://zenn.dev/softbank/articles/1ad6f9bea41ecc",
-      "score": 48,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 02:16:39 GMT",
-      "hatena_count": 48
-    },
-    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 77,
+      "score": 78,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 77
+      "hatena_count": 78
     },
     {
       "id": "zenn-37573c8e66",
