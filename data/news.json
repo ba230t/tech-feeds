@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:03:57.624329+00:00",
+  "updated_at": "2026-12-17T19:33:17.232317+00:00",
   "count": 500,
   "items": [
     {
@@ -6710,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 5,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 5
+      "hatena_count": 7
     },
     {
       "id": "zenn-0da27b37ad",
@@ -6832,20 +6832,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-2ec1733e77",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
-      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-30af845763",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6872,6 +6858,20 @@
       ],
       "date": "Wed, 16 Dec 2026 02:00:05 GMT",
       "hatena_count": 3
+    },
+    {
+      "id": "zenn-75bd330b68",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-bb9beee5f7",
