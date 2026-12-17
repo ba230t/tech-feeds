@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T06:38:26.785507+00:00",
+  "updated_at": "2026-12-17T07:04:57.655746+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,20 +6663,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-2c36eed8cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今年使ったGo周りの技術スタック",
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-0bb4d6646b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6733,17 +6719,31 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-c6786c24ac",
+      "id": "zenn-ca31d6e27a",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "【2026年振り返り】AIにコードを書かせていたら、開発の業務フローを設計するようになっていた話",
-      "url": "https://zenn.dev/kroyeeg/articles/c34abdc96a7433",
+      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
+      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 13:58:16 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-2ad5c2c881",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
+      "url": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 15:00:05 GMT",
+      "date": "Wed, 16 Dec 2026 10:04:24 GMT",
       "hatena_count": 1
     },
     {
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "E2EをAIに丸投げする前の整備",
       "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
-      "score": 74,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
-      "hatena_count": 74
+      "hatena_count": 75
     },
     {
       "id": "zenn-6e38236435",
@@ -6843,20 +6843,6 @@
       ],
       "date": "Tue, 15 Dec 2026 15:00:06 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-26dfc0760c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
-      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 26,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 26
     },
     {
       "id": "zenn-de7d3f33d8",
@@ -6941,6 +6927,20 @@
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
       "hatena_count": 131
+    },
+    {
+      "id": "zenn-3053186204",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
+      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
+      "score": 218,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 11 Dec 2026 02:41:16 GMT",
+      "hatena_count": 218
     },
     {
       "id": "techracho-60ccf7d64a",
