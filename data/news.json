@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:32:52.630610+00:00",
+  "updated_at": "2026-12-17T09:05:09.362716+00:00",
   "count": 500,
   "items": [
     {
@@ -169,6 +169,21 @@
         "Qiita"
       ],
       "date": "2026-12-17T00:22:27+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "ipa-a7c1745772",
+      "source": "ipa",
+      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+      "score": 0,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-17T00:00:00+09:00",
       "hatena_count": 0
     },
     {
@@ -6648,61 +6663,18 @@
       "hatena_count": 1
     },
     {
-      "id": "ipa-8c22c4c822",
-      "source": "ipa",
-      "title": "Oracle Java の脆弱性対策について(2026年7月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/0722-jre.html",
-      "score": 2,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-07-22T00:00:00+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-c0ac4307fb",
+      "id": "zenn-cd025ba34c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Unitree G1を歩行モードから脱力なしで強化学習の方策へ切り替える: SwitchToUserCtrlと非常停止の落とし穴",
-      "url": "https://zenn.dev/algo_dynamics/articles/g1-switch-to-user-ctrl",
+      "title": "AIにAWSを触らせるなら、先に権限と課金を設計しろ。無料アカウントではGPUが立たなかった実践記録",
+      "url": "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 07:27:17 GMT",
+      "date": "Thu, 17 Dec 2026 04:21:06 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-68747e1762",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
-      "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:46:12 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-3ebb3b9510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6717,20 +6689,6 @@
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-37f16b7eb9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub の新機能 PR artifacts を色々試してみた",
-      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-2c36eed8cb",
@@ -6758,6 +6716,20 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 23:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c5096d74f0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
+      "url": "https://zenn.dev/kohets/articles/cf3a0b66670055",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 22:00:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6789,18 +6761,32 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca1b9dfe56",
+      "id": "zenn-527386c3df",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "会議の終了5分前に光るランプをRaspberry Piで作った",
-      "url": "https://zenn.dev/safie_inc/articles/ddf42729b63629",
-      "score": 0,
+      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
+      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 15:00:06 GMT",
-      "hatena_count": 0
+      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-c6786c24ac",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【2026年振り返り】AIにコードを書かせていたら、開発の業務フローを設計するようになっていた話",
+      "url": "https://zenn.dev/kroyeeg/articles/c34abdc96a7433",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 15:00:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-89d022ccb8",
@@ -6873,20 +6859,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-26dfc0760c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
-      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 26,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 26
-    },
-    {
       "id": "zenn-de7d3f33d8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6899,6 +6871,34 @@
       ],
       "date": "Tue, 15 Dec 2026 10:41:22 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-a029ade497",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Rustで電卓を作った",
+      "url": "https://zenn.dev/matcha_445/articles/b3fef2bbde1086",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 03:14:26 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-68e74d8957",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "プレゼンテーションの自己紹介に意図を持たせる",
+      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 03:00:09 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-7f041423f5",
