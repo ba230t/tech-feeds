@@ -1,15 +1,15 @@
 {
   "month": "2026-11",
-  "total_articles": 79,
-  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (9件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n8. PHPの脆弱性対策について（2026年11月）\n\n9. 注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)\n\n**AI・機械学習動向 (1件)**\n\n1. 2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
+  "total_articles": 78,
+  "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (9件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. 注意喚起: PHPにおける複数の脆弱性（CVE-2026-109618、CVE-2026-109619）に関する注意喚起  (更新)\n\n6. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n7. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n8. PHPの脆弱性対策について（2026年11月）\n\n9. Microsoft 製品の脆弱性対策について(2026年11月)\n\n**AI・機械学習動向 (1件)**\n\n1. 2026年12月、まだAIに仕事は奪われないと思う理由と、車に轢かれた5分間の話",
   "source_counts": {
     "sns": 69,
     "ipa": 8,
-    "jpcert": 2
+    "jpcert": 1
   },
   "severity_counts": {
     "medium": 8,
-    "high": 2
+    "high": 1
   },
   "top_articles": [
     {
@@ -144,21 +144,6 @@
         "Qiita"
       ],
       "date": "2026-12-01T01:59:11+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "jpcert-b24da38fa6",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260035.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-11-11T11:20+09:00",
       "hatena_count": 1
     },
     {
@@ -301,6 +286,20 @@
       ],
       "date": "2026-12-01T07:06:05+09:00",
       "hatena_count": 0
+    },
+    {
+      "id": "qiita-f4e7c25377",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "プリザンターのダッシュボード経由でテーブルにデータを登録する",
+      "url": "https://qiita.com/maki_s/items/a0bc5545ff0bf9e97a6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-01T07:05:52+09:00",
+      "hatena_count": 0
     }
   ],
   "security_highlights": [
@@ -318,21 +317,6 @@
       "severity": "high",
       "date": "2026-11-20T13:40+09:00",
       "hatena_count": 12
-    },
-    {
-      "id": "jpcert-b24da38fa6",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260035.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-11-11T11:20+09:00",
-      "hatena_count": 1
     }
   ]
 }

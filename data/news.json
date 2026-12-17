@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-17T07:04:57.655746+00:00",
+  "updated_at": "2026-12-17T07:33:05.795466+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-aaca15cce0",
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-17T15:50+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-ced48c10c0",
       "source": "sns",
@@ -6468,21 +6483,6 @@
       "hatena_count": 31
     },
     {
-      "id": "jpcert-b24da38fa6",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年11月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260035.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-11-11T11:20+09:00",
-      "hatena_count": 1
-    },
-    {
       "id": "ipa-0714b93f2d",
       "source": "ipa",
       "title": "Microsoft 製品の脆弱性対策について(2026年11月)",
@@ -6663,6 +6663,48 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-cd025ba34c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIにAWSを触らせるなら、先に権限と課金を設計しろ。無料アカウントではGPUが立たなかった実践記録",
+      "url": "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 04:21:06 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-9ec5b53218",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 03:00:09 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-2c36eed8cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今年使ったGo周りの技術スタック",
+      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-0bb4d6646b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6719,31 +6761,31 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ca31d6e27a",
+      "id": "zenn-527386c3df",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Laravel Rustが出たので、個人開発のサービスをリプレイスしてみた",
-      "url": "https://zenn.dev/kra8/articles/bc8685bed4e014",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 13:58:16 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-2ad5c2c881",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIがコードを書く時代の「品質」とソフトウェアエンジニアのこれから——Pi開発者の動画を見て考えたこと",
-      "url": "https://zenn.dev/adwd/articles/a8f2533d6ddfc4",
+      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
+      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 10:04:24 GMT",
+      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-c6786c24ac",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "【2026年振り返り】AIにコードを書かせていたら、開発の業務フローを設計するようになっていた話",
+      "url": "https://zenn.dev/kroyeeg/articles/c34abdc96a7433",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 15:00:05 GMT",
       "hatena_count": 1
     },
     {
@@ -6758,20 +6800,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 07:31:41 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-2ec1733e77",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
-      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
       "hatena_count": 0
     },
     {
@@ -6801,20 +6829,6 @@
       ],
       "date": "Wed, 16 Dec 2026 02:00:05 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-75bd330b68",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-fd330d1078",
@@ -6927,20 +6941,6 @@
       ],
       "date": "Sun, 13 Dec 2026 10:28:48 GMT",
       "hatena_count": 131
-    },
-    {
-      "id": "zenn-3053186204",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "地獄への道は、AI駆動開発の「非決定論×非決定論」で舗装されている",
-      "url": "https://zenn.dev/karamage/articles/b43b54961559ea",
-      "score": 218,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 11 Dec 2026 02:41:16 GMT",
-      "hatena_count": 218
     },
     {
       "id": "techracho-60ccf7d64a",
