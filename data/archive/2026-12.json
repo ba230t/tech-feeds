@@ -160,6 +160,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-9ec5b53218",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 03:00:09 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-de7d3f33d8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -285,20 +299,6 @@
         "Qiita"
       ],
       "date": "2026-12-03T07:09:28+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-c7333cf8dd",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI使いすぎてアホになってないか心配だった私の振り返り",
-      "url": "https://qiita.com/WdknWdkn/items/abe1552f4b936299a1e8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T22:08:43+09:00",
       "hatena_count": 1
     }
   ],

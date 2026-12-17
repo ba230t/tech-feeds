@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T07:33:05.795466+00:00",
+  "updated_at": "2026-12-17T08:06:26.208112+00:00",
   "count": 500,
   "items": [
     {
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-2c36eed8cb",
