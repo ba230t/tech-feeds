@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T10:32:50.306861+00:00",
+  "updated_at": "2026-12-17T11:04:17.843042+00:00",
   "count": 500,
   "items": [
     {
@@ -6696,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6710,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-37f16b7eb9",
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "今年計算機に使った費用が100万円くらいになってしまった話",
       "url": "https://zenn.dev/fufufukakaka/articles/1a58f70c776555",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 20:22:47 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-ca1b9dfe56",
@@ -6878,13 +6878,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
       "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "score": 26,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 15 Dec 2026 14:22:59 GMT",
-      "hatena_count": 26
+      "hatena_count": 27
     },
     {
       "id": "zenn-de7d3f33d8",
