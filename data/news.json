@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T14:04:50.724712+00:00",
+  "updated_at": "2026-12-17T14:33:43.103100+00:00",
   "count": 500,
   "items": [
     {
@@ -7,7 +7,7 @@
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
       "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -15,7 +15,7 @@
       ],
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-1ac813ac18",
@@ -6705,6 +6705,21 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-0da27b37ad",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
+      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
+      "severity": "critical",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-37f16b7eb9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6817,20 +6832,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-2ec1733e77",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
-      "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 03:35:27 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-30af845763",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6859,18 +6860,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-fd330d1078",
+      "id": "zenn-75bd330b68",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Go1.28以降は構造体を渡すのが短く書けそう",
-      "url": "https://zenn.dev/aqyuki/articles/go-type-inferred-composite-literal",
-      "score": 1,
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 15 Dec 2026 23:06:30 GMT",
-      "hatena_count": 1
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-bb9beee5f7",

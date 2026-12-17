@@ -11,7 +11,8 @@
   "severity_counts": {
     "high": 9,
     "medium": 3,
-    "info": 50
+    "info": 50,
+    "critical": 1
   },
   "top_articles": [
     {
@@ -230,6 +231,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-75bd330b68",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+      "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 01:19:45 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -259,6 +274,21 @@
       "hatena_count": 2
     },
     {
+      "id": "jpcert-aaca15cce0",
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-17T15:50+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "ipa-a7c1745772",
       "source": "ipa",
       "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
@@ -272,44 +302,30 @@
       "severity": "medium",
       "date": "2026-12-17T00:00:00+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-0cef10e916",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:10:11+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "ipa-b124d0be6a",
-      "source": "ipa",
-      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-09T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
+    {
+      "id": "zenn-0da27b37ad",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
+      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
+      "severity": "critical",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
       "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -317,7 +333,7 @@
       ],
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "jpcert-373cdb7433",
