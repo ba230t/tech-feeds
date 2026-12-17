@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T08:06:26.208112+00:00",
+  "updated_at": "2026-12-17T08:32:52.630610+00:00",
   "count": 500,
   "items": [
     {
@@ -18,6 +18,146 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-1ac813ac18",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【新人・未経験】まずはハードルを下げよう！「ながら・ついで」でやる気が上がる！基本情報合格体験記",
+      "url": "https://qiita.com/cw_kaneoka/items/060834779001abed408c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T09:34:23+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5d1c3d23bd",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "最近文字化け見ないのなんでだっけ？文字コードについて理解するよ",
+      "url": "https://qiita.com/tomo-ryo/items/343d9e37969297eb013b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T09:34:22+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-183ae092af",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "エージェンティック・エンジニアリングの時代で「人間がコードを書かなくなる」と気づいてしまったら、これからのチームとリーダーはどう変わってしまうのか、僕なりにAIと考えた上でのやや真面目な結論のようなもの",
+      "url": "https://qiita.com/ussy_k/items/084dbaf07d4429e5b24c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:12:02+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-f1a3a2ca11",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
+      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:10:40+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4d9cb09d48",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「こっちの訳のほうが自然です」は起票する？　ゲームLQAで表現提案の基準を決めた話",
+      "url": "https://qiita.com/Sekimendy/items/90e90bd0482c2e95f06e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:08:11+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9c121e0521",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "microCMS初体験！Claude Code × microCMS MCPでAWS障害対応Runbook（手順書）の自動起票パイプラインを作ってみた",
+      "url": "https://qiita.com/KyoyaNishida/items/50e272692d795cac4fce?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:07:30+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-f79e8bd656",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:06:46+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-74356cdbf5",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "[ストア公開]プリザンターのタスクをトースト通知するアプリ",
+      "url": "https://qiita.com/msms/items/f921c5b919a1144a34c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:04:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-19aba4798a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【AI入門】Claudeデスクトップアプリを業務で使ってみた｜8機能をおすすめ度で比較",
+      "url": "https://qiita.com/muka_mo/items/cc68ac7f40d7131a26f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T02:29:06+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-7878425e35",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "これ、Microsoft純正で無料なの？MicrosoftのOSSで仕事が楽になりそうなものを3つピックアップ",
+      "url": "https://qiita.com/katohiro_fi/items/10c6b735f86e9659b9a0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T02:21:06+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-ced48c10c0",
       "source": "sns",
       "sub_source": "Qiita",
@@ -29,6 +169,48 @@
         "Qiita"
       ],
       "date": "2026-12-17T00:22:27+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-dc38a17292",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot Cowork から Copilot Studio のエージェントをYAMLで評価ループを回してみた",
+      "url": "https://qiita.com/katohiro_fi/items/3a8a06b8f19202e8b641?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T20:28:54+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-8cd7393052",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ExastroのAIアシスタントに任せたAnsibleの作業を、実行前・実行中・実行後に確かめる手順",
+      "url": "https://qiita.com/Exastro-community/items/8c8974966d4660691e0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T19:31:34+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4896b3f278",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "インフラ運用の煩雑なテキスト業務を仕組み化する構造化プロンプト2選",
+      "url": "https://qiita.com/kshy2384/items/fe271945651474252b40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T19:04:56+09:00",
       "hatena_count": 0
     },
     {
@@ -1006,6 +1188,20 @@
         "Qiita"
       ],
       "date": "2026-12-14T21:38:42+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-bfe2d24293",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "人事はGitHubの草を見ているか？",
+      "url": "https://qiita.com/jinjihorihori/items/6d715d6998f1bb425782?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-14T20:14:17+09:00",
       "hatena_count": 0
     },
     {
@@ -6197,202 +6393,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-8e972c9499",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Microsoft 365 Copilotで Skill が使えない環境でも無理くり Skill を使ったろうやないか！",
-      "url": "https://qiita.com/yuyanz/items/293c2da6563e53cce85d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T22:06:20+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c5c2bfffc7",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【AGENTS.md】AIは古い指示を9割信じる。一文足すだけで「コードに従う割合」が4%→91%に",
-      "url": "https://qiita.com/mizuki_wakabayashi/items/0521a6bcdf967e19a7da?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T21:29:22+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-74e70c26ab",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【新卒エンジニア体験記】苦しい日もあった入社7か月の記録",
-      "url": "https://qiita.com/fuyunoki/items/d9fad1d25a7c5dd8d577?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T21:28:25+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-154c7c4dff",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【AWS】Amazon Neptuneにグラフセッションが来たので、どれくらい安くなるのか試してみた",
-      "url": "https://qiita.com/yakumo_09/items/6c1764ee0c216819cd47?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T17:29:53+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d8e01e2580",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "初めての re:Invent に行ってきます！",
-      "url": "https://qiita.com/s_moriyama/items/201f4b9bc5a3dab28a98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T16:50:01+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-40d9686cc5",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なんか全体的に青とか茶色っぽくてやたら説明臭い画像",
-      "url": "https://qiita.com/rana_kualu/items/f58211eea3fa7186e59a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T15:47:35+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-7285f774ee",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform #3】Notebook を Workflow のジョブにして毎日 7 時に実行する：手で止めたクラスタで失敗した話も",
-      "url": "https://qiita.com/engchina/items/ab313cba6f3a979c67f0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T15:36:20+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-70b8473682",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform #2】Notebook で External Catalog の受注データを集計し、結果を Delta 表に保存する",
-      "url": "https://qiita.com/engchina/items/39444155670c87c66ef2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T14:57:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-af589a9016",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "初心者がダイエットアプリ作ってみた【個人開発】",
-      "url": "https://qiita.com/admin2026/items/88d7bf6922da95f2d1c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T14:31:28+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-115a40c9a4",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "高校生がAIと作り直した関数型言語「Zenith」 — 括弧を消すために「レベル」を持たせた話",
-      "url": "https://qiita.com/nezumickey/items/7fe0d1630ecff5000e6a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T14:22:51+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d2914a8f3f",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ElastiCache Serverless for ValkeyのDynamoDB cachingをLambda+cdkdで試してみた",
-      "url": "https://qiita.com/news_it_enj/items/ac541d96c8bb999eda7d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T13:47:38+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c8cae0e8e1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Oracle AI Data Platform #1】Autonomous AI Lakehouse の表を External Catalog に登録する：日本語の合成受注データで画面ごとに追う",
-      "url": "https://qiita.com/engchina/items/ce25eb5c3510e6ce0031?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T13:47:28+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-db042e0d2d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "DataScience&DataEngineering MeetUp #3 レポート",
-      "url": "https://qiita.com/mshdtksk/items/ebb3aeb8cfd39b4caa9c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T12:58:52+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-99e27dcf25",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Javaの更新通知に慌てない：サーバー内のJavaと配布元を数分で棚卸しするPythonスクリプト",
-      "url": "https://qiita.com/takumi_engineer/items/fb13f1322adea36c84bf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-28T09:00:18+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6663,18 +6663,46 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-cd025ba34c",
+      "id": "zenn-c0ac4307fb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIにAWSを触らせるなら、先に権限と課金を設計しろ。無料アカウントではGPUが立たなかった実践記録",
-      "url": "https://zenn.dev/yy_ha/articles/aws-agent-guardrails-practice",
+      "title": "Unitree G1を歩行モードから脱力なしで強化学習の方策へ切り替える: SwitchToUserCtrlと非常停止の落とし穴",
+      "url": "https://zenn.dev/algo_dynamics/articles/g1-switch-to-user-ctrl",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 04:21:06 GMT",
+      "date": "Thu, 17 Dec 2026 07:27:17 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-68747e1762",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
+      "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 05:46:12 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-3ebb3b9510",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6689,6 +6717,20 @@
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-37f16b7eb9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub の新機能 PR artifacts を色々試してみた",
+      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-2c36eed8cb",
@@ -6716,20 +6758,6 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 23:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c5096d74f0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Angular Signal Forms でフォーム送信をシンプルに実装",
-      "url": "https://zenn.dev/kohets/articles/cf3a0b66670055",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 22:00:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6761,32 +6789,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-527386c3df",
+      "id": "zenn-ca1b9dfe56",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
-      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "score": 1,
+      "title": "会議の終了5分前に光るランプをRaspberry Piで作った",
+      "url": "https://zenn.dev/safie_inc/articles/ddf42729b63629",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-c6786c24ac",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "【2026年振り返り】AIにコードを書かせていたら、開発の業務フローを設計するようになっていた話",
-      "url": "https://zenn.dev/kroyeeg/articles/c34abdc96a7433",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 15:00:05 GMT",
-      "hatena_count": 1
+      "date": "Wed, 16 Dec 2026 15:00:06 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-89d022ccb8",
@@ -6859,6 +6873,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-26dfc0760c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
+      "score": 26,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 14:22:59 GMT",
+      "hatena_count": 26
+    },
+    {
       "id": "zenn-de7d3f33d8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6871,34 +6899,6 @@
       ],
       "date": "Tue, 15 Dec 2026 10:41:22 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-a029ade497",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Rustで電卓を作った",
-      "url": "https://zenn.dev/matcha_445/articles/b3fef2bbde1086",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:14:26 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-68e74d8957",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プレゼンテーションの自己紹介に意図を持たせる",
-      "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 03:00:09 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-7f041423f5",
