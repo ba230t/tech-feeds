@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:42:24.980519+00:00",
+  "updated_at": "2026-12-18T01:05:22.249865+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,20 +6663,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-ce2d0c2948",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる",
-      "url": "https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 22:49:35 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-e7d91dc848",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6710,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 9,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 9
+      "hatena_count": 15
     },
     {
       "id": "zenn-5b4bac660e",
@@ -6752,13 +6738,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 34,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 34
+      "hatena_count": 40
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6794,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-0bb4d6646b",
@@ -6941,6 +6927,20 @@
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
       "hatena_count": 19
+    },
+    {
+      "id": "zenn-e5c56659cf",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+      "score": 131,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 13 Dec 2026 10:28:48 GMT",
+      "hatena_count": 131
     },
     {
       "id": "techracho-60ccf7d64a",
