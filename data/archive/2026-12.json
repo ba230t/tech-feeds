@@ -43,6 +43,20 @@
       "hatena_count": 143
     },
     {
+      "id": "zenn-3ebb3b9510",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "score": 79,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
+      "hatena_count": 79
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
@@ -55,20 +69,6 @@
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
       "hatena_count": 79
-    },
-    {
-      "id": "zenn-3ebb3b9510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 78,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 78
     },
     {
       "id": "zenn-30af845763",
@@ -148,13 +148,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-73c526362d",
