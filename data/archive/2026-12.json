@@ -11,8 +11,7 @@
   "severity_counts": {
     "high": 9,
     "medium": 3,
-    "info": 50,
-    "critical": 1
+    "info": 50
   },
   "top_articles": [
     {
@@ -93,13 +92,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 19,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 19
+      "hatena_count": 28
     },
     {
       "id": "zenn-37573c8e66",
@@ -121,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 12,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 12
+      "hatena_count": 15
     },
     {
       "id": "techracho-ee4018c786",
@@ -160,6 +159,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-1e5e412d5f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-5b4bac660e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -185,6 +198,20 @@
         "Zenn"
       ],
       "date": "Wed, 16 Dec 2026 15:00:08 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-6e38236435",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "私がほんとに少しだけうっすらと大切にしている「バウンド」という考え方",
+      "url": "https://zenn.dev/counterworks/articles/boundboundbound",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 16 Dec 2026 02:00:05 GMT",
       "hatena_count": 3
     },
     {
@@ -231,20 +258,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-1e5e412d5f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
-      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-68747e1762",
       "source": "sns",
       "sub_source": "Zenn",
@@ -256,6 +269,20 @@
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:46:12 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-37f16b7eb9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub の新機能 PR artifacts を色々試してみた",
+      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
       "hatena_count": 2
     },
     {
@@ -272,54 +299,9 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "jpcert-aaca15cce0",
-      "source": "jpcert",
-      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "ipa-a7c1745772",
-      "source": "ipa",
-      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-17T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
-    {
-      "id": "zenn-0da27b37ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Ai Workforce のアラート調査をほぼ Bits AI に任せられるようになるまで",
-      "url": "https://zenn.dev/layerx/articles/be5fd4f2b8914d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 02:48:59 GMT",
-      "severity": "critical",
-      "hatena_count": 0
-    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
