@@ -1,16 +1,16 @@
 {
   "month": "2026-12",
-  "total_articles": 442,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. E2EをAIに丸投げする前の整備\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. 自作RDBで学ぶストレージ管理\n\n2. その個人情報、手放せます。住所を持たずに配送できる設計\n\n3. HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
+  "total_articles": 443,
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. E2EをAIに丸投げする前の整備\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
   "source_counts": {
+    "jpcert": 56,
     "ipa": 4,
-    "jpcert": 55,
     "sns": 373,
     "techracho": 10
   },
   "severity_counts": {
+    "high": 10,
     "medium": 4,
-    "high": 9,
     "info": 50
   },
   "top_articles": [
@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 93,
+      "score": 100,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 93
+      "hatena_count": 100
     },
     {
       "id": "zenn-7f041423f5",
@@ -57,32 +57,32 @@
       "hatena_count": 76
     },
     {
-      "id": "zenn-3ebb3b9510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 70,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 70
-    },
-    {
       "id": "zenn-5b4bac660e",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 64,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 64
+      "hatena_count": 71
+    },
+    {
+      "id": "zenn-3ebb3b9510",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "score": 71,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
+      "hatena_count": 71
     },
     {
       "id": "techracho-10e1220cbf",
@@ -188,6 +188,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-73c526362d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-bb9beee5f7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -245,20 +259,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-73c526362d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-37f16b7eb9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -303,6 +303,21 @@
     }
   ],
   "security_highlights": [
+    {
+      "id": "jpcert-7b9c0770ce",
+      "source": "jpcert",
+      "title": "注意喚起: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260041.html",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-18T15:31+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
