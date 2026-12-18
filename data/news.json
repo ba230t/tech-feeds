@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:06:45.341693+00:00",
+  "updated_at": "2026-12-18T12:35:07.652487+00:00",
   "count": 500,
   "items": [
     {
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 7,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 7
+      "hatena_count": 12
     },
     {
       "id": "zenn-8e0f0cc720",
@@ -6794,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 132,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 132
+      "hatena_count": 136
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6836,13 +6836,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 120,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 120
+      "hatena_count": 125
     },
     {
       "id": "zenn-3ebb3b9510",
