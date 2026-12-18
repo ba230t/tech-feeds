@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 110,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 110
+      "hatena_count": 116
     },
     {
       "id": "zenn-5b4bac660e",
@@ -34,13 +34,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 83,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 83
+      "hatena_count": 93
     },
     {
       "id": "zenn-7f041423f5",
@@ -48,13 +48,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 78,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 78
+      "hatena_count": 79
     },
     {
       "id": "zenn-30af845763",
@@ -76,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "techracho-10e1220cbf",
@@ -134,13 +134,13 @@
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "techracho-ee4018c786",
@@ -216,6 +216,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-de7d3f33d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -284,21 +298,6 @@
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],

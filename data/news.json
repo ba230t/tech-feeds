@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T09:05:11.997338+00:00",
+  "updated_at": "2026-12-18T09:33:32.139542+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,34 +6663,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-aafac3d59c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "MCP連携の認可はアプリで判定する",
-      "url": "https://zenn.dev/ky_iwanami/articles/agentcore-gateway-cognito-mcp-public",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 07:21:09 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-8e0f0cc720",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "WebSocketのマスキングが必要な理由",
-      "url": "https://zenn.dev/chikina/articles/websocket-masking",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 02:08:03 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6733,6 +6705,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-ee9cf74797",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "二度寝するとAIに怒られる部屋を作った（クラウドカメラ × AIエージェント）",
+      "url": "https://zenn.dev/ytuaro/articles/dcf0aa0155603a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 00:53:02 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-704fcc9bc1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6744,6 +6730,20 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 00:13:19 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-da51c23b9d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RustはRustで書かれている",
+      "url": "https://zenn.dev/tika/articles/d53f169a679b7d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 22:00:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 110,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 110
+      "hatena_count": 116
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6803,32 +6803,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-fcb8cea001",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた",
-      "url": "https://zenn.dev/satto_workspace/articles/fb42320d69f5d6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 13:08:44 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-5b4bac660e",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 83,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 83
+      "hatena_count": 93
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6836,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6915,18 +6901,32 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-de7d3f33d8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
+      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-7f041423f5",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 78,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 78
+      "hatena_count": 79
     },
     {
       "id": "zenn-37573c8e66",
@@ -6934,13 +6934,13 @@
       "sub_source": "Zenn",
       "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
       "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "techracho-60ccf7d64a",
