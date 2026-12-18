@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:33:06.486218+00:00",
+  "updated_at": "2026-12-18T11:04:27.347458+00:00",
   "count": 500,
   "items": [
     {
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 121,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 121
+      "hatena_count": 125
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 106,
+      "score": 110,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 106
+      "hatena_count": 110
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6836,13 +6836,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 75,
+      "score": 76,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 75
+      "hatena_count": 76
     },
     {
       "id": "zenn-9ec5b53218",
