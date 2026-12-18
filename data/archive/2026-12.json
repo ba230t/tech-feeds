@@ -20,13 +20,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 100,
+      "score": 105,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 100
+      "hatena_count": 105
     },
     {
       "id": "zenn-7f041423f5",
@@ -43,6 +43,20 @@
       "hatena_count": 78
     },
     {
+      "id": "zenn-5b4bac660e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "score": 77,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
+      "hatena_count": 77
+    },
+    {
       "id": "zenn-30af845763",
       "source": "sns",
       "sub_source": "Zenn",
@@ -57,32 +71,18 @@
       "hatena_count": 76
     },
     {
-      "id": "zenn-5b4bac660e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 71,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 71
-    },
-    {
       "id": "zenn-3ebb3b9510",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "techracho-10e1220cbf",
@@ -216,20 +216,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-de7d3f33d8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
-      "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 10:41:22 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -242,6 +228,20 @@
       ],
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-f53e702afb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
       "hatena_count": 2
     },
     {
