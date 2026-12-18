@@ -1,16 +1,16 @@
 {
   "month": "2026-12",
-  "total_articles": 443,
+  "total_articles": 453,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n3. E2EをAIに丸投げする前の整備\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
   "source_counts": {
+    "sns": 382,
     "jpcert": 56,
-    "ipa": 4,
-    "sns": 373,
+    "ipa": 5,
     "techracho": 10
   },
   "severity_counts": {
     "high": 10,
-    "medium": 4,
+    "medium": 5,
     "info": 50
   },
   "top_articles": [
@@ -20,13 +20,27 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 105,
+      "score": 110,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 105
+      "hatena_count": 110
+    },
+    {
+      "id": "zenn-5b4bac660e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
+      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
+      "score": 83,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
+      "hatena_count": 83
     },
     {
       "id": "zenn-7f041423f5",
@@ -41,20 +55,6 @@
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
       "hatena_count": 78
-    },
-    {
-      "id": "zenn-5b4bac660e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 77,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 77
     },
     {
       "id": "zenn-30af845763",
@@ -76,13 +76,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "techracho-10e1220cbf",

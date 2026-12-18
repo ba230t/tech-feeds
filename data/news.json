@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-18T08:06:07.452862+00:00",
+  "updated_at": "2026-12-18T08:33:13.500218+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-e59f1a990a",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "食物アレルギーで外食に困ったのでサービスを作ったが、リスクが大きそうで公開を躊躇した話",
+      "url": "https://qiita.com/nagatsuka_sapeet/items/2e3a47da2b8a4e62ed55?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T16:08:58+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-7b9c0770ce",
       "source": "jpcert",
@@ -18,6 +32,63 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-475ca165d6",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "競馬予測モデルを作ったけど、オッズが強すぎる。昔からこんなに当たってたのか、JRAの40年分を調べてみた",
+      "url": "https://qiita.com/KiNShiR/items/f924218f8d7de641f67d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:14:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4f5852fde9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ツムツムスコア上限エラーの原因を振り返る【32bit整数の上限】",
+      "url": "https://qiita.com/mizumu/items/ede402d5f595f61a943b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T07:14:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6701415c43",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "GitHub Copilot app の MCP Apps を試す：図・PR フォーム・自作チャートを会話の中で触った",
+      "url": "https://qiita.com/shahin0809/items/6262192e6b4788ef0fd4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-18T03:21:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "ipa-8318b9a32f",
+      "source": "ipa",
+      "title": "Cisco Secure Firewall ASAおよびCisco Secure FTDの脆弱性対策について(CVE-2026-131524)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218_2.html",
+      "score": 0,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-18T00:00:00+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "ipa-48b05e3be3",
       "source": "ipa",
       "title": "PHPの脆弱性対策について（2026年12月）",
@@ -31,6 +102,34 @@
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-6c3ae14c7e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ExastroのAIアシスタントでパラメータシートを作成し、Ansible Playbookの変数連携から実行までを行う手順",
+      "url": "https://qiita.com/Exastro-community/items/22f21fe6073b5d27c0ac?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T18:44:44+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-bc80003f7e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "シマウマってバーコードリーダーで読み取れるのでは...?",
+      "url": "https://qiita.com/oyashimi_c/items/82b7c66f88d19788bbb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T16:26:54+09:00",
+      "hatena_count": 0
     },
     {
       "id": "jpcert-aaca15cce0",
@@ -413,6 +512,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-e54f75ca84",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "⚡これ 1 本で追いつく⚡ ローカル LLM 入門＆現在地（2026 冬） - 基礎用語から Strata・グラボ高騰・自宅実測まで🚀",
+      "url": "https://qiita.com/aktsmm/items/3e3ae684c67fb701a778?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T16:53:41+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-cd521d64ed",
       "source": "sns",
       "sub_source": "Qiita",
@@ -522,6 +635,20 @@
         "Qiita"
       ],
       "date": "2026-12-16T09:21:04+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-de79cfab89",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Gemini APIのファイルスライシングで、PDFの入力トークンを最大98%減らせた",
+      "url": "https://qiita.com/y-miyake/items/a19dde08bc7d5f56973b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T09:18:22+09:00",
       "hatena_count": 0
     },
     {
@@ -952,6 +1079,20 @@
         "Qiita"
       ],
       "date": "2026-12-16T07:11:24+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-305f7273a5",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【本気で学ぶOCI】手書きの構成図からOCIの見積もりと清書した構成図を出すアプリを作ってみた",
+      "url": "https://qiita.com/na-tamura/items/3e941fe0f12557a7fa0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-16T07:09:11+09:00",
       "hatena_count": 0
     },
     {
@@ -6312,132 +6453,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-78ed57578d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【VIVANT×AWS・後編】1億ドルの誤送金、AWSなら防げてた！？",
-      "url": "https://qiita.com/KyoyaNishida/items/52e57882eb1814ee43c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T10:58:09+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-169ef0869a",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【勉強会参加レポート】セキュアバイデザインと証明で実現するセキュアなソフトウェア開発について",
-      "url": "https://qiita.com/bisketoriba/items/9b183c372b68a3701d08?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T09:36:59+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d470007467",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "語ることが制度を変える——「財源がない」論の解体から証拠に基づく政策立案へ : システム設計視点の行動経済学 (70)",
-      "url": "https://qiita.com/maskot1977/items/bfc96908a978c32ee14d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T09:36:19+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-4475ddfd64",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【デンソー超え】Opus5.5が世界最高精度のQRコードスキャナーを作った【個人開発】",
-      "url": "https://qiita.com/yangon/items/25584d343d0345b95dbb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T08:47:09+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-996fe74238",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI $100〜プランでもらえるAPI有効活用できてる？",
-      "url": "https://qiita.com/i-icc/items/7b00331186a86c5a6919?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T08:39:47+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a3e11748fa",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「火の海」を冷静にみよう！ Web から情報漏えいは 32.5 倍。急増したのは 2 つの手口で、対策は 5 つだけ",
-      "url": "https://qiita.com/songchong/items/f83aa0cb8edbfbeb2090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T04:05:48+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-1dc3d0b2aa",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜ AI は堂々と嘘をつくのか？ AI エージェントの「心理学」と「行動学」— 8 回中 2 回ウソつきの実験から分かったこと",
-      "url": "https://qiita.com/songchong/items/cf50402859f6d83f9024?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T04:05:08+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-753dc98110",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "仕様を書けばAI開発の品質は上がるのか？研究結果と運用コストから考える",
-      "url": "https://qiita.com/figueiredoluiz/items/031dd836c33b9fcb1fe9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-30T00:56:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-49e8c8a78b",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "最新SDKでビルドしたらアプリが起動しなくなった話から考える、システム保守と互換性",
-      "url": "https://qiita.com/poku_log/items/180521e18268d6b0340b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-11-29T21:16:06+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-af5a912847",
       "source": "ipa",
       "title": "VMware製品の脆弱性対策について(CVE-2026-123890)",
@@ -6648,33 +6663,18 @@
       "hatena_count": 0
     },
     {
-      "id": "ipa-7e3a17e128",
-      "source": "ipa",
-      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年9月)",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/0909-adobereader.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-09-09T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-aafac3d59c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "MCP連携の認可はアプリで判定する",
       "url": "https://zenn.dev/ky_iwanami/articles/agentcore-gateway-cognito-mcp-public",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 07:21:09 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-8e0f0cc720",
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 105,
+      "score": 110,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 105
+      "hatena_count": 110
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 77,
+      "score": 83,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 77
+      "hatena_count": 83
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6836,13 +6836,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "zenn-9ec5b53218",
