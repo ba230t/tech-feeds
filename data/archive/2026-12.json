@@ -120,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 21,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 21
+      "hatena_count": 23
     },
     {
       "id": "zenn-9ec5b53218",
@@ -230,6 +230,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-bb9beee5f7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
+      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -256,20 +270,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-094b6f34a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:03:09 GMT",
       "hatena_count": 2
     },
     {
