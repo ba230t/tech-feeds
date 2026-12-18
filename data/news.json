@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:32:59.159917+00:00",
+  "updated_at": "2026-12-18T16:04:58.527080+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,6 +6663,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-424dc13aae",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Rustでホットリロードを実現する仕組みを追う",
+      "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 09:40:47 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-653dadbde6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6677,32 +6691,32 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-094b6f34a6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
+      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
+      "score": 7,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 08:03:09 GMT",
+      "hatena_count": 7
+    },
+    {
       "id": "zenn-47df2175e1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 25
-    },
-    {
-      "id": "zenn-8e0f0cc720",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "WebSocketのマスキングが必要な理由",
-      "url": "https://zenn.dev/chikina/articles/websocket-masking",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 02:08:03 GMT",
-      "hatena_count": 0
+      "hatena_count": 26
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6747,17 +6761,31 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-da51c23b9d",
+      "id": "zenn-9765c4480e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "RustはRustで書かれている",
-      "url": "https://zenn.dev/tika/articles/d53f169a679b7d",
+      "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+      "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:00:07 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-704fcc9bc1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflake: Inverse Function を使ってみる",
+      "url": "https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 22:00:13 GMT",
+      "date": "Fri, 18 Dec 2026 00:13:19 GMT",
       "hatena_count": 0
     },
     {
@@ -6780,13 +6808,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "zenn-1e5e412d5f",
@@ -6794,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 140,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 140
+      "hatena_count": 141
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6817,32 +6845,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-fcb8cea001",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた",
-      "url": "https://zenn.dev/satto_workspace/articles/fb42320d69f5d6",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 13:08:44 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-5b4bac660e",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 138,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 138
+      "hatena_count": 142
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6913,20 +6927,6 @@
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-bb9beee5f7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "盛り上がったはずのClaude Code交流会に誰も来なくなった話",
-      "url": "https://zenn.dev/safie_inc/articles/1a26dcf7454f2d",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 15 Dec 2026 15:00:06 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-7f041423f5",
