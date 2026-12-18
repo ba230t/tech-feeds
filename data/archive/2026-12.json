@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 441,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n2. E2EをAIに丸投げする前の整備\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n5. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (4件)**\n\n1. リグレッションテストほぼ自動化したやで (^_^)v\n\n2. 自作RDBで学ぶストレージ管理\n\n3. HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと\n\n4. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n2. E2EをAIに丸投げする前の整備\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. 週明けに出勤したら、CI の LLM 料金が 15 万円になっていた\n\n5. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. 自作RDBで学ぶストレージ管理\n\n2. HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "jpcert": 55,
     "sns": 373,
@@ -14,20 +14,6 @@
     "info": 50
   },
   "top_articles": [
-    {
-      "id": "zenn-e5c56659cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 131,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 131
-    },
     {
       "id": "zenn-7f041423f5",
       "source": "sns",
@@ -72,6 +58,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-3ebb3b9510",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自作RDBで学ぶストレージ管理",
+      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
+      "score": 34,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
+      "hatena_count": 34
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -85,20 +85,6 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-3ebb3b9510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 28,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 28
     },
     {
       "id": "zenn-37573c8e66",
@@ -120,13 +106,27 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
+    },
+    {
+      "id": "zenn-1e5e412d5f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
+      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
+      "hatena_count": 9
     },
     {
       "id": "techracho-ee4018c786",
@@ -157,20 +157,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-1e5e412d5f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
-      "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-5b4bac660e",
@@ -255,6 +241,20 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-73c526362d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMのコーディングエージェントを試してみた",
+      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
       "hatena_count": 2
     },
     {

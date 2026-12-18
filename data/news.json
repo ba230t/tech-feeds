@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:12:05.749377+00:00",
+  "updated_at": "2026-12-18T00:42:24.980519+00:00",
   "count": 500,
   "items": [
     {
@@ -121,13 +121,13 @@
       "sub_source": "Qiita",
       "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
       "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-17T07:10:40+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-89a1a9579f",
@@ -205,13 +205,13 @@
       "sub_source": "Qiita",
       "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
       "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-17T07:06:46+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-4eda92b198",
@@ -6663,6 +6663,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-ce2d0c2948",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Revitを使わずに、IFCをPythonで読んで設備の部材を数えてみる",
+      "url": "https://zenn.dev/hitomi_mep/articles/ifc-python-mep-quantity",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 22:49:35 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e7d91dc848",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6682,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 0,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 0
+      "hatena_count": 2
     },
     {
       "id": "zenn-1e5e412d5f",
@@ -6696,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 3,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 3
+      "hatena_count": 9
     },
     {
       "id": "zenn-5b4bac660e",
@@ -6738,13 +6752,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 28,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 28
+      "hatena_count": 34
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6752,13 +6766,13 @@
       "sub_source": "Zenn",
       "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
       "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-37f16b7eb9",
@@ -6927,20 +6941,6 @@
       ],
       "date": "Sun, 13 Dec 2026 15:00:06 GMT",
       "hatena_count": 19
-    },
-    {
-      "id": "zenn-e5c56659cf",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "リグレッションテストほぼ自動化したやで (^_^)v",
-      "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
-      "score": 131,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 10:28:48 GMT",
-      "hatena_count": 131
     },
     {
       "id": "techracho-60ccf7d64a",
