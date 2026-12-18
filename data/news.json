@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T15:04:26.653490+00:00",
+  "updated_at": "2026-12-18T15:32:59.159917+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,6 +6663,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-653dadbde6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-47df2175e1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6766,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 6,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 6
+      "hatena_count": 7
     },
     {
       "id": "zenn-1e5e412d5f",
@@ -6780,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 138,
+      "score": 140,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 138
+      "hatena_count": 140
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6822,13 +6836,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 137,
+      "score": 138,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 137
+      "hatena_count": 138
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6836,13 +6850,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 77,
+      "score": 78,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 77
+      "hatena_count": 78
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6927,20 +6941,6 @@
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
       "hatena_count": 79
-    },
-    {
-      "id": "zenn-37573c8e66",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "週明けに出勤したら、CI の LLM 料金が 15 万円になっていた",
-      "url": "https://zenn.dev/timetree/articles/ci-llm-cost-weekend-loop",
-      "score": 20,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 13 Dec 2026 15:00:06 GMT",
-      "hatena_count": 20
     },
     {
       "id": "techracho-60ccf7d64a",
