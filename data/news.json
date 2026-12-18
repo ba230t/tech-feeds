@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T18:32:59.658309+00:00",
+  "updated_at": "2026-12-18T19:03:58.131904+00:00",
   "count": 500,
   "items": [
     {
@@ -6696,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 17,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 17
+      "hatena_count": 13
     },
     {
       "id": "zenn-47df2175e1",
@@ -6717,20 +6717,6 @@
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
       "hatena_count": 29
-    },
-    {
-      "id": "zenn-0ffecfd276",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6789,6 +6775,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-704fcc9bc1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflake: Inverse Function を使ってみる",
+      "url": "https://zenn.dev/snowflakejp/articles/9373b08b9d0b2a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 00:13:19 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e7d91dc848",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 145,
+      "score": 143,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 145
+      "hatena_count": 143
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6850,13 +6850,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 147,
+      "score": 146,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 147
+      "hatena_count": 146
     },
     {
       "id": "zenn-3ebb3b9510",
