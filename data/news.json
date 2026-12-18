@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:04:42.805479+00:00",
+  "updated_at": "2026-12-18T05:32:57.834605+00:00",
   "count": 500,
   "items": [
     {
@@ -6663,18 +6663,32 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e99e1aebb6",
+      "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "高校数学でわかるロケット方程式",
-      "url": "https://zenn.dev/dai62zk/articles/rocket-equation-highschool-math",
+      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 18 Dec 2026 00:55:03 GMT",
+      "date": "Fri, 18 Dec 2026 01:55:42 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-fb084fa5fd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+      "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:54:32 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-704fcc9bc1",
@@ -6691,17 +6705,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-dbe3f3f29f",
+      "id": "zenn-da51c23b9d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コンパイラ言語？インタプリタ言語？",
-      "url": "https://zenn.dev/gohan5858/articles/24e965f17c1aa9",
+      "title": "RustはRustで書かれている",
+      "url": "https://zenn.dev/tika/articles/d53f169a679b7d",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 23:35:46 GMT",
+      "date": "Thu, 17 Dec 2026 22:00:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6738,13 +6752,27 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 78,
+      "score": 83,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 78
+      "hatena_count": 83
+    },
+    {
+      "id": "zenn-fcb8cea001",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた",
+      "url": "https://zenn.dev/satto_workspace/articles/fb42320d69f5d6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 13:08:44 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-5b4bac660e",
@@ -6752,27 +6780,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 43,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 43
-    },
-    {
-      "id": "zenn-68747e1762",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
-      "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:46:12 GMT",
-      "hatena_count": 2
+      "hatena_count": 52
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6780,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 61,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 61
+      "hatena_count": 64
     },
     {
       "id": "zenn-9ec5b53218",
@@ -6857,20 +6871,6 @@
       ],
       "date": "Wed, 16 Dec 2026 20:22:47 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-527386c3df",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "疲れを知らないAIエージェントに置いていかれないために、任せる前に考えていること",
-      "url": "https://zenn.dev/mkj/articles/dc7444d3bfb33e",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 16 Dec 2026 15:00:08 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-30af845763",
