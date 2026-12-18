@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:35:07.652487+00:00",
+  "updated_at": "2026-12-18T13:04:48.682957+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,13 +6668,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-47df2175e1",
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 12,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 12
+      "hatena_count": 16
     },
     {
       "id": "zenn-8e0f0cc720",
@@ -6794,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 136,
+      "score": 137,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 136
+      "hatena_count": 137
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "AI時代、エンジニアは何を勉強すればいいのか？ジュニア目線で語ってみた",
       "url": "https://zenn.dev/satto_workspace/articles/fb42320d69f5d6",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 13:08:44 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-5b4bac660e",
@@ -6836,13 +6836,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 125,
+      "score": 130,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 125
+      "hatena_count": 130
     },
     {
       "id": "zenn-3ebb3b9510",
