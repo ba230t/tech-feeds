@@ -1,9 +1,9 @@
 {
   "month": "2026-12",
-  "total_articles": 467,
+  "total_articles": 479,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n3. E2EをAIに丸投げする前の整備\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. 今年使ったGo周りの技術スタック",
   "source_counts": {
-    "sns": 396,
+    "sns": 408,
     "jpcert": 56,
     "ipa": 5,
     "techracho": 10
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 152,
+      "score": 153,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 152
+      "hatena_count": 153
     },
     {
       "id": "zenn-094b6f34a6",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 105,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 105
+      "hatena_count": 106
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -216,6 +216,34 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-e7d91dc848",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
+      "hatena_count": 4
+    },
+    {
+      "id": "zenn-37f16b7eb9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "GitHub の新機能 PR artifacts を色々試してみた",
+      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -245,20 +273,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-37f16b7eb9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub の新機能 PR artifacts を色々試してみた",
-      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -285,21 +299,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
