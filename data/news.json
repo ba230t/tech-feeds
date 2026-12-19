@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:33:05.046541+00:00",
+  "updated_at": "2026-12-19T09:04:42.056430+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,20 +6664,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-38cdbb6e82",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unityでニューラルシェーディングを実装してみた",
-      "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 02:27:36 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-e24c72a735",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6734,6 +6720,20 @@
       "hatena_count": 106
     },
     {
+      "id": "zenn-51f9a2405b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-47df2175e1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6753,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6774,6 +6774,20 @@
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-fb084fa5fd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "大規模言語モデル(Noetra-110B)の開発：事前学習と長いコンテキストへの対応",
+      "url": "https://zenn.dev/noetra_techblog/articles/8636c4606ff271",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:54:32 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-f53e702afb",
@@ -6809,27 +6823,13 @@
       "sub_source": "Zenn",
       "title": "イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと",
       "url": "https://zenn.dev/port_inc/articles/322c17e0690a14",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 00:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-e7d91dc848",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
-      "hatena_count": 4
+      "hatena_count": 1
     },
     {
       "id": "zenn-73c526362d",
@@ -6837,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-1e5e412d5f",

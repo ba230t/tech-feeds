@@ -135,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-2c36eed8cb",
@@ -202,6 +202,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-0ffecfd276",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-f53e702afb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -213,20 +227,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-e7d91dc848",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
       "hatena_count": 4
     },
     {
@@ -259,20 +259,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-0ffecfd276",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -299,6 +285,21 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],
