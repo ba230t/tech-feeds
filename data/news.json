@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:32:32.074260+00:00",
+  "updated_at": "2026-12-19T16:04:33.372704+00:00",
   "count": 500,
   "items": [
     {
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "zenn-48d30fae16",
@@ -6907,13 +6907,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 159,
+      "score": 160,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 159
+      "hatena_count": 160
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6935,13 +6935,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 22,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 22
+      "hatena_count": 25
     },
     {
       "id": "techracho-60ccf7d64a",
