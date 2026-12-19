@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 60,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 60
+      "hatena_count": 65
     },
     {
       "id": "techracho-10e1220cbf",
@@ -115,6 +115,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-47df2175e1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
+      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 04:25:45 GMT",
+      "hatena_count": 36
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -127,20 +141,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 33
-    },
-    {
-      "id": "zenn-47df2175e1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 04:25:45 GMT",
       "hatena_count": 33
     },
     {
