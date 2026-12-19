@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 99,
+      "score": 100,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 99
+      "hatena_count": 100
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 79,
+      "score": 80,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 79
+      "hatena_count": 80
     },
     {
       "id": "zenn-30af845763",
@@ -106,13 +106,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -231,17 +231,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-e7d91dc848",
+      "id": "zenn-0ffecfd276",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
       "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
+      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
       "hatena_count": 3
     },
     {
@@ -274,20 +274,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-0ffecfd276",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
@@ -299,6 +285,21 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],

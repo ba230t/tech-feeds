@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:07:12.221053+00:00",
+  "updated_at": "2026-12-19T06:36:14.234362+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-e24c72a735",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 11:38:19 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-424dc13aae",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6697,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 99,
+      "score": 100,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 99
+      "hatena_count": 100
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6725,27 +6739,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 42
-    },
-    {
-      "id": "zenn-94ed2d63a5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "（Lean入門）証明が通っても、実装が正しいとは限らない",
-      "url": "https://zenn.dev/knih/articles/fb3edb9ab48c4e",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:05:11 GMT",
-      "hatena_count": 1
+      "hatena_count": 43
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6753,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6818,18 +6818,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e7d91dc848",
+      "id": "zenn-558f8369e8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
-      "score": 3,
+      "title": "イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと",
+      "url": "https://zenn.dev/port_inc/articles/322c17e0690a14",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
-      "hatena_count": 3
+      "date": "Fri, 18 Dec 2026 00:00:06 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-73c526362d",
@@ -6893,13 +6893,13 @@
       "sub_source": "Zenn",
       "title": "自作RDBで学ぶストレージ管理",
       "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 79,
+      "score": 80,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 79
+      "hatena_count": 80
     },
     {
       "id": "zenn-37f16b7eb9",
