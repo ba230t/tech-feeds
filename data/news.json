@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:34:38.403506+00:00",
+  "updated_at": "2026-12-19T02:06:02.564184+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 72,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 72
+      "hatena_count": 79
     },
     {
       "id": "zenn-47df2175e1",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 35,
+      "score": 36,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 35
+      "hatena_count": 36
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6809,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 14,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 14
+      "hatena_count": 15
     },
     {
       "id": "zenn-1e5e412d5f",
@@ -6823,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 148,
+      "score": 149,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 148
+      "hatena_count": 149
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6907,13 +6907,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 4,
+      "score": 7,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 4
+      "hatena_count": 7
     },
     {
       "id": "zenn-30af845763",
