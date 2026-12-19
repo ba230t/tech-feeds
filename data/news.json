@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:32:49.939367+00:00",
+  "updated_at": "2026-12-19T18:05:13.192752+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-dcc4455f0c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ceph から学ぶストレージ入門",
+      "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 12:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-8776588c94",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6692,6 +6706,34 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-a12957f934",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 16:02:33 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-230daca98b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "VPNをプロトコルレベルで理解する",
+      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 15:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e24c72a735",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6706,32 +6748,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-424dc13aae",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Rustでホットリロードを実現する仕組みを追う",
-      "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 09:40:47 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-653dadbde6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-48d30fae16",
@@ -6760,20 +6788,6 @@
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
       "hatena_count": 120
-    },
-    {
-      "id": "zenn-51f9a2405b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
-      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-47df2175e1",
@@ -6916,32 +6930,18 @@
       "hatena_count": 160
     },
     {
-      "id": "zenn-3ebb3b9510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自作RDBで学ぶストレージ管理",
-      "url": "https://zenn.dev/sumasate_tec/articles/learn-rdb-storage-management",
-      "score": 80,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 05:18:08 GMT",
-      "hatena_count": 80
-    },
-    {
       "id": "zenn-2c36eed8cb",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "techracho-60ccf7d64a",
