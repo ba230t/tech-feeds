@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T22:32:44.084215+00:00",
+  "updated_at": "2026-12-19T23:04:08.819516+00:00",
   "count": 500,
   "items": [
     {
@@ -6680,6 +6680,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-147811fe99",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "M5Stack との蜜月を目指して",
+      "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 07:46:48 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-8776588c94",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6755,13 +6769,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 27,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 27
+      "hatena_count": 32
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6797,13 +6811,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 25
+      "hatena_count": 26
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6930,20 +6944,6 @@
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
       "hatena_count": 80
-    },
-    {
-      "id": "zenn-2c36eed8cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今年使ったGo周りの技術スタック",
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 29,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 29
     },
     {
       "id": "techracho-60ccf7d64a",
