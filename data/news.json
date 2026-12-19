@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:03:58.672587+00:00",
+  "updated_at": "2026-12-19T11:33:11.705109+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 111,
+      "score": 113,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 111
+      "hatena_count": 113
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6739,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6809,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "イラストシステムをClaudeでツール化して、任せたこと、任せなかったこと",
       "url": "https://zenn.dev/port_inc/articles/322c17e0690a14",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 00:00:06 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-e7d91dc848",
@@ -6921,13 +6921,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 14,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 14
+      "hatena_count": 15
     },
     {
       "id": "zenn-30af845763",
