@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 467,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n3. E2EをAIに丸投げする前の整備\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. 今年使ったGo周りの技術スタック",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (7件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n3. AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった\n\n4. E2EをAIに丸投げする前の整備\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n7. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (2件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理",
   "source_counts": {
     "sns": 396,
     "jpcert": 56,
@@ -49,13 +49,27 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 93,
+      "score": 94,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 93
+      "hatena_count": 94
+    },
+    {
+      "id": "zenn-7f041423f5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "score": 80,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
+      "hatena_count": 80
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -106,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -135,13 +149,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-2c36eed8cb",
@@ -217,6 +231,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-653dadbde6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-e7d91dc848",
       "source": "sns",
       "sub_source": "Zenn",
@@ -260,20 +288,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-653dadbde6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-0ffecfd276",
       "source": "sns",
       "sub_source": "Zenn",
@@ -285,21 +299,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
     }
   ],

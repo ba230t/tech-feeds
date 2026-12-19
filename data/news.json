@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:33:22.729267+00:00",
+  "updated_at": "2026-12-19T05:04:23.848988+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 93,
+      "score": 94,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 93
+      "hatena_count": 94
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6725,27 +6725,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 39
-    },
-    {
-      "id": "zenn-94ed2d63a5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "（Lean入門）証明が通っても、実装が正しいとは限らない",
-      "url": "https://zenn.dev/knih/articles/fb3edb9ab48c4e",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:05:11 GMT",
-      "hatena_count": 1
+      "hatena_count": 40
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6767,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
       "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-fb084fa5fd",
@@ -6837,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-1e5e412d5f",
@@ -6942,6 +6928,20 @@
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
       "hatena_count": 76
+    },
+    {
+      "id": "zenn-7f041423f5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
+      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
+      "score": 80,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
+      "hatena_count": 80
     },
     {
       "id": "techracho-60ccf7d64a",
