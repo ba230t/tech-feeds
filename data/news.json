@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:33:11.705109+00:00",
+  "updated_at": "2026-12-19T12:05:59.015645+00:00",
   "count": 500,
   "items": [
     {
@@ -6664,6 +6664,34 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-8776588c94",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "人に見せるREADMEをもっとリッチにしよう",
+      "url": "https://zenn.dev/9me/articles/a56f10b524878f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 03:59:45 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-38cdbb6e82",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Unityでニューラルシェーディングを実装してみた",
+      "url": "https://zenn.dev/romgameclient/articles/f5058db7c280d6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 02:27:36 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e24c72a735",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6675,20 +6703,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 11:38:19 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-424dc13aae",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Rustでホットリロードを実現する仕組みを追う",
-      "url": "https://zenn.dev/uniquevision/articles/e1509097c79e8d",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 09:40:47 GMT",
       "hatena_count": 1
     },
     {
@@ -6753,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6900,20 +6914,6 @@
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
       "hatena_count": 80
-    },
-    {
-      "id": "zenn-37f16b7eb9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "GitHub の新機能 PR artifacts を色々試してみた",
-      "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:54:45 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-2c36eed8cb",
