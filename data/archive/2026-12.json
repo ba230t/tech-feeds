@@ -149,13 +149,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "techracho-ee4018c786",
@@ -246,6 +246,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-a12957f934",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 16:02:33 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
@@ -287,21 +301,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "ipa-48b05e3be3",
-      "source": "ipa",
-      "title": "PHPの脆弱性対策について（2026年12月）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-18T00:00:00+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
