@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:06:02.564184+00:00",
+  "updated_at": "2026-12-19T02:33:00.247675+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 79,
+      "score": 86,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 79
+      "hatena_count": 86
     },
     {
       "id": "zenn-47df2175e1",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6935,13 +6935,13 @@
       "sub_source": "Zenn",
       "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
       "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 79,
+      "score": 80,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 79
+      "hatena_count": 80
     },
     {
       "id": "techracho-60ccf7d64a",
