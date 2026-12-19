@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:32:56.089644+00:00",
+  "updated_at": "2026-12-19T06:07:12.221053+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,27 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 96,
+      "score": 99,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 96
+      "hatena_count": 99
+    },
+    {
+      "id": "zenn-51f9a2405b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-47df2175e1",
@@ -6711,13 +6725,27 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 40,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 40
+      "hatena_count": 42
+    },
+    {
+      "id": "zenn-94ed2d63a5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "（Lean入門）証明が通っても、実装が正しいとは限らない",
+      "url": "https://zenn.dev/knih/articles/fb3edb9ab48c4e",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 03:05:11 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6874,20 +6902,6 @@
       "hatena_count": 79
     },
     {
-      "id": "zenn-9ec5b53218",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 21
-    },
-    {
       "id": "zenn-37f16b7eb9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6928,20 +6942,6 @@
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-7f041423f5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 80,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 80
     },
     {
       "id": "techracho-60ccf7d64a",
