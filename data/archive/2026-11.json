@@ -1,9 +1,8 @@
 {
   "month": "2026-11",
-  "total_articles": 14,
+  "total_articles": 8,
   "summary": "# 2026-11の技術動向レポート\n\n**セキュリティ動向 (8件)**\n\n1. NGINXの複数の脆弱性対策について（CVE-2026-123007、CVE-2026-123633等）\n\n2. Oracle Java の脆弱性対策について(2026年11月)\n\n3. 更新：PHPの脆弱性対策について(CVE-2026-109618、CVE-2026-109619：PHP2shell)\n\n4. 【事前準備のお願い】PHPのセキュリティリリース公開予定について（11月）\n\n5. VMware製品の脆弱性対策について(CVE-2026-123890)\n\n6. 「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）\n\n7. PHPの脆弱性対策について（2026年11月）\n\n8. Microsoft 製品の脆弱性対策について(2026年11月)",
   "source_counts": {
-    "sns": 6,
     "ipa": 8
   },
   "severity_counts": {
@@ -129,90 +128,6 @@
       "severity": "medium",
       "date": "2026-11-11T00:00:00+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-85eeccfa4c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "次にAIを使って開発するときに自分がやること",
-      "url": "https://qiita.com/k4nd4/items/c58356462e418da8c31a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:10:25+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0433cb5066",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "文章校正ツール「Typoless」〜カスタム辞書の苦悩〜",
-      "url": "https://qiita.com/kazama-k1/items/cfd59946f68706a01d8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:10:13+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0b3d8d3994",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIが絶対にわからないことをどう伝えるか ― コーヒー焙煎編",
-      "url": "https://qiita.com/tomoma2/items/fc650d475b98a76468cb?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:42+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6984621da9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ブラウザだけで SD-WAN・SSE・SCC・CCC の実機連携を遊び尽くす「SASE 体験ツアー」を作ってみた",
-      "url": "https://qiita.com/KoheiYamashita1/items/e3b54fad52e298892747?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:38+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-f7d10a1246",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Pythonで地震を解析するならObsPy。地震波形の取得から可視化・周波数解析まで",
-      "url": "https://qiita.com/kkqiitasystemi/items/ff60abdf6381b36ec3ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:11+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c087eac629",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "CLAUDE.md は「令和の Excel マクロ」だった",
-      "url": "https://qiita.com/TaichiYamasaki/items/9226c32f8877616722e7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-01T07:09:03+09:00",
-      "hatena_count": 0
     }
   ],
   "security_highlights": []
