@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 86,
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 86
+      "hatena_count": 91
     },
     {
       "id": "zenn-7f041423f5",
@@ -120,13 +120,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 37,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 37
+      "hatena_count": 38
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -177,13 +177,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "techracho-ee4018c786",
@@ -216,6 +216,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-f53e702afb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -228,20 +242,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
       "hatena_count": 3
     },
     {
