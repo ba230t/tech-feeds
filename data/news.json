@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:05:10.986934+00:00",
+  "updated_at": "2026-12-19T04:33:22.729267+00:00",
   "count": 500,
   "items": [
     {
@@ -6734,6 +6734,20 @@
       "hatena_count": 39
     },
     {
+      "id": "zenn-94ed2d63a5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "（Lean入門）証明が通っても、実装が正しいとは限らない",
+      "url": "https://zenn.dev/knih/articles/fb3edb9ab48c4e",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 03:05:11 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-0ffecfd276",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6837,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 150,
+      "score": 152,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 150
+      "hatena_count": 152
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6907,13 +6921,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 9
+      "hatena_count": 10
     },
     {
       "id": "zenn-30af845763",
@@ -6928,20 +6942,6 @@
       ],
       "date": "Wed, 16 Dec 2026 03:00:06 GMT",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-7f041423f5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにAWS CLIを実行させるときaws sso loginのprofileさえ制限すれば安心だと思っていたがそんなことはなかった",
-      "url": "https://zenn.dev/genda_jp/articles/62d965b8a9fc1c",
-      "score": 80,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 14 Dec 2026 00:30:05 GMT",
-      "hatena_count": 80
     },
     {
       "id": "techracho-60ccf7d64a",
