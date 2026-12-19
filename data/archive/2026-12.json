@@ -116,6 +116,20 @@
       "hatena_count": 29
     },
     {
+      "id": "zenn-653dadbde6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
+      "hatena_count": 23
+    },
+    {
       "id": "zenn-0ffecfd276",
       "source": "sns",
       "sub_source": "Zenn",
@@ -128,20 +142,6 @@
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
       "hatena_count": 23
-    },
-    {
-      "id": "zenn-653dadbde6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 22,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 22
     },
     {
       "id": "zenn-73c526362d",
