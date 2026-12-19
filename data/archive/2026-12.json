@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 479,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n3. E2EをAIに丸投げする前の整備\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. 今年使ったGo周りの技術スタック",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる\n\n2. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n3. E2EをAIに丸投げする前の整備\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 自作RDBで学ぶストレージ管理\n\n3. 今年使ったGo周りの技術スタック\n\n4. ECS Fargate の踏み台に移行した話",
   "source_counts": {
     "sns": 408,
     "jpcert": 56,
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 115,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 115
+      "hatena_count": 118
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -130,6 +130,34 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-2c36eed8cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今年使ったGo周りの技術スタック",
+      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
+      "score": 21,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
+      "hatena_count": 21
+    },
+    {
+      "id": "zenn-0ffecfd276",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ECS Fargate の踏み台に移行した話",
+      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
+      "score": 20,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
+      "hatena_count": 20
+    },
+    {
       "id": "zenn-73c526362d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -142,34 +170,6 @@
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
       "hatena_count": 20
-    },
-    {
-      "id": "zenn-2c36eed8cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今年使ったGo周りの技術スタック",
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 19,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 19
-    },
-    {
-      "id": "zenn-0ffecfd276",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 17,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 17
     },
     {
       "id": "zenn-653dadbde6",

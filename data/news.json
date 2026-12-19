@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:32:57.005115+00:00",
+  "updated_at": "2026-12-19T14:04:12.360680+00:00",
   "count": 500,
   "items": [
     {
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 115,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 115
+      "hatena_count": 118
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6767,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 17,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 17
+      "hatena_count": 20
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6921,13 +6921,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 19,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 19
+      "hatena_count": 21
     },
     {
       "id": "zenn-30af845763",
