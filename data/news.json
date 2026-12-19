@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:33:12.154426+00:00",
+  "updated_at": "2026-12-19T04:05:10.986934+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,27 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 91,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 91
+      "hatena_count": 93
+    },
+    {
+      "id": "zenn-51f9a2405b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-47df2175e1",
@@ -6711,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 38,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 38
+      "hatena_count": 39
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6725,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-d1b32c1b64",
@@ -6823,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
       "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
-      "score": 149,
+      "score": 150,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 14:04:30 GMT",
-      "hatena_count": 149
+      "hatena_count": 150
     },
     {
       "id": "zenn-9ad5845f51",
@@ -6851,13 +6865,13 @@
       "sub_source": "Zenn",
       "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
       "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 153,
+      "score": 155,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 153
+      "hatena_count": 155
     },
     {
       "id": "zenn-3ebb3b9510",
@@ -6872,20 +6886,6 @@
       ],
       "date": "Thu, 17 Dec 2026 05:18:08 GMT",
       "hatena_count": 79
-    },
-    {
-      "id": "zenn-9ec5b53218",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "HCP Terraform のインシデントを受けて、やっておいて良かったこと、やっておけば良かったこと",
-      "url": "https://zenn.dev/aishift/articles/4cca1dab7c3ee6",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 03:00:09 GMT",
-      "hatena_count": 21
     },
     {
       "id": "zenn-37f16b7eb9",
@@ -6907,13 +6907,13 @@
       "sub_source": "Zenn",
       "title": "今年使ったGo周りの技術スタック",
       "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-30af845763",
