@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 144,
+      "score": 149,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 144
+      "hatena_count": 149
     },
     {
       "id": "zenn-094b6f34a6",
@@ -203,6 +203,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-d1b2dded85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-dcc4455f0c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -243,20 +257,6 @@
       ],
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-d1b2dded85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
-      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
       "hatena_count": 2
     },
     {
