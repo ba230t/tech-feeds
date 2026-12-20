@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T17:04:49.372034+00:00",
+  "updated_at": "2026-12-20T17:32:55.794602+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 133,
+      "score": 137,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 133
+      "hatena_count": 137
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6807,13 +6807,13 @@
       "sub_source": "Zenn",
       "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
       "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 16:02:33 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-230daca98b",
@@ -6891,13 +6891,13 @@
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-f53e702afb",
