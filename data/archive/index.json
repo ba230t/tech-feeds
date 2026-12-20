@@ -3,7 +3,7 @@
     {
       "month": "2026-12",
       "total_articles": 485,
-      "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (4件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. ECS Fargate の踏み台に移行した話\n\n3. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n4. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (4件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n3. ECS Fargate の踏み台に移行した話\n\n4. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "file": "2026-12.json",
       "html_file": "2026-12.html",
       "compressed": false
