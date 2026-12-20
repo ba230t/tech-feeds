@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 64,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 64
+      "hatena_count": 65
     },
     {
       "id": "zenn-47df2175e1",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 50,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 50
+      "hatena_count": 51
     },
     {
       "id": "techracho-10e1220cbf",
@@ -160,6 +160,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-ef2c67d1fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-f53e702afb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -186,20 +200,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-ef2c67d1fa",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
-      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
       "hatena_count": 3
     },
     {
