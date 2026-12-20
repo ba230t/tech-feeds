@@ -1,7 +1,147 @@
 {
-  "updated_at": "2026-12-20T08:05:44.387598+00:00",
+  "updated_at": "2026-12-20T08:32:47.554507+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-79c4f163a1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんなでおしゃべりクソ野郎になろう 〜 Speaking能力アゲアゲ会のご紹介",
+      "url": "https://qiita.com/rmrf/items/20c6cb5f457bd52b9a46?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T14:53:45+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-350ed73fda",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Reactで作ったシンプルな学習記録アプリをTypeScript, TailwindCSSを入れて改修した",
+      "url": "https://qiita.com/taki-umi/items/b1ae1dbb16afa9f3a093?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T13:43:38+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d6f367df6f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "[React] react-hook-form の初期値設定について(defaultValues or values)",
+      "url": "https://qiita.com/taki-umi/items/436217d1038a1a724e71?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T12:04:47+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-04473a26b3",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "その無茶ぶり、RがGISで解決します！",
+      "url": "https://qiita.com/kenkenvw/items/788a8ab0a2b964b8cb1f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T11:39:49+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-b7d311e06c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "OpenAI SDKのリトライ重複で料金が掛け算になる問題を、呼び出し予算で止める",
+      "url": "https://qiita.com/takumi_engineer/items/fb03a1bb528ec8771d3d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T09:00:17+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d297cbe27c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AXはDXの次ではない｜CWBJメンバーの「AXエバンジェリスト講座2026」受講記",
+      "url": "https://qiita.com/makinono/items/174f0e9e3d780c0dd692?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:57:48+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-02e87485bf",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "自作言語 Palanの紹介",
+      "url": "https://qiita.com/tosyama/items/562ae3ac590a9738e2fd?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:55:52+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4a870d5630",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIは人間の感性を拡張できるのか？ ― AIと踊って、蒙古タンメンに負けた話",
+      "url": "https://qiita.com/rihoyasui/items/e5fb694cb3a8f1332df4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:08:57+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-dbc3b29654",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot で業務の「効率」だけでなく「質」を上げられた、私の使い方と感謝を伝えたい",
+      "url": "https://qiita.com/ikageso17g/items/8fd415b01ad4ed2f727f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:08:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-7178a0bdbf",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Issue status と Project の Status、同期する？ しない？ Sync with issue status の使い分けと Repository boards 運用",
+      "url": "https://qiita.com/shahin0809/items/4327ce02f7a1b675d1af?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T03:28:53+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-405891dfa1",
       "source": "sns",
@@ -29,6 +169,35 @@
         "Qiita"
       ],
       "date": "2026-12-19T23:25:30+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6bff386371",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CVE を見つけたとき、周りに何を伝えればいいのか調べてみた",
+      "url": "https://qiita.com/11akajet/items/16f9ecf9b39cf4ca7710?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T22:47:04+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5a5ff89e55",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "パスワードをハッシュ化して保存する理由とsaltの役割",
+      "url": "https://qiita.com/keikeigo/items/dd54c1c5524ef3a9f979?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T21:15:22+09:00",
       "hatena_count": 0
     },
     {
@@ -71,6 +240,20 @@
         "Qiita"
       ],
       "date": "2026-12-19T17:47:58+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-8372377e97",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "JISSENの志合宿に参加して",
+      "url": "https://qiita.com/J-T_ky2g/items/6be8746b8939f6f9d256?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T17:37:10+09:00",
       "hatena_count": 0
     },
     {
@@ -609,6 +792,20 @@
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-8164701958",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "セキュリティ対策って何から始めたらいいか",
+      "url": "https://qiita.com/suzuki-y3266/items/b2a8b2b824333f8fcbca?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T21:40:37+09:00",
+      "hatena_count": 0
     },
     {
       "id": "qiita-6c3ae14c7e",
@@ -6240,207 +6437,6 @@
       "hatena_count": 0
     },
     {
-      "id": "jpcert-c5a2620bf0",
-      "source": "jpcert",
-      "title": "Weekly Report: Ghostscriptに解放済みメモリの使用の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#11",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-aa268a339a",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のElastic製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#12",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-34f1622b0d",
-      "source": "jpcert",
-      "title": "Weekly Report: Google Chromeに不適切な入力検証の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#13",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-32d1a45d5e",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のHPE製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#14",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-349351aca2",
-      "source": "jpcert",
-      "title": "Weekly Report: JPCERT/CCが「TSUBAMEレポート Overflow（2026年7-9月）」を公開",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#15",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ed63d0313d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Zend_Dateは、ロケールを指定しないとブラウザの言語に合わせて日付を読む",
-      "url": "https://qiita.com/nkp25/items/b108590f8a87f13ec7d2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:08:19+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-57a0a1d1b9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI ハーネスエンジニアリングを実践してAI開発の品質を検証みました",
-      "url": "https://qiita.com/magic10r/items/0c0b6b1a68e4af6e0c5e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:08:04+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-db9266e049",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Muse飲みやってみた【人間主権喪失】",
-      "url": "https://qiita.com/kusa_wall/items/10fb9a2b0a10fe2fa16e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:06:55+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-620676a5e4",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "探索的テストを「ツアー×セッションベースドテスト×AI」で仕組み化してみた話",
-      "url": "https://qiita.com/ISummer/items/b05a8739d6f690527d1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:05:59+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a0948f0fd7",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "StackChanに𝕏のDMが届いたことを教えてもらいたい！",
-      "url": "https://qiita.com/Kaitou/items/5a0ba79667924eb03f17?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:05:36+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c121d33570",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "なぜReactの公式ドキュメントにHTML要素が載っているのか",
-      "url": "https://qiita.com/uhyo/items/5c9a240f4c6256188090?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:05:10+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b8194ee2f6",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Claude Code に作業ログを書かせて、日報と工数入力をプリザンターで自動化した",
-      "url": "https://qiita.com/implem-mashiko/items/93355e87e53169a62565?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T07:04:57+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-67d79d0697",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIも読む前提で考えるADR - なぜそうしたのか？を残すために",
-      "url": "https://qiita.com/fujithuro/items/207ecbfdaa31982b3772?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T06:01:00+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-92f27953ae",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "文化祭で1600人が利用する入場システムでログイン障害が起きたお話",
-      "url": "https://qiita.com/rpiuser1923/items/03f55c2e850999d06230?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T02:46:26+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-176dbc741a",
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
@@ -6806,32 +6802,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e24c72a735",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
-      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 11:38:19 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-653dadbde6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 62,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 62
+      "hatena_count": 63
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6846,6 +6828,20 @@
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
       "hatena_count": 125
+    },
+    {
+      "id": "zenn-51f9a2405b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
+      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-47df2175e1",

@@ -3,16 +3,16 @@
   "total_articles": 485,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. ECS Fargate の踏み台に移行した話\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
-    "sns": 414,
-    "jpcert": 56,
+    "sns": 419,
+    "jpcert": 51,
     "ipa": 5,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 12,
+    "high": 13,
     "critical": 1,
     "medium": 5,
-    "info": 50
+    "info": 45
   },
   "top_articles": [
     {
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 62,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 62
+      "hatena_count": 63
     },
     {
       "id": "zenn-47df2175e1",
@@ -246,20 +246,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-e24c72a735",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
-      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 11:38:19 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
@@ -302,6 +288,20 @@
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-f1a3a2ca11",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
+      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:10:40+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
@@ -317,6 +317,21 @@
         "Qiita"
       ],
       "date": "2026-12-20T01:29:33+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6bff386371",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CVE を見つけたとき、周りに何を伝えればいいのか調べてみた",
+      "url": "https://qiita.com/11akajet/items/16f9ecf9b39cf4ca7710?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T22:47:04+09:00",
       "severity": "high",
       "hatena_count": 0
     },
