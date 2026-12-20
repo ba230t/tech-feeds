@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:06:17.949266+00:00",
+  "updated_at": "2026-12-20T14:32:47.652082+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 72,
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 72
+      "hatena_count": 91
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6835,13 +6835,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 125,
+      "score": 126,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 125
+      "hatena_count": 126
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6886,18 +6886,18 @@
       "hatena_count": 30
     },
     {
-      "id": "zenn-d1b32c1b64",
+      "id": "zenn-f53e702afb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "score": 2,
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 18 Dec 2026 01:55:42 GMT",
-      "hatena_count": 2
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-9765c4480e",
@@ -6919,13 +6919,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMのコーディングエージェントを試してみた",
       "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 21,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 21
+      "hatena_count": 22
     },
     {
       "id": "zenn-5b4bac660e",
