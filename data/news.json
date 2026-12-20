@@ -1,7 +1,105 @@
 {
-  "updated_at": "2026-12-20T20:05:11.843757+00:00",
+  "updated_at": "2026-12-20T20:34:12.850038+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-0f2290b37c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot code review が GA：Adaptive / Max の費用、30% オフ、1/14 の既定値変更、重大度フィルター",
+      "url": "https://qiita.com/shahin0809/items/77113e4d4123c4375dba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T03:38:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-bc5dd5ca2c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Google Cloud】AWSの感覚で触るとずれる！プロジェクト・API・VPC・IAMの違い早見表",
+      "url": "https://qiita.com/KyoyaNishida/items/12528d550cf92a24f678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T01:14:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4e7b1e6373",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Power BIの「担当者が異動すると更新が止まる」問題をWorkspace Identityで解決したい",
+      "url": "https://qiita.com/k_maki/items/c9956e6ec42a3b26b91b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T17:58:27+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-be5806d5f2",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Oracle AI Database@マルチクラウド】3つの認定で比較したクラウドとの繋ぎ方",
+      "url": "https://qiita.com/KyoyaNishida/items/ba8cb9222d6af6dfed5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T16:57:42+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-ccdbfaa68d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "手書きでプログラミングしてみた",
+      "url": "https://qiita.com/k-morita412/items/e63b6984d01d67fef67a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T15:59:32+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6879b23a40",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Databricksのゴールドレイヤーでは何をするのか",
+      "url": "https://qiita.com/yomogi_enginner/items/c5c61619c0af35e0fd5f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T15:50:58+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-0c09a9e674",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "君たちはどうTRIMるか ― Amazon EBS Adaptive VolumesのTRIMと性能負荷を実機で測定してみた",
+      "url": "https://qiita.com/hachi3tsu/items/e865de8fd63838347d18?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T15:26:16+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-79c4f163a1",
       "source": "sns",
@@ -31,6 +129,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-aa1557c55e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CopilotライセンスなしでWork IQ APIをPowerShellから叩いてみた",
+      "url": "https://qiita.com/DaddyDaddy/items/eb3987107d64c0833749?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T12:32:50+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-d6f367df6f",
       "source": "sns",
       "sub_source": "Qiita",
@@ -56,6 +168,20 @@
         "Qiita"
       ],
       "date": "2026-12-20T11:39:49+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-664f5406b1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【非エンジニア向け】Slackの名前に休暇情報を自動で書く仕組み",
+      "url": "https://qiita.com/sh-kimura1106/items/96e2fb7c165b6fdb4e1c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T11:27:45+09:00",
       "hatena_count": 0
     },
     {
@@ -126,6 +252,34 @@
         "Qiita"
       ],
       "date": "2026-12-20T07:08:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-224546fe61",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "野良プロダクトエンジニアとして生きる",
+      "url": "https://qiita.com/s_satoh/items/e1716d65c93ec70e6498?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:05:38+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-82838af701",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "［構成図と比較表で見る］Bedrock AgentCoreで動くAIエージェントのセキュリティ機能のまとめ",
+      "url": "https://qiita.com/j2-yano/items/41da4a4b2ed1740de097?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:03:50+09:00",
       "hatena_count": 0
     },
     {
@@ -268,6 +422,20 @@
         "Qiita"
       ],
       "date": "2026-12-19T15:56:50+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5c551f6b96",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "なぜAI駆動開発の実戦派は一周回って「ビルドなし・Vanilla JS」を選ぶのか──仕様は固めて実装は引き算するGoogle本国流の最適解",
+      "url": "https://qiita.com/Pulsar-K/items/8e34d397088a9caf2d05?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-19T14:32:36+09:00",
       "hatena_count": 0
     },
     {
@@ -6259,184 +6427,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-e429f08f4d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Obsidianを何に使ってんの？",
-      "url": "https://qiita.com/baclam/items/1b6c91f4249127b314d4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T10:09:02+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-02b2a4ebc6",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "日本新聞協会技術委員会賞を受賞したので、文字起こしサービス「ALOFA」を自慢させてください！",
-      "url": "https://qiita.com/yamaguchi-m25/items/5e1fdb9f1b4e572b3b0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-02T09:58:58+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-94f55a253f",
-      "source": "jpcert",
-      "title": "Weekly Report: GeoServerに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#1",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-68242f7f2a",
-      "source": "jpcert",
-      "title": "Weekly Report: Drupal coreに例外的状況に対する確認が不適切である脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#2",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-a96b50fe66",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のJenkinsプラグインに脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#3",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-9e208e1201",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のMozilla製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#4",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-6e993b9731",
-      "source": "jpcert",
-      "title": "Weekly Report: Apache Tomcatに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#5",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-1d461e2a9b",
-      "source": "jpcert",
-      "title": "Weekly Report: OpenSSLに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#6",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-72041a403a",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のVMware製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#7",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-549dc3a509",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のASUS製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#8",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-59782ae0e9",
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のAdobe製品に脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#9",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-1eed38f7bf",
-      "source": "jpcert",
-      "title": "Weekly Report: Hex.pmに信頼できないデータのデシリアライゼーションの脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261202.html#10",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-02T09:07+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-176dbc741a",
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
@@ -6667,13 +6657,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 149,
+      "score": 157,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 149
+      "hatena_count": 157
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6695,13 +6685,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-dcc4455f0c",
