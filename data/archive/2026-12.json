@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 485,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. 今年使ったGo周りの技術スタック\n\n3. ECS Fargate の踏み台に移行した話",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. ECS Fargate の踏み台に移行した話\n\n3. Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
   "source_counts": {
     "sns": 414,
     "jpcert": 56,
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 122,
+      "score": 123,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 122
+      "hatena_count": 123
     },
     {
       "id": "zenn-47df2175e1",
@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 40,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 40
+      "hatena_count": 46
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -102,32 +102,18 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-2c36eed8cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今年使ったGo周りの技術スタック",
-      "url": "https://zenn.dev/aqyuki/articles/2026-go-tech-stack",
-      "score": 29,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 01:01:59 GMT",
-      "hatena_count": 29
-    },
-    {
       "id": "zenn-0ffecfd276",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "ECS Fargate の踏み台に移行した話",
       "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 26,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 26
+      "hatena_count": 27
     },
     {
       "id": "zenn-73c526362d",
@@ -301,6 +287,20 @@
         "Qiita"
       ],
       "date": "2026-12-17T07:10:40+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f79e8bd656",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:06:46+09:00",
       "hatena_count": 1
     }
   ],
