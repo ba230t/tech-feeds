@@ -160,6 +160,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-f53e702afb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -229,20 +243,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 16:02:33 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-e24c72a735",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
-      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 11:38:19 GMT",
       "hatena_count": 2
     },
     {
