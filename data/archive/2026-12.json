@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 124,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 124
+      "hatena_count": 125
     },
     {
       "id": "zenn-653dadbde6",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 53,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 53
+      "hatena_count": 55
     },
     {
       "id": "zenn-47df2175e1",
@@ -174,6 +174,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-e7d91dc848",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
+      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -287,20 +301,6 @@
         "Qiita"
       ],
       "date": "2026-12-17T07:10:40+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f79e8bd656",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
-      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:06:46+09:00",
       "hatena_count": 1
     }
   ],
