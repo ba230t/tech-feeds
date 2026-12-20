@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T21:32:49.417594+00:00",
+  "updated_at": "2026-12-20T22:07:34.939625+00:00",
   "count": 500,
   "items": [
     {
@@ -6657,13 +6657,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 157,
+      "score": 176,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 157
+      "hatena_count": 176
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6671,13 +6671,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 3,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 3
+      "hatena_count": 6
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6685,13 +6685,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 21,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 21
+      "hatena_count": 23
     },
     {
       "id": "zenn-dcc4455f0c",
@@ -6825,13 +6825,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 66,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 66
+      "hatena_count": 67
     },
     {
       "id": "zenn-094b6f34a6",

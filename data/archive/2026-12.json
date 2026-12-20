@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 485,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
   "source_counts": {
     "sns": 429,
     "jpcert": 41,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 157,
+      "score": 176,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 157
+      "hatena_count": 176
     },
     {
       "id": "zenn-094b6f34a6",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 66,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 66
+      "hatena_count": 67
     },
     {
       "id": "zenn-47df2175e1",
@@ -116,6 +116,20 @@
       "hatena_count": 31
     },
     {
+      "id": "zenn-ef2c67d1fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
+      "hatena_count": 23
+    },
+    {
       "id": "zenn-73c526362d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -130,18 +144,18 @@
       "hatena_count": 22
     },
     {
-      "id": "zenn-ef2c67d1fa",
+      "id": "zenn-d1b2dded85",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
-      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 21,
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 21
+      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+      "hatena_count": 6
     },
     {
       "id": "techracho-ee4018c786",
@@ -200,20 +214,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-d1b2dded85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
-      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
       "hatena_count": 3
     },
     {
