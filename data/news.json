@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T14:32:47.652082+00:00",
+  "updated_at": "2026-12-20T15:04:20.676145+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 91,
+      "score": 103,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 91
+      "hatena_count": 103
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6681,13 +6681,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-dcc4455f0c",
@@ -6886,18 +6886,18 @@
       "hatena_count": 30
     },
     {
-      "id": "zenn-f53e702afb",
+      "id": "zenn-d1b32c1b64",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 4,
+      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
+      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 4
+      "date": "Fri, 18 Dec 2026 01:55:42 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-9765c4480e",
