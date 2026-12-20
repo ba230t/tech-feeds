@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T08:32:47.554507+00:00",
+  "updated_at": "2026-12-20T09:04:42.310710+00:00",
   "count": 500,
   "items": [
     {
@@ -146,7 +146,7 @@
       "id": "qiita-405891dfa1",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "「えっ？正規表現でメール検証...本当に大丈夫ですか？」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
       "url": "https://qiita.com/tamura__246/items/95114ac9a66185aeaec3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -6667,13 +6667,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-dcc4455f0c",
@@ -6802,18 +6802,32 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-e24c72a735",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
+      "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 11:38:19 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-653dadbde6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6849,13 +6863,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 51,
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 51
+      "hatena_count": 50
     },
     {
       "id": "zenn-0ffecfd276",
@@ -6884,20 +6898,6 @@
       ],
       "date": "Fri, 18 Dec 2026 01:55:42 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-9765c4480e",
