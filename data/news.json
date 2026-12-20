@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:33:23.639297+00:00",
+  "updated_at": "2026-12-20T05:04:28.102616+00:00",
   "count": 500,
   "items": [
     {
@@ -6666,18 +6666,46 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-dcc4455f0c",
+      "id": "zenn-ef2c67d1fa",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Ceph から学ぶストレージ入門",
-      "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 19 Dec 2026 12:00:05 GMT",
+      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-dcc4455f0c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ceph から学ぶストレージ入門",
+      "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 12:00:05 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-35c9c67d29",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "複数プロジェクトを並行で回すときに意識していたこと",
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 11:41:33 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-25139d6ecd",
@@ -6783,13 +6811,13 @@
       "sub_source": "Zenn",
       "title": "Cloudflare Workers で、VPC も API キーもなしに内部 API を閉じる",
       "url": "https://zenn.dev/yasuakiomokawa/articles/d0054769f4f69d",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 11:38:19 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-653dadbde6",
@@ -6797,13 +6825,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 55,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 55
+      "hatena_count": 57
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6890,20 +6918,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e7d91dc848",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "zenn-73c526362d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6916,20 +6930,6 @@
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
       "hatena_count": 21
-    },
-    {
-      "id": "zenn-9ad5845f51",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
-      "url": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 13:47:35 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-5b4bac660e",
