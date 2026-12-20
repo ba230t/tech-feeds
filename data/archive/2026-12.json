@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 485,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (4件)**\n\n1. その個人情報、手放せます。住所を持たずに配送できる設計\n\n2. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n3. ECS Fargate の踏み台に移行した話\n\n4. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. ローカルLLMのコーディングエージェントを試してみた\n\n6. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
   "source_counts": {
     "sns": 419,
     "jpcert": 51,
@@ -16,32 +16,18 @@
   },
   "top_articles": [
     {
-      "id": "zenn-5b4bac660e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 165,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 165
-    },
-    {
       "id": "zenn-3337aa53d9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 127,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 127
+      "hatena_count": 131
     },
     {
       "id": "zenn-094b6f34a6",
@@ -149,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "techracho-ee4018c786",
@@ -186,6 +172,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-f53e702afb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
     },
     {
       "id": "jpcert-373cdb7433",
@@ -232,6 +232,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-d1b2dded85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-a12957f934",
       "source": "sns",
       "sub_source": "Zenn",
@@ -243,20 +257,6 @@
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 16:02:33 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-d1b32c1b64",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:55:42 GMT",
       "hatena_count": 2
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:05:22.592263+00:00",
+  "updated_at": "2026-12-20T16:36:28.792873+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,13 +6667,27 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 127,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 127
+      "hatena_count": 131
+    },
+    {
+      "id": "zenn-d1b2dded85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6681,13 +6695,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-dcc4455f0c",
@@ -6886,18 +6900,18 @@
       "hatena_count": 30
     },
     {
-      "id": "zenn-d1b32c1b64",
+      "id": "zenn-f53e702afb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "大規模言語モデル(Noetra-226B-A20)の開発：事後学習と生成の高速化",
-      "url": "https://zenn.dev/noetra_techblog/articles/090c0938ed32b7",
-      "score": 2,
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 18 Dec 2026 01:55:42 GMT",
-      "hatena_count": 2
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-9765c4480e",
@@ -6926,20 +6940,6 @@
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
       "hatena_count": 22
-    },
-    {
-      "id": "zenn-5b4bac660e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その個人情報、手放せます。住所を持たずに配送できる設計",
-      "url": "https://zenn.dev/pandanoir/articles/payment-token-official-name",
-      "score": 165,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 12:46:58 GMT",
-      "hatena_count": 165
     },
     {
       "id": "techracho-60ccf7d64a",
