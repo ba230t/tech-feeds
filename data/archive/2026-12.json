@@ -30,6 +30,20 @@
       "hatena_count": 165
     },
     {
+      "id": "zenn-3337aa53d9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
+      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
+      "score": 127,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 22:00:07 GMT",
+      "hatena_count": 127
+    },
+    {
       "id": "zenn-094b6f34a6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -42,20 +56,6 @@
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
       "hatena_count": 126
-    },
-    {
-      "id": "zenn-3337aa53d9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
-      "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 116,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 116
     },
     {
       "id": "zenn-653dadbde6",
@@ -149,13 +149,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "techracho-ee4018c786",
