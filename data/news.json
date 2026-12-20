@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:33:03.295144+00:00",
+  "updated_at": "2026-12-20T03:06:14.400319+00:00",
   "count": 500,
   "items": [
     {
@@ -6610,7 +6610,7 @@
       "source": "ipa",
       "title": "不正アクセスによる漏えい等の事案を踏まえ、速やかに実施すべき対策等について",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html",
-      "score": 515,
+      "score": 516,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -6618,7 +6618,7 @@
       ],
       "severity": "medium",
       "date": "2026-10-09T00:00:00+09:00",
-      "hatena_count": 515
+      "hatena_count": 516
     },
     {
       "id": "ipa-285b7532c9",
