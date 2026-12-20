@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T02:06:26.870375+00:00",
+  "updated_at": "2026-12-20T02:33:03.295144+00:00",
   "count": 500,
   "items": [
     {
@@ -6610,7 +6610,7 @@
       "source": "ipa",
       "title": "不正アクセスによる漏えい等の事案を踏まえ、速やかに実施すべき対策等について",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261009.html",
-      "score": 516,
+      "score": 515,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -6618,7 +6618,7 @@
       ],
       "severity": "medium",
       "date": "2026-10-09T00:00:00+09:00",
-      "hatena_count": 516
+      "hatena_count": 515
     },
     {
       "id": "ipa-285b7532c9",
@@ -6666,6 +6666,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-ef2c67d1fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-dcc4455f0c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6678,6 +6692,20 @@
       ],
       "date": "Sat, 19 Dec 2026 12:00:05 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-35c9c67d29",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "複数プロジェクトを並行で回すときに意識していたこと",
+      "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 11:41:33 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-25139d6ecd",
@@ -6890,20 +6918,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-e7d91dc848",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Cloudflare Workers の OIDC Bindings を試してみる",
-      "url": "https://zenn.dev/mierune/articles/cloudflare-workers-oidc-bindings",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 16:26:54 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "zenn-73c526362d",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6916,20 +6930,6 @@
       ],
       "date": "Thu, 17 Dec 2026 15:00:05 GMT",
       "hatena_count": 21
-    },
-    {
-      "id": "zenn-9ad5845f51",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "私の結婚披露宴と脅威分析とリスクマネジメント",
-      "url": "https://zenn.dev/usuginu/articles/65cf9d5d3133e3",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 13:47:35 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-5b4bac660e",
