@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T00:51:20.453601+00:00",
+  "updated_at": "2026-12-21T01:09:15.329944+00:00",
   "count": 500,
   "items": [
     {
@@ -6652,18 +6652,60 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-c8c6d8e105",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIによる投資戦略量産から1年、次のテーマは「メタゲームを攻略せよ！！！」になる",
+      "url": "https://zenn.dev/gamella/articles/f10ffdd5f15d70",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 13:58:25 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-a083cf9360",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI-DLC 2.12 で複数リポジトリをチームで分担する",
+      "url": "https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 12:35:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-3337aa53d9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 233,
+      "score": 235,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 233
+      "hatena_count": 235
+    },
+    {
+      "id": "zenn-276af8d7cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用",
+      "url": "https://zenn.dev/mosuka/articles/4a8164d318c70c",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 21:00:06 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6671,13 +6713,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 42,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 42
+      "hatena_count": 46
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6685,13 +6727,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "zenn-dcc4455f0c",
@@ -6722,20 +6764,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-25139d6ecd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ロボット未経験の機械学習エンジニアが、Claude Codeと実機を用いて車載コネクタを「カチッ」と差し込むまでの3日間（前編）",
-      "url": "https://zenn.dev/exwzd/articles/20261219_claude_code_ur5e_connector_part1",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 08:19:55 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-147811fe99",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6761,20 +6789,6 @@
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 04:40:12 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-66ebebd60e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Raspberry Pi Pico の動かし方",
-      "url": "https://zenn.dev/megeton/articles/c534f700abf98d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 04:32:55 GMT",
       "hatena_count": 0
     },
     {
@@ -6888,20 +6902,6 @@
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
       "hatena_count": 31
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-9765c4480e",
