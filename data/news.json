@@ -1,7 +1,77 @@
 {
-  "updated_at": "2026-12-21T20:04:45.064967+00:00",
+  "updated_at": "2026-12-21T20:33:15.167989+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-fafba67785",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【OCI】東京⇔大阪の遅延は約8.7ms！RPCでつないで公式ダッシュボードと比べてみた",
+      "url": "https://qiita.com/KyoyaNishida/items/0e5c5ce7046fd46463aa?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T22:21:30+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-332a0166af",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIにハーネスが必要なら、人間にも必要だ──2年目エンジニアのデスク環境紹介",
+      "url": "https://qiita.com/Daddy_Daddy/items/1a04a37536fbec66e72b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T19:22:17+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-6979e684c9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "読んだら♡を送りませんか、というご提案",
+      "url": "https://qiita.com/Blacpans/items/3abd99d4c08bfda86917?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T15:41:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d4476582c3",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilot や Power Platform の「伴走支援」には、どのようなスキルが求められるのか考えてみる",
+      "url": "https://qiita.com/Takashi_Masumori/items/a0bb59fb6a0b82d17573?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T12:23:21+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-85c76e826d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "紙の上の仕事はAIに、隣に座る仕事は人に ― 生成AIは「最高速の紙の上のコンサル」だったという話",
+      "url": "https://qiita.com/tomoyuki_hiraga/items/9b30ea93a26b0e4a2f5d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T10:07:24+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-155e3163af",
       "source": "sns",
@@ -42,6 +112,20 @@
         "Qiita"
       ],
       "date": "2026-12-21T07:07:53+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-798fa676ac",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI とデータがあれば、BI は不要なのか",
+      "url": "https://qiita.com/PowerBIxyz/items/41a1ead4419b5c306a74?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T07:07:44+09:00",
       "hatena_count": 0
     },
     {
@@ -127,6 +211,20 @@
       ],
       "date": "2026-12-20T22:28:11+09:00",
       "severity": "medium",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-37c44219af",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "パワポも動画も作らない。検証メモからClaudeのArtifactsで勉強会の資料を作ってみた",
+      "url": "https://qiita.com/you_184/items/ab175b14063c01e94678?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T18:02:20+09:00",
       "hatena_count": 0
     },
     {
@@ -379,6 +477,20 @@
         "Qiita"
       ],
       "date": "2026-12-20T07:08:03+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5a38bd8fb8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Linux環境の構築に携わった学び",
+      "url": "https://qiita.com/takaha99/items/1e988b8c1008ea4c544a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-20T07:06:42+09:00",
       "hatena_count": 0
     },
     {
@@ -6316,118 +6428,6 @@
       "hatena_count": 1
     },
     {
-      "id": "qiita-a23a564409",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "空気が重かったチームを、愚者のふりをして立て直した話",
-      "url": "https://qiita.com/shouheitakai/items/f7516da21b414cf67f8f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T11:44:32+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-7fc44442c0",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "はじめてのS3ファイル保存｜どこまで共通化し、flociで何をテストするか",
-      "url": "https://qiita.com/masashige0904/items/01060d810f34862d2ec1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T11:22:12+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-dfb485a712",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「完全オフラインのAI試着アプリ」を設計してみた",
-      "url": "https://qiita.com/william_wale/items/6ae6684066ff26a458fc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T08:37:43+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e273ee4342",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI エージェントに任せた長時間ジョブの完了検知をどう設計するか",
-      "url": "https://qiita.com/mitsuakiejima/items/33b482d0e3fad8fae759?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T08:21:56+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-16e4bf87b4",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「前と同じメンバーにならないチーム分け」をプリザンターのサーバスクリプトで作った",
-      "url": "https://qiita.com/implem-mashiko/items/72fa8b6f3a87cc46a9bc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:12:21+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-b1d19b9ce9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Golden Kubestronaut認定までの道のりと学んだこと",
-      "url": "https://qiita.com/takahiro_fukushima/items/fb0cbb6fc14633c1de62?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:11:51+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6cee3986d5",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ゲームの「守り」を担う審査チームが自社の技術カンファレンスでブース出展した際の工夫や苦労について",
-      "url": "https://qiita.com/kuniyosh1/items/ac1803d5115e44994f34?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:11:44+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6b64bd3758",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AWS マイクロクレデンシャル10種を受けて思ったこと",
-      "url": "https://qiita.com/Hiromitsu-asaoka/items/262c90ce64a762aa3fee?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T07:11:31+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-176dbc741a",
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
@@ -6653,18 +6653,32 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ad9f1ef424",
+      "id": "zenn-3d539a9fad",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "止まらないプログレスバーの作り方",
-      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "title": "ポケットWiFiで一部のサイトだけ繋がらない原因を調べる — ブリッジモードとIPv6だけの通信",
+      "url": "https://zenn.dev/cry999/articles/20261222-pocket-wifi-bridge-mode-ipv6-only",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "date": "Mon, 21 Dec 2026 18:58:24 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-d074800171",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-2bf3ab7815",
@@ -6750,20 +6764,6 @@
       ],
       "date": "Sun, 20 Dec 2026 10:11:56 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-8279c5b6ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代のGoにおける静的解析ツールの民主化とこれから",
-      "url": "https://zenn.dev/tenntenn/articles/govet-selfservice",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 20 Dec 2026 08:35:57 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-3337aa53d9",
