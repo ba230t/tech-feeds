@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:06:16.738419+00:00",
+  "updated_at": "2026-12-21T03:34:23.446001+00:00",
   "count": 500,
   "items": [
     {
@@ -6652,6 +6652,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-702ba0d50f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Rust の Vec はいつ・どうやってヒープを確保しているのか。我々はその謎を解き明かすべくジャングルの奥地へと向かった ...",
+      "url": "https://zenn.dev/hanao/articles/68fbf9c4fd8604",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 17:28:15 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-c8c6d8e105",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6685,13 +6699,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 250,
+      "score": 256,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 250
+      "hatena_count": 256
     },
     {
       "id": "zenn-276af8d7cb",
@@ -6713,13 +6727,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 66,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 66
+      "hatena_count": 82
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6806,20 +6820,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a12957f934",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
-      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 16:02:33 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-230daca98b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6839,13 +6839,13 @@
       "sub_source": "Zenn",
       "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
       "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 68,
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 68
+      "hatena_count": 69
     },
     {
       "id": "zenn-094b6f34a6",
@@ -6881,13 +6881,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 51,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 51
+      "hatena_count": 52
     },
     {
       "id": "zenn-0ffecfd276",
