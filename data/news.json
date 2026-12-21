@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T17:04:22.227460+00:00",
+  "updated_at": "2026-12-21T17:33:21.397820+00:00",
   "count": 500,
   "items": [
     {
@@ -6653,6 +6653,48 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-6deb4d3b99",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
+      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 14:45:03 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-2dcd45f107",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
+      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 13:09:44 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-2bf3ab7815",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
+      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 09:18:55 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a2fca04f82",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6680,20 +6722,6 @@
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
       "hatena_count": 65
-    },
-    {
-      "id": "zenn-794b0f7ecb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた",
-      "url": "https://zenn.dev/dalab/articles/bbe19ede6ee404",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 01:00:05 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-a083cf9360",
@@ -6794,20 +6822,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-147811fe99",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "M5Stack との蜜月を目指して",
-      "url": "https://zenn.dev/micchiebear/articles/58f75b779194bb",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 07:46:48 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a29f33b738",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6904,20 +6918,6 @@
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
       "hatena_count": 31
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 5
     },
     {
       "id": "zenn-9765c4480e",
