@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T06:10:35.954613+00:00",
+  "updated_at": "2026-12-21T06:45:58.795388+00:00",
   "count": 500,
   "items": [
     {
@@ -6652,6 +6652,35 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-e69b2cac15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 02:19:13 GMT",
+      "severity": "high",
+      "hatena_count": 36
+    },
+    {
+      "id": "zenn-24e13527c7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Snowflake App Runtime デプロイの選択肢 — チーム開発・Git 連携・Snowflake 完結の観点から",
+      "url": "https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 00:38:41 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-702ba0d50f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6663,20 +6692,6 @@
         "Zenn"
       ],
       "date": "Sun, 20 Dec 2026 17:28:15 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-c8c6d8e105",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIによる投資戦略量産から1年、次のテーマは「メタゲームを攻略せよ！！！」になる",
-      "url": "https://zenn.dev/gamella/articles/f10ffdd5f15d70",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 20 Dec 2026 13:58:25 GMT",
       "hatena_count": 0
     },
     {
@@ -6699,27 +6714,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 264,
+      "score": 266,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 264
-    },
-    {
-      "id": "zenn-276af8d7cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Lindera による日本語係り受け解析と、全文検索・テキストマイニングへの応用",
-      "url": "https://zenn.dev/mosuka/articles/4a8164d318c70c",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 21:00:06 GMT",
-      "hatena_count": 0
+      "hatena_count": 266
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6820,18 +6821,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-a12957f934",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 16:02:33 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-230daca98b",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "VPNをプロトコルレベルで理解する",
       "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 15:00:05 GMT",
-      "hatena_count": 9
+      "hatena_count": 10
     },
     {
       "id": "zenn-653dadbde6",
@@ -6916,20 +6931,6 @@
       ],
       "date": "Fri, 18 Dec 2026 01:00:07 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-73c526362d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 22,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 22
     },
     {
       "id": "techracho-60ccf7d64a",

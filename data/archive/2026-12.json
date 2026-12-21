@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 485,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n3. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n3. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
   "source_counts": {
     "sns": 429,
     "jpcert": 41,
@@ -9,7 +9,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 13,
+    "high": 14,
     "critical": 1,
     "medium": 5,
     "info": 35
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 264,
+      "score": 266,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 264
+      "hatena_count": 266
     },
     {
       "id": "zenn-094b6f34a6",
@@ -101,6 +101,21 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-e69b2cac15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 02:19:13 GMT",
+      "severity": "high",
+      "hatena_count": 36
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -144,32 +159,18 @@
       "hatena_count": 29
     },
     {
-      "id": "zenn-73c526362d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMのコーディングエージェントを試してみた",
-      "url": "https://zenn.dev/mediba/articles/bda41840a0f52f",
-      "score": 22,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 17 Dec 2026 15:00:05 GMT",
-      "hatena_count": 22
-    },
-    {
       "id": "zenn-230daca98b",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "VPNをプロトコルレベルで理解する",
       "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 15:00:05 GMT",
-      "hatena_count": 9
+      "hatena_count": 10
     },
     {
       "id": "techracho-ee4018c786",
@@ -231,6 +232,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-a12957f934",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Nano Banana 3のレイヤーでLive2Dバ美肉",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-nb3-live2d-babiniku",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 16:02:33 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -288,23 +303,24 @@
       ],
       "date": "2026-12-17T07:10:40+09:00",
       "hatena_count": 1
-    },
-    {
-      "id": "qiita-f79e8bd656",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
-      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:06:46+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
+    {
+      "id": "zenn-e69b2cac15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+      "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 02:19:13 GMT",
+      "severity": "high",
+      "hatena_count": 36
+    },
     {
       "id": "qiita-405891dfa1",
       "source": "sns",
