@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T09:06:35.250560+00:00",
+  "updated_at": "2026-12-21T09:32:50.758117+00:00",
   "count": 500,
   "items": [
     {
@@ -6668,17 +6668,17 @@
       "hatena_count": 49
     },
     {
-      "id": "zenn-24e13527c7",
+      "id": "zenn-794b0f7ecb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Snowflake App Runtime デプロイの選択肢 — チーム開発・Git 連携・Snowflake 完結の観点から",
-      "url": "https://zenn.dev/snowflakejp/articles/snowflake-app-runtime-deployoption",
+      "title": "パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた",
+      "url": "https://zenn.dev/dalab/articles/bbe19ede6ee404",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 00:38:41 GMT",
+      "date": "Mon, 21 Dec 2026 01:00:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6743,13 +6743,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 272,
+      "score": 273,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 272
+      "hatena_count": 273
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6757,13 +6757,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 115,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 115
+      "hatena_count": 118
     },
     {
       "id": "zenn-ef2c67d1fa",
@@ -6771,13 +6771,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
       "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-35c9c67d29",
@@ -6869,13 +6869,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
       "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 126,
+      "score": 127,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 126
+      "hatena_count": 127
     },
     {
       "id": "zenn-51f9a2405b",
@@ -6897,13 +6897,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
       "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 52,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 52
+      "hatena_count": 53
     },
     {
       "id": "zenn-0ffecfd276",
