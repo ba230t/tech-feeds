@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 242,
+      "score": 244,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 242
+      "hatena_count": 244
     },
     {
       "id": "zenn-094b6f34a6",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 54,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 54
+      "hatena_count": 63
     },
     {
       "id": "zenn-47df2175e1",
@@ -188,6 +188,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-f53e702afb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
+      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -246,6 +260,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-230daca98b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "VPNをプロトコルレベルで理解する",
+      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 15:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -273,34 +301,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f1a3a2ca11",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
-      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:10:40+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f79e8bd656",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
-      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:06:46+09:00",
       "hatena_count": 1
     }
   ],
