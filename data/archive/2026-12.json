@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 278,
+      "score": 279,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 278
+      "hatena_count": 279
     },
     {
       "id": "zenn-094b6f34a6",
@@ -77,14 +77,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "zenn-47df2175e1",
@@ -171,20 +171,6 @@
       ],
       "date": "Fri, 18 Dec 2026 15:00:05 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-f53e702afb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「お前のそれは絶対に売れない」個人開発をリリースしたら営業職の友達に2時間説教された話",
-      "url": "https://zenn.dev/yu_yukk_y/articles/9905be6b8956ef",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 01:46:27 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -303,6 +289,20 @@
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-f1a3a2ca11",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
+      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:10:40+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
@@ -312,14 +312,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "qiita-405891dfa1",
