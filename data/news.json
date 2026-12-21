@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T22:32:51.026260+00:00",
+  "updated_at": "2026-12-21T23:04:37.889836+00:00",
   "count": 500,
   "items": [
     {
@@ -6653,18 +6653,32 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ad9f1ef424",
+      "id": "zenn-3d539a9fad",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "止まらないプログレスバーの作り方",
-      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "title": "ポケットWiFiで一部のサイトだけ繋がらない原因を調べる — ブリッジモードとIPv6だけの通信",
+      "url": "https://zenn.dev/cry999/articles/20261222-pocket-wifi-bridge-mode-ipv6-only",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "date": "Mon, 21 Dec 2026 18:58:24 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-d074800171",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-2bf3ab7815",
@@ -6700,14 +6714,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 65,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 65
+      "hatena_count": 68
     },
     {
       "id": "zenn-794b0f7ecb",
@@ -6752,20 +6766,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-8279c5b6ad",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代のGoにおける静的解析ツールの民主化とこれから",
-      "url": "https://zenn.dev/tenntenn/articles/govet-selfservice",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 20 Dec 2026 08:35:57 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3337aa53d9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6785,13 +6785,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 121,
+      "score": 120,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 121
+      "hatena_count": 120
     },
     {
       "id": "zenn-ef2c67d1fa",
