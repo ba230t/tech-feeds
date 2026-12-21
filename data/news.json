@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:09:15.329944+00:00",
+  "updated_at": "2026-12-21T01:37:55.254731+00:00",
   "count": 500,
   "items": [
     {
@@ -6685,13 +6685,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 235,
+      "score": 242,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 235
+      "hatena_count": 242
     },
     {
       "id": "zenn-276af8d7cb",
@@ -6713,13 +6713,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 46,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 46
+      "hatena_count": 54
     },
     {
       "id": "zenn-ef2c67d1fa",

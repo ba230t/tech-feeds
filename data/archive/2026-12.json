@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 485,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (6件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. ローカルLLMのコーディングエージェントを試してみた\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. ECS Fargate の踏み台に移行した話\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
   "source_counts": {
     "sns": 429,
     "jpcert": 41,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 235,
+      "score": 242,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 235
+      "hatena_count": 242
     },
     {
       "id": "zenn-094b6f34a6",
@@ -58,6 +58,20 @@
       "hatena_count": 68
     },
     {
+      "id": "zenn-d1b2dded85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
+      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
+      "score": 54,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
+      "hatena_count": 54
+    },
+    {
       "id": "zenn-47df2175e1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -85,20 +99,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-d1b2dded85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
-      "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 46
     },
     {
       "id": "ipa-bf1fb5b784",
