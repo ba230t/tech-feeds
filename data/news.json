@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T05:33:13.427599+00:00",
+  "updated_at": "2026-12-22T06:08:13.751300+00:00",
   "count": 500,
   "items": [
     {
@@ -6653,6 +6653,48 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-d82856781c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-ecab6a8267",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "開発パイプラインと内製コーディングエージェントの現在",
+      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 01:51:59 GMT",
+      "hatena_count": 4
+    },
+    {
+      "id": "zenn-abc8a4f200",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "3Dプリンタで、来年は現実にデプロイしよう",
+      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 00:00:09 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b3fe68ec52",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6672,26 +6714,26 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
-      "id": "zenn-ad9f1ef424",
+      "id": "zenn-206c387d12",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "止まらないプログレスバーの作り方",
-      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
+      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
       "hatena_count": 0
     },
     {
@@ -6706,20 +6748,6 @@
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 14:45:03 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-2dcd45f107",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
-      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 13:09:44 GMT",
       "hatena_count": 0
     },
     {
@@ -6780,17 +6808,17 @@
       "hatena_count": 68
     },
     {
-      "id": "zenn-794b0f7ecb",
+      "id": "zenn-52a77c3b3e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "パレート最適化で「通勤しやすく、家賃が安く、買い物や移動に困らない」理想の居住駅を探してみた",
-      "url": "https://zenn.dev/dalab/articles/bbe19ede6ee404",
+      "title": "スマートグラスを仕事の補助とAIエージェントの入出力装置にする",
+      "url": "https://zenn.dev/junkl/articles/8ec8613fe0d6d0",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 01:00:05 GMT",
+      "date": "Sun, 20 Dec 2026 10:11:56 GMT",
       "hatena_count": 0
     },
     {
@@ -6850,20 +6878,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-a29f33b738",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
-      "url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 04:40:12 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-230daca98b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6918,20 +6932,6 @@
       ],
       "date": "Fri, 18 Dec 2026 04:25:45 GMT",
       "hatena_count": 53
-    },
-    {
-      "id": "zenn-0ffecfd276",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ECS Fargate の踏み台に移行した話",
-      "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 03:00:06 GMT",
-      "hatena_count": 31
     },
     {
       "id": "techracho-60ccf7d64a",
