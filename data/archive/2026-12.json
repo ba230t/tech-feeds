@@ -92,13 +92,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 58,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 58
+      "hatena_count": 59
     },
     {
       "id": "techracho-10e1220cbf",
@@ -136,13 +136,13 @@
       "sub_source": "Zenn",
       "title": "開発パイプラインと内製コーディングエージェントの現在",
       "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 16,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 16
+      "hatena_count": 18
     },
     {
       "id": "zenn-230daca98b",
@@ -170,6 +170,20 @@
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
+      "hatena_count": 5
+    },
+    {
+      "id": "zenn-a17acf9a83",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
       "hatena_count": 5
     },
     {
@@ -289,21 +303,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-22T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "ipa-48b05e3be3",
-      "source": "ipa",
-      "title": "PHPの脆弱性対策について（2026年12月）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
     }
   ],
