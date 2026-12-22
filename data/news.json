@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T20:33:17.808593+00:00",
+  "updated_at": "2026-12-22T21:04:15.499218+00:00",
   "count": 500,
   "items": [
     {
@@ -6786,13 +6786,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 67,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 67
+      "hatena_count": 72
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6913,13 +6913,13 @@
       "sub_source": "Zenn",
       "title": "Anthropic が発表した新言語 Rattle が気になったので覗いてみた",
       "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-rattle-789368b8d8c061",
-      "score": 120,
+      "score": 121,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
-      "hatena_count": 120
+      "hatena_count": 121
     },
     {
       "id": "zenn-653dadbde6",
