@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 281,
+      "score": 282,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 281
+      "hatena_count": 282
     },
     {
       "id": "zenn-094b6f34a6",
@@ -233,6 +233,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-d074800171",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-a29f33b738",
       "source": "sns",
       "sub_source": "Zenn",
@@ -288,20 +302,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f1a3a2ca11",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
-      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:10:40+09:00",
       "hatena_count": 1
     }
   ],

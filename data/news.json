@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T01:06:09.534559+00:00",
+  "updated_at": "2026-12-22T01:34:14.682066+00:00",
   "count": 500,
   "items": [
     {
@@ -6653,60 +6653,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-ad9f1ef424",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "止まらないプログレスバーの作り方",
-      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-6deb4d3b99",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
-      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 14:45:03 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-2dcd45f107",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Lean の vcgen で手続き的プログラムを検証する -- Boyer-Moore の多数決アルゴリズム --",
-      "url": "https://zenn.dev/rikitoro/articles/2b9c75102b4ca9",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 13:09:44 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d074800171",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2026年のLLM系論文私的5選",
       "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 12:30:05 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-2bf3ab7815",
@@ -6780,18 +6738,46 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-52a77c3b3e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "スマートグラスを仕事の補助とAIエージェントの入出力装置にする",
+      "url": "https://zenn.dev/junkl/articles/8ec8613fe0d6d0",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 10:11:56 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-8279c5b6ad",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI時代のGoにおける静的解析ツールの民主化とこれから",
+      "url": "https://zenn.dev/tenntenn/articles/govet-selfservice",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 20 Dec 2026 08:35:57 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-3337aa53d9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Authorization: Bearer を書くのをやめて、DPoPを使おう",
       "url": "https://zenn.dev/indigo_san/articles/dpop-instead-of-bearer",
-      "score": 281,
+      "score": 282,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 22:00:07 GMT",
-      "hatena_count": 281
+      "hatena_count": 282
     },
     {
       "id": "zenn-d1b2dded85",
@@ -6932,6 +6918,20 @@
       ],
       "date": "Fri, 18 Dec 2026 03:00:06 GMT",
       "hatena_count": 31
+    },
+    {
+      "id": "zenn-9765c4480e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "入社 2 か月、AI 駆動開発の認知負荷とどう付き合ってきたか",
+      "url": "https://zenn.dev/hacobu/articles/a072cd829f43cd",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 01:00:07 GMT",
+      "hatena_count": 1
     },
     {
       "id": "techracho-60ccf7d64a",
