@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:33:33.160797+00:00",
+  "updated_at": "2026-12-22T23:04:30.323167+00:00",
   "count": 500,
   "items": [
     {
@@ -2859,7 +2859,7 @@
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
       "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
-      "score": 3,
+      "score": 4,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -2867,7 +2867,7 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "qiita-31f7dd3dcd",
@@ -6655,20 +6655,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-b8b74d7de1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "さようならRails",
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-b77c29fc82",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6758,13 +6744,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 25
+      "hatena_count": 26
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6800,13 +6786,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 92,
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 92
+      "hatena_count": 96
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6835,6 +6821,20 @@
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-206c387d12",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
+      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d074800171",
