@@ -1,15 +1,15 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n3. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n4. AI駆動開発の認知負荷を下げるために自分がやっている工夫\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (3件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった\n\n2. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n3. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. 開発パイプラインと内製コーディングエージェントの現在\n\n4. VPNをプロトコルレベルで理解する",
   "source_counts": {
     "jpcert": 42,
-    "ipa": 6,
     "sns": 428,
+    "ipa": 6,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 15,
+    "high": 16,
     "medium": 7,
     "critical": 1,
     "info": 35
@@ -87,32 +87,18 @@
       "hatena_count": 68
     },
     {
-      "id": "zenn-47df2175e1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発の認知負荷を下げるために自分がやっている工夫",
-      "url": "https://zenn.dev/choimake/articles/ai-dev-cognitive-load-tips",
-      "score": 53,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 04:25:45 GMT",
-      "hatena_count": 53
-    },
-    {
       "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 50,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 50
+      "hatena_count": 52
     },
     {
       "id": "techracho-10e1220cbf",
@@ -145,18 +131,18 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-ef2c67d1fa",
+      "id": "zenn-ecab6a8267",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "RTX 3060 12GB で Sync-Strata を実測：Qwen4 が4倍速の約100トークン/秒, 125B も約40",
-      "url": "https://zenn.dev/bpf/articles/c226ce9dea6851",
-      "score": 32,
+      "title": "開発パイプラインと内製コーディングエージェントの現在",
+      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 19 Dec 2026 13:37:16 GMT",
-      "hatena_count": 32
+      "date": "Tue, 22 Dec 2026 01:51:59 GMT",
+      "hatena_count": 13
     },
     {
       "id": "zenn-230daca98b",
@@ -171,20 +157,6 @@
       ],
       "date": "Fri, 18 Dec 2026 15:00:05 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-ecab6a8267",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発パイプラインと内製コーディングエージェントの現在",
-      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 7,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 7
     },
     {
       "id": "techracho-ee4018c786",
@@ -290,6 +262,21 @@
       "hatena_count": 2
     },
     {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-22T15:58+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "ipa-48b05e3be3",
       "source": "ipa",
       "title": "PHPの脆弱性対策について（2026年12月）",
@@ -302,6 +289,20 @@
       ],
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f1a3a2ca11",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
+      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:10:40+09:00",
       "hatena_count": 1
     }
   ],
@@ -326,7 +327,7 @@
       "source": "jpcert",
       "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
       "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -334,6 +335,36 @@
       ],
       "severity": "high",
       "date": "2026-12-22T15:58+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-165e93d43b",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "セキュリティをよく知らなかった私が、PHPの重大な脆弱性「PHP2Shell」から学んだこと",
+      "url": "https://qiita.com/le_thi_hang/items/1111eafff399a87d34c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T09:17:43+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-01e05788af",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CVEの一覧を眺める朝をやめたくて、脆弱性新聞を作った",
+      "url": "https://qiita.com/kakunin_san/items/3e3acf15dd909341305d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-21T20:14:22+09:00",
+      "severity": "high",
       "hatena_count": 0
     },
     {
@@ -528,21 +559,6 @@
         "Qiita"
       ],
       "date": "2026-12-04T20:10:23+09:00",
-      "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d0354dd27a",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "脆弱性だらけのWebアプリをつくって、35種類の攻撃手法の解説本を書いた話",
-      "url": "https://qiita.com/tamura__246/items/2b402f8e4f9d6e16ac7a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-03T17:31:57+09:00",
       "severity": "high",
       "hatena_count": 0
     }
