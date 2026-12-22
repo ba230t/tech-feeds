@@ -73,6 +73,20 @@
       "hatena_count": 70
     },
     {
+      "id": "zenn-a17acf9a83",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "score": 61,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
+      "hatena_count": 61
+    },
+    {
       "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
@@ -85,20 +99,6 @@
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
       "hatena_count": 61
-    },
-    {
-      "id": "zenn-a17acf9a83",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 59,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 59
     },
     {
       "id": "techracho-10e1220cbf",
@@ -233,6 +233,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-53ff3d5312",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -290,20 +304,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f1a3a2ca11",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
-      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:10:40+09:00",
       "hatena_count": 1
     }
   ],
