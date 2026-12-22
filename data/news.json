@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:33:15.337005+00:00",
+  "updated_at": "2026-12-22T19:04:22.267301+00:00",
   "count": 500,
   "items": [
     {
@@ -6711,6 +6711,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-15e1875f0f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-53ff3d5312",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6772,13 +6786,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 56,
+      "score": 59,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 56
+      "hatena_count": 59
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6835,20 +6849,6 @@
       ],
       "date": "Mon, 21 Dec 2026 12:30:05 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-2bf3ab7815",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "現役ゲームプログラマーが見て「おっ」となるポートフォリオ、ならないポートフォリオ",
-      "url": "https://zenn.dev/tanukiring/articles/80e320929ca19a",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 09:18:55 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-a2fca04f82",
