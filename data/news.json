@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T14:05:19.349137+00:00",
+  "updated_at": "2026-12-22T14:32:59.409196+00:00",
   "count": 500,
   "items": [
     {
@@ -6655,6 +6655,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-b77c29fc82",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIには「失礼に頼んだほうがいい説」「専門家だと名乗らせた方がいい説」今のClaudeで確かめてみた",
+      "url": "https://zenn.dev/sdb_blog/articles/ai-politeness-persona",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 09:00:06 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-17495c42f2",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6681,6 +6695,20 @@
       ],
       "date": "Tue, 22 Dec 2026 03:05:48 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-245addc5f8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
+      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-53ff3d5312",
@@ -6739,32 +6767,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-abc8a4f200",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "3Dプリンタで、来年は現実にデプロイしよう",
-      "url": "https://zenn.dev/lincwell_inc/articles/019bb18317f9d6",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 00:00:09 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a17acf9a83",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 27,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 27
+      "hatena_count": 28
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6793,6 +6807,20 @@
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-206c387d12",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
+      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-d074800171",
@@ -6894,20 +6922,6 @@
       "hatena_count": 120
     },
     {
-      "id": "zenn-230daca98b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "VPNをプロトコルレベルで理解する",
-      "url": "https://zenn.dev/gorugoo/articles/fe963211a08f90",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 15:00:05 GMT",
-      "hatena_count": 13
-    },
-    {
       "id": "zenn-653dadbde6",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6920,20 +6934,6 @@
       ],
       "date": "Fri, 18 Dec 2026 08:40:17 GMT",
       "hatena_count": 69
-    },
-    {
-      "id": "zenn-094b6f34a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code Projectsにすべての作業を移して、ターミナルでClaude Codeを起動しなくなった",
-      "url": "https://zenn.dev/atamaplus/articles/04f7cca0ef37b0",
-      "score": 127,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:03:09 GMT",
-      "hatena_count": 127
     },
     {
       "id": "techracho-60ccf7d64a",
