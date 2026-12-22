@@ -92,13 +92,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 52,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 52
+      "hatena_count": 53
     },
     {
       "id": "techracho-10e1220cbf",
@@ -136,13 +136,13 @@
       "sub_source": "Zenn",
       "title": "開発パイプラインと内製コーディングエージェントの現在",
       "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 13,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 13
+      "hatena_count": 14
     },
     {
       "id": "zenn-230daca98b",
@@ -277,6 +277,21 @@
       "hatena_count": 1
     },
     {
+      "id": "ipa-4e1a694844",
+      "source": "ipa",
+      "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-22T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "ipa-48b05e3be3",
       "source": "ipa",
       "title": "PHPの脆弱性対策について（2026年12月）",
@@ -289,20 +304,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-18T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-f1a3a2ca11",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
-      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-17T07:10:40+09:00",
       "hatena_count": 1
     }
   ],
