@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T12:35:17.074679+00:00",
+  "updated_at": "2026-12-22T13:04:48.929102+00:00",
   "count": 500,
   "items": [
     {
@@ -6655,6 +6655,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-17495c42f2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+      "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 04:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e54f946e7e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6669,11 +6683,11 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-15e1875f0f",
+      "id": "zenn-53ff3d5312",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
       "score": 0,
       "author": "Zenn",
       "tags": [
@@ -6688,13 +6702,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 6,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 6
+      "hatena_count": 9
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6702,13 +6716,13 @@
       "sub_source": "Zenn",
       "title": "開発パイプラインと内製コーディングエージェントの現在",
       "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-e0e222dbb6",
@@ -6739,6 +6753,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-a17acf9a83",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "score": 14,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
+      "hatena_count": 14
+    },
+    {
       "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6764,34 +6792,6 @@
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-206c387d12",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
-      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-6deb4d3b99",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
-      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 14:45:03 GMT",
       "hatena_count": 0
     },
     {
