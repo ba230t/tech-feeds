@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:04:42.783370+00:00",
+  "updated_at": "2026-12-22T22:33:33.160797+00:00",
   "count": 500,
   "items": [
     {
@@ -6655,6 +6655,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-b8b74d7de1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 09:10:40 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b77c29fc82",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6786,13 +6800,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 85,
+      "score": 92,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 85
+      "hatena_count": 92
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6821,20 +6835,6 @@
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-206c387d12",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
-      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-d074800171",
