@@ -131,6 +131,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-a17acf9a83",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "score": 27,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
+      "hatena_count": 27
+    },
+    {
       "id": "zenn-ecab6a8267",
       "source": "sns",
       "sub_source": "Zenn",
@@ -145,18 +159,18 @@
       "hatena_count": 19
     },
     {
-      "id": "zenn-a17acf9a83",
+      "id": "zenn-d82856781c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 18,
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 18
+      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
+      "hatena_count": 13
     },
     {
       "id": "zenn-230daca98b",
@@ -171,20 +185,6 @@
       ],
       "date": "Fri, 18 Dec 2026 15:00:05 GMT",
       "hatena_count": 13
-    },
-    {
-      "id": "zenn-d82856781c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 11
     },
     {
       "id": "techracho-ee4018c786",

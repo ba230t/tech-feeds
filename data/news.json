@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T13:33:41.471365+00:00",
+  "updated_at": "2026-12-22T14:05:19.349137+00:00",
   "count": 500,
   "items": [
     {
@@ -6688,13 +6688,13 @@
       "sub_source": "Zenn",
       "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
       "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-d82856781c",
@@ -6702,13 +6702,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 11,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 11
+      "hatena_count": 13
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6758,13 +6758,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 18,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 18
+      "hatena_count": 27
     },
     {
       "id": "zenn-f61fd9ae81",
