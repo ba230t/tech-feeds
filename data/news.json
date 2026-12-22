@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T10:04:41.886476+00:00",
+  "updated_at": "2026-12-22T10:32:53.276357+00:00",
   "count": 500,
   "items": [
     {
@@ -6702,13 +6702,13 @@
       "sub_source": "Zenn",
       "title": "開発パイプラインと内製コーディングエージェントの現在",
       "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-e0e222dbb6",
@@ -6744,13 +6744,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 56,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 56
+      "hatena_count": 58
     },
     {
       "id": "zenn-ad9f1ef424",
