@@ -159,6 +159,20 @@
       "hatena_count": 31
     },
     {
+      "id": "zenn-f61fd9ae81",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "score": 29,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
+      "hatena_count": 29
+    },
+    {
       "id": "zenn-230daca98b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -218,6 +232,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-d074800171",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年のLLM系論文私的5選",
+      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -233,20 +261,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-d074800171",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年のLLM系論文私的5選",
-      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-a29f33b738",
       "source": "sns",
       "sub_source": "Zenn",
@@ -258,20 +272,6 @@
         "Zenn"
       ],
       "date": "Sat, 19 Dec 2026 04:40:12 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-51f9a2405b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "新登場『Gemini Agent』を実機検証！自律実行・承認フロー・管理コンソールまで徹底解説",
-      "url": "https://zenn.dev/softbank/articles/8263621ebd895d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 07:34:18 GMT",
       "hatena_count": 2
     },
     {
