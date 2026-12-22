@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 75,
+      "score": 85,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 75
+      "hatena_count": 85
     },
     {
       "id": "zenn-e69b2cac15",
@@ -233,6 +233,35 @@
       "hatena_count": 2
     },
     {
+      "id": "ipa-a7c1745772",
+      "source": "ipa",
+      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+      "score": 2,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-17T00:00:00+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-15e1875f0f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-53ff3d5312",
       "source": "sns",
       "sub_source": "Zenn",
@@ -274,36 +303,6 @@
       ],
       "severity": "high",
       "date": "2026-12-22T15:58+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "ipa-4e1a694844",
-      "source": "ipa",
-      "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-22T00:00:00+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "ipa-48b05e3be3",
-      "source": "ipa",
-      "title": "PHPの脆弱性対策について（2026年12月）",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
-      "score": 1,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-18T00:00:00+09:00",
       "hatena_count": 1
     }
   ],
