@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T11:33:09.010460+00:00",
+  "updated_at": "2026-12-22T12:06:22.920762+00:00",
   "count": 500,
   "items": [
     {
@@ -6669,20 +6669,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-245addc5f8",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Chatworkのタイムラインを全面刷新しました - 6.5万行をノールックマージするための仕組み",
-      "url": "https://zenn.dev/kubell/articles/af4c83ade8dc0a",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6753,20 +6739,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-a17acf9a83",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 5
-    },
-    {
       "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6792,6 +6764,34 @@
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-206c387d12",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントに酒を飲ませてからbot開発させるとbotの成績が向上する? (アルハラ駆動開発)",
+      "url": "https://zenn.dev/kobao/articles/5c52099a7e5fd2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 14:57:40 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-6deb4d3b99",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "WebブラウザでNostrのタイムラインを高速に読み込むための工夫",
+      "url": "https://zenn.dev/lkjsxc/articles/7fe7ebbf80f2f2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 14:45:03 GMT",
       "hatena_count": 0
     },
     {
