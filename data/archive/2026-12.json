@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n2. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n3. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
   "source_counts": {
     "jpcert": 42,
     "sns": 428,
@@ -87,6 +87,20 @@
       "hatena_count": 61
     },
     {
+      "id": "zenn-a17acf9a83",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
+      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
+      "score": 50,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
+      "hatena_count": 50
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -100,20 +114,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-a17acf9a83",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 40
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -136,13 +136,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 19,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 19
+      "hatena_count": 22
     },
     {
       "id": "zenn-ecab6a8267",
