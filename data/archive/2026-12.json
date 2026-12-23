@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 136,
+      "score": 137,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 136
+      "hatena_count": 137
     },
     {
       "id": "zenn-d1b2dded85",
@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 64,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 64
+      "hatena_count": 65
     },
     {
       "id": "techracho-10e1220cbf",
@@ -121,13 +121,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 37,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 37
+      "hatena_count": 39
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -157,6 +157,20 @@
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
       "hatena_count": 22
+    },
+    {
+      "id": "zenn-df47c87086",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
+      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
+      "score": 11,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 10:02:54 GMT",
+      "hatena_count": 11
     },
     {
       "id": "techracho-ee4018c786",
@@ -289,21 +303,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "jpcert-7bc19fcf50",
-      "source": "jpcert",
-      "title": "Weekly Report: Google Chromeに複数の脆弱性",
-      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "info",
-      "date": "2026-12-23T09:10+09:00",
-      "hatena_count": 1
     }
   ],
   "security_highlights": [
