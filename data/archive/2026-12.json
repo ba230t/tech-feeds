@@ -150,13 +150,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud の FDE について紹介",
       "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-df47c87086",
@@ -232,6 +232,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-22174b04ce",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-6dae991db1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -260,17 +274,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-22174b04ce",
+      "id": "zenn-71955ef303",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
       "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 3
     },
     {
@@ -286,21 +300,6 @@
       ],
       "severity": "high",
       "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "ipa-a7c1745772",
-      "source": "ipa",
-      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
-      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
-      "score": 2,
-      "author": "IPA",
-      "tags": [
-        "IPA",
-        "セキュリティ"
-      ],
-      "severity": "medium",
-      "date": "2026-12-17T00:00:00+09:00",
       "hatena_count": 2
     }
   ],
