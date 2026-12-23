@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. データアナリストがAIを使って分析している所感（2026年12月バージョン）\n\n**技術トレンド (4件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (3件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在\n\n5. Google Cloud の FDE について紹介",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -145,6 +145,20 @@
       "hatena_count": 22
     },
     {
+      "id": "zenn-5a437d626b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud の FDE について紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-df47c87086",
       "source": "sns",
       "sub_source": "Zenn",
@@ -157,20 +171,6 @@
       ],
       "date": "Tue, 22 Dec 2026 10:02:54 GMT",
       "hatena_count": 15
-    },
-    {
-      "id": "zenn-5a437d626b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud の FDE について紹介",
-      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 14
     },
     {
       "id": "zenn-15e1875f0f",
@@ -246,6 +246,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-6fa4492d3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -273,20 +287,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-17T00:00:00+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-6fa4492d3c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
-      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
       "hatena_count": 2
     },
     {
