@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 135,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 135
+      "hatena_count": 136
     },
     {
       "id": "zenn-d1b2dded85",
@@ -63,14 +63,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "techracho-10e1220cbf",
@@ -107,13 +107,27 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
+    },
+    {
+      "id": "zenn-b8b74d7de1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "さようならRails",
+      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 09:10:40 GMT",
+      "hatena_count": 35
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -131,20 +145,6 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-b8b74d7de1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "さようならRails",
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 31
-    },
-    {
       "id": "zenn-ecab6a8267",
       "source": "sns",
       "sub_source": "Zenn",
@@ -157,20 +157,6 @@
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
       "hatena_count": 22
-    },
-    {
-      "id": "zenn-df47c87086",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
-      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-      "score": 10,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 10:02:54 GMT",
-      "hatena_count": 10
     },
     {
       "id": "techracho-ee4018c786",
@@ -262,6 +248,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-15e1875f0f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-53ff3d5312",
       "source": "sns",
       "sub_source": "Zenn",
@@ -276,17 +276,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-15e1875f0f",
+      "id": "zenn-ad9f1ef424",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "title": "止まらないプログレスバーの作り方",
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
       "hatena_count": 2
     },
     {
@@ -312,14 +312,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "jpcert-bbadf78d72",

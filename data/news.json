@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:05:34.704884+00:00",
+  "updated_at": "2026-12-23T04:33:01.765443+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,74 +6677,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-52a83eac12",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Embedding の日次安定化で Reranking の性能を改善する",
-      "url": "https://zenn.dev/dmmdata/articles/embedding-daily-stabilization",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 00:21:34 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-31bf612bc0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "つくばチャレンジ2026活動記録 #3　― LiDAR・IMUを用いた3次元点群地図の作成と自己位置推定 ―",
-      "url": "https://zenn.dev/dalab/articles/710c6d302046fe",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 00:02:20 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-90ff6b9f9c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Opus 5.6 と Sonnet 5.6 は前のモデルから何が変わった？",
-      "url": "https://zenn.dev/takuh/articles/afb2b6e845fd7f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 15:21:15 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-df47c87086",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
-      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-      "score": 10,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 10:02:54 GMT",
-      "hatena_count": 10
-    },
-    {
       "id": "zenn-b8b74d7de1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 31,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 31
+      "hatena_count": 35
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6759,6 +6703,20 @@
       ],
       "date": "Tue, 22 Dec 2026 09:00:06 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-17495c42f2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+      "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 04:00:05 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-e54f946e7e",
@@ -6789,20 +6747,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-53ff3d5312",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6817,18 +6761,32 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-53ff3d5312",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-d82856781c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 39,
+      "score": 40,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 39
+      "hatena_count": 40
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6845,18 +6803,32 @@
       "hatena_count": 22
     },
     {
+      "id": "zenn-e0e222dbb6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "homelabはじめました",
+      "url": "https://zenn.dev/hyuba7/articles/c347a4a03c4e58",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 01:45:56 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a17acf9a83",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 135,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 135
+      "hatena_count": 136
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6864,13 +6836,27 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
+    },
+    {
+      "id": "zenn-ad9f1ef424",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "止まらないプログレスバーの作り方",
+      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-d074800171",
@@ -6887,19 +6873,33 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-a2fca04f82",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
+      "url": "https://zenn.dev/moshjp/articles/588e00d307a531",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 02:32:27 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-e69b2cac15",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "zenn-91dcf3f951",
