@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T18:33:14.133269+00:00",
+  "updated_at": "2026-12-23T19:04:12.671344+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
       "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-0a73743c48",
@@ -6781,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "zenn-b77c29fc82",
