@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
       "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 52,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 52
+      "hatena_count": 53
     },
     {
       "id": "techracho-10e1220cbf",
@@ -150,13 +150,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud の FDE について紹介",
       "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 15,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 15
+      "hatena_count": 18
     },
     {
       "id": "zenn-df47c87086",
@@ -260,6 +260,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-22174b04ce",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "jpcert-aaca15cce0",
       "source": "jpcert",
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
@@ -287,20 +301,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-17T00:00:00+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-0a73743c48",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "メタフレームワークと Hono",
-      "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 08:54:25 GMT",
       "hatena_count": 2
     }
   ],
