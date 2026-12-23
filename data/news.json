@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T00:44:07.693911+00:00",
+  "updated_at": "2026-12-23T01:05:14.499741+00:00",
   "count": 500,
   "items": [
     {
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 35,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 35
+      "hatena_count": 32
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 116,
+      "score": 109,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 116
+      "hatena_count": 109
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6892,14 +6892,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 72,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 72
+      "hatena_count": 71
     },
     {
       "id": "zenn-91dcf3f951",
@@ -6930,20 +6930,6 @@
       "hatena_count": 284
     },
     {
-      "id": "zenn-01a34955e4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI Agent駆動型数理最適化 ― 数理最適化ライフサイクルの外部操作体系の設計と検証",
-      "url": "https://zenn.dev/bellvine/books/4caa4ea1140334",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 19 Dec 2026 16:22:01 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d1b2dded85",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6956,6 +6942,20 @@
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
       "hatena_count": 121
+    },
+    {
+      "id": "zenn-653dadbde6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
+      "score": 70,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
+      "hatena_count": 70
     },
     {
       "id": "techracho-60ccf7d64a",
