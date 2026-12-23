@@ -3,16 +3,16 @@
   "total_articles": 486,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n3. さようならRails\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
   "source_counts": {
-    "jpcert": 65,
     "sns": 405,
+    "jpcert": 65,
     "ipa": 6,
     "techracho": 10
   },
   "severity_counts": {
     "info": 56,
     "high": 17,
-    "medium": 7,
-    "critical": 1
+    "critical": 2,
+    "medium": 7
   },
   "top_articles": [
     {
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 139,
+      "score": 140,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 139
+      "hatena_count": 140
     },
     {
       "id": "zenn-d1b2dded85",
@@ -92,13 +92,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 51,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 51
+      "hatena_count": 52
     },
     {
       "id": "techracho-10e1220cbf",
@@ -276,31 +276,31 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-e54f946e7e",
+      "id": "zenn-71955ef303",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "PdMのロールを担いたいエンジニアがやるべきこと",
-      "url": "https://zenn.dev/my_vision/articles/62811e649f3912",
+      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 03:05:48 GMT",
+      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 2
     },
     {
-      "id": "zenn-53ff3d5312",
+      "id": "zenn-17495c42f2",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
+      "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "date": "Tue, 22 Dec 2026 04:00:05 GMT",
       "hatena_count": 2
     }
   ],
@@ -364,6 +364,21 @@
       "severity": "high",
       "date": "2026-12-22T15:58+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-dd12c122aa",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ExastroのAIアシスタントに任せたAnsible Playbookを画面から緊急停止する仕組み",
+      "url": "https://qiita.com/Exastro-community/items/45348f27084ce7543656?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T14:12:38+09:00",
+      "severity": "critical",
+      "hatena_count": 0
     },
     {
       "id": "qiita-165e93d43b",
