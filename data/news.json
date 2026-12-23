@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T01:34:24.062307+00:00",
+  "updated_at": "2026-12-23T02:06:37.511129+00:00",
   "count": 500,
   "items": [
     {
@@ -7,7 +7,7 @@
       "source": "jpcert",
       "title": "Weekly Report: Google Chromeに複数の脆弱性",
       "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -15,14 +15,14 @@
       ],
       "severity": "info",
       "date": "2026-12-23T09:10+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "jpcert-9d8e999e0c",
       "source": "jpcert",
       "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
       "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -30,14 +30,14 @@
       ],
       "severity": "info",
       "date": "2026-12-23T09:10+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "jpcert-e78bb5a6e8",
       "source": "jpcert",
       "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
       "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -45,14 +45,14 @@
       ],
       "severity": "info",
       "date": "2026-12-23T09:10+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "jpcert-d6bee67899",
       "source": "jpcert",
       "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
       "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4",
-      "score": 0,
+      "score": 1,
       "author": "JPCERT/CC",
       "tags": [
         "JPCERT",
@@ -60,7 +60,7 @@
       ],
       "severity": "info",
       "date": "2026-12-23T09:10+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "jpcert-87565d223e",
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 4,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 4
+      "hatena_count": 12
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6733,20 +6733,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-15e1875f0f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-245addc5f8",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6759,6 +6745,20 @@
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-15e1875f0f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-53ff3d5312",
@@ -6780,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 37,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 37
+      "hatena_count": 39
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6794,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "開発パイプラインと内製コーディングエージェントの現在",
       "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 21,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 21
+      "hatena_count": 22
     },
     {
       "id": "zenn-e0e222dbb6",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 127,
+      "score": 128,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 127
+      "hatena_count": 128
     },
     {
       "id": "zenn-f61fd9ae81",
