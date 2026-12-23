@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T20:05:04.738729+00:00",
+  "updated_at": "2026-12-23T20:32:54.313494+00:00",
   "count": 500,
   "items": [
     {
@@ -14,6 +14,20 @@
         "Qiita"
       ],
       "date": "2026-12-23T14:13:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9836c95219",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Amazon Bedrock で、モデルごとに「入出力が AWS 側に保持されるか」を確かめる",
+      "url": "https://qiita.com/k-morita412/items/6d884d56d294f862b146?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T13:52:06+09:00",
       "hatena_count": 0
     },
     {
@@ -432,6 +446,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-613ed29365",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Figma Makeを使いこなす｜2つの作品づくりで分かったコツ",
+      "url": "https://qiita.com/horiuchi_51/items/94667058ebe7a3bc2882?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T07:06:42+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-142c37b05a",
       "source": "sns",
       "sub_source": "Qiita",
@@ -527,6 +555,20 @@
         "Qiita"
       ],
       "date": "2026-12-22T23:26:32+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-cdfe0530b2",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "社会人になっても勉強のやり方を教わっている話",
+      "url": "https://qiita.com/n0gu/items/be15bf4761d4e8e35556?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T21:49:40+09:00",
       "hatena_count": 0
     },
     {
@@ -6426,48 +6468,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-4a27c95907",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【DuckDB】推しが全国区になったので、私のユースケースを元に布教したい",
-      "url": "https://qiita.com/ryu-ki/items/97f03634e128345a23c2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T10:16:41+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-5174aa0e10",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【15選】こんなGitはやだ、引き継ぎで出会ったら白目をむくやつ",
-      "url": "https://qiita.com/sapi_kawahara/items/f51d16b001651ccdbdbf?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:12:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-f75c98e436",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "LQA確認作業が楽になるツール作ってみた",
-      "url": "https://qiita.com/takuhin/items/a87b996a4565f046b78d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T07:11:33+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-176dbc741a",
       "source": "ipa",
       "title": "「Movable Type」におけるOSコマンドインジェクションの脆弱性について（JVN#73624238）",
@@ -6739,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud の FDE について紹介",
       "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 11,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 11
+      "hatena_count": 12
     },
     {
       "id": "zenn-e3b1bf2c3f",
