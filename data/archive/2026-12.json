@@ -107,13 +107,13 @@
       "sub_source": "Zenn",
       "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
       "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 44,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 44
+      "hatena_count": 42
     },
     {
       "id": "zenn-d82856781c",
