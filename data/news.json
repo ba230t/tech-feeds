@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:33:25.851448+00:00",
+  "updated_at": "2026-12-23T03:05:55.977114+00:00",
   "count": 500,
   "items": [
     {
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 12,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 12
+      "hatena_count": 20
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6822,13 +6822,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 128,
+      "score": 132,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 128
+      "hatena_count": 132
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6850,13 +6850,13 @@
       "sub_source": "Zenn",
       "title": "止まらないプログレスバーの作り方",
       "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 15:00:07 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-d074800171",
