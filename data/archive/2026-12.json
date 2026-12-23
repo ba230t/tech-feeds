@@ -232,18 +232,18 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-d074800171",
+      "id": "zenn-6dae991db1",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "2026年のLLM系論文私的5選",
-      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-      "score": 3,
+      "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
+      "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
-      "hatena_count": 3
+      "date": "Tue, 22 Dec 2026 10:31:58 GMT",
+      "hatena_count": 4
     },
     {
       "id": "jpcert-aaca15cce0",
@@ -276,6 +276,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-6fa4492d3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-0a73743c48",
       "source": "sns",
       "sub_source": "Zenn",
@@ -287,20 +301,6 @@
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 08:54:25 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-92f311eecb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
       "hatena_count": 2
     }
   ],

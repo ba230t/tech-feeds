@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T19:33:00.853064+00:00",
+  "updated_at": "2026-12-23T20:05:04.738729+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,34 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-b039b8ac43",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:08 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-6fa4492d3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-0a73743c48",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6720,17 +6748,17 @@
       "hatena_count": 11
     },
     {
-      "id": "zenn-52a83eac12",
+      "id": "zenn-e3b1bf2c3f",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Embedding の日次安定化で Reranking の性能を改善する",
-      "url": "https://zenn.dev/dmmdata/articles/embedding-daily-stabilization",
+      "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 00:21:34 GMT",
+      "date": "Wed, 23 Dec 2026 01:00:07 GMT",
       "hatena_count": 0
     },
     {
@@ -6746,6 +6774,20 @@
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
       "hatena_count": 50
+    },
+    {
+      "id": "zenn-6dae991db1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
+      "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 10:31:58 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-df47c87086",
@@ -6818,34 +6860,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-e54f946e7e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "PdMのロールを担いたいエンジニアがやるべきこと",
-      "url": "https://zenn.dev/my_vision/articles/62811e649f3912",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:05:48 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-53ff3d5312",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6914,20 +6928,6 @@
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
       "hatena_count": 66
-    },
-    {
-      "id": "zenn-d074800171",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年のLLM系論文私的5選",
-      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-e69b2cac15",
