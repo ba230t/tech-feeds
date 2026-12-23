@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T04:33:01.765443+00:00",
+  "updated_at": "2026-12-23T05:05:06.951135+00:00",
   "count": 500,
   "items": [
     {
@@ -6682,13 +6682,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 35,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 35
+      "hatena_count": 37
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6716,6 +6716,20 @@
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 04:00:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-20307f0ab6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Web 標準動向 2026年12月版",
+      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:16:03 GMT",
       "hatena_count": 1
     },
     {
@@ -6747,11 +6761,11 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-15e1875f0f",
+      "id": "zenn-53ff3d5312",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
       "score": 2,
       "author": "Zenn",
       "tags": [
@@ -6761,11 +6775,11 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-53ff3d5312",
+      "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
       "score": 2,
       "author": "Zenn",
       "tags": [
@@ -6843,20 +6857,6 @@
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
       "hatena_count": 64
-    },
-    {
-      "id": "zenn-ad9f1ef424",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "止まらないプログレスバーの作り方",
-      "url": "https://zenn.dev/litalico/articles/57dffb4d44dd40",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 15:00:07 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-d074800171",
