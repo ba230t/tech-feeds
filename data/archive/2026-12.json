@@ -1,18 +1,18 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n2. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n3. エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. Anthropic が発表した新言語 Rattle が気になったので覗いてみた\n\n2. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n4. TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）\n\n**技術トレンド (4件)**\n\n1. Authorization: Bearer を書くのをやめて、DPoPを使おう\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在",
   "source_counts": {
-    "sns": 428,
-    "jpcert": 42,
+    "jpcert": 65,
+    "sns": 405,
     "ipa": 6,
     "techracho": 10
   },
   "severity_counts": {
-    "high": 16,
+    "info": 56,
+    "high": 17,
     "medium": 7,
-    "critical": 1,
-    "info": 35
+    "critical": 1
   },
   "top_articles": [
     {
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 109,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 109
+      "hatena_count": 116
     },
     {
       "id": "zenn-e69b2cac15",
@@ -63,28 +63,14 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 71
-    },
-    {
-      "id": "zenn-653dadbde6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
-      "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
-      "score": 70,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 18 Dec 2026 08:40:17 GMT",
-      "hatena_count": 70
+      "hatena_count": 72
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -116,6 +102,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-d82856781c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
+      "hatena_count": 35
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -129,20 +129,6 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-d82856781c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 32
     },
     {
       "id": "zenn-ecab6a8267",
@@ -303,6 +289,21 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-22T15:58+09:00",
+      "hatena_count": 1
     }
   ],
   "security_highlights": [
@@ -312,14 +313,44 @@
       "sub_source": "Zenn",
       "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
       "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
-      "hatena_count": 71
+      "hatena_count": 72
+    },
+    {
+      "id": "jpcert-bbadf78d72",
+      "source": "jpcert",
+      "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#20",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "jpcert-d08a7b4b8b",
+      "source": "jpcert",
+      "title": "Weekly Report: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#22",
+      "score": 0,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 0
     },
     {
       "id": "jpcert-be89678194",
@@ -543,21 +574,6 @@
         "Qiita"
       ],
       "date": "2026-12-06T11:27:19+09:00",
-      "severity": "high",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-2df8bdbbda",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Copilot code review が PR 上で依存関係の脆弱性とライセンスを指摘してくれる：Dependabot との違いと注意点",
-      "url": "https://qiita.com/shahin0809/items/d1a3fba8476a46d1d013?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-04T20:10:23+09:00",
       "severity": "high",
       "hatena_count": 0
     }
