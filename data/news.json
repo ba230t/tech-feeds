@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T06:39:37.589949+00:00",
+  "updated_at": "2026-12-23T07:05:28.010779+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,18 +6677,32 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-df47c87086",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
+      "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
+      "score": 14,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 10:02:54 GMT",
+      "hatena_count": 14
+    },
+    {
       "id": "zenn-b8b74d7de1",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6705,6 +6719,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-71955ef303",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-17495c42f2",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6719,20 +6747,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-20307f0ab6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Web 標準動向 2026年12月版",
-      "url": "https://zenn.dev/cybozu_frontend/articles/web_standards_trends_202612",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:16:03 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-e54f946e7e",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6744,6 +6758,20 @@
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 03:05:48 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-53ff3d5312",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
+      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
       "hatena_count": 2
     },
     {
@@ -6761,32 +6789,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-53ff3d5312",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ローカルLLMエージェントを使って、Qualcomm IQ-9075上のGemma 4 26B-A4Bを高速化した話",
-      "url": "https://zenn.dev/fixstars/articles/qualcomm-qjrc-gemma4",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "越境が大事っぽいけどむずい",
       "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
-      "score": 4,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 4
+      "hatena_count": 6
     },
     {
       "id": "zenn-d82856781c",
@@ -6873,20 +6887,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-a2fca04f82",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "プロダクトエンジニアは、どこまで仕様を決めていいのか",
-      "url": "https://zenn.dev/moshjp/articles/588e00d307a531",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 02:32:27 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-e69b2cac15",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6956,6 +6956,21 @@
       ],
       "date": "Sat, 19 Dec 2026 14:50:47 GMT",
       "hatena_count": 121
+    },
+    {
+      "id": "techracho-89b0d315c7",
+      "source": "techracho",
+      "title": "Bundler 4.1.4、4.0.26セキュリティ修正がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_23/163367",
+      "score": 1,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 23 Dec 2026 06:50:34 +0000",
+      "hatena_count": 1
     },
     {
       "id": "techracho-60ccf7d64a",
@@ -7090,21 +7105,6 @@
         "日本語"
       ],
       "date": "Tue, 17 Nov 2026 08:30:11 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-a0dbaebccc",
-      "source": "techracho",
-      "title": "速報: RubyGems 4.1.0と Bundler 4.1.0がリリースされました",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_16/161390",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Mon, 16 Nov 2026 08:00:09 +0000",
       "hatena_count": 1
     }
   ]
