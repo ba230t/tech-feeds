@@ -87,6 +87,20 @@
       "hatena_count": 63
     },
     {
+      "id": "zenn-b3f451aec9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
+      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
+      "score": 48,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 22:53:52 GMT",
+      "hatena_count": 48
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -102,32 +116,18 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-b3f451aec9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
-      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 42,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 42
-    },
-    {
       "id": "zenn-d82856781c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 41,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 41
+      "hatena_count": 43
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -232,6 +232,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-5a437d626b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud の FDE について紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-d074800171",
       "source": "sns",
       "sub_source": "Zenn",
@@ -276,31 +290,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-5a437d626b",
+      "id": "zenn-0a73743c48",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Google Cloud の FDE について紹介",
-      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "title": "メタフレームワークと Hono",
+      "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 2
-    },
-    {
-      "id": "zenn-71955ef303",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
-      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
+      "date": "Wed, 23 Dec 2026 08:54:25 GMT",
       "hatena_count": 2
     }
   ],
