@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T08:33:39.664330+00:00",
+  "updated_at": "2026-12-23T09:05:02.526294+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,6 +6678,48 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-e3b1bf2c3f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 01:00:07 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-52a83eac12",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Embedding の日次安定化で Reranking の性能を改善する",
+      "url": "https://zenn.dev/dmmdata/articles/embedding-daily-stabilization",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 00:21:34 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-b3f451aec9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
+      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 22:53:52 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-df47c87086",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6697,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 52,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 52
+      "hatena_count": 54
     },
     {
       "id": "zenn-b77c29fc82",
@@ -6734,18 +6776,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-17495c42f2",
+      "id": "zenn-5788aae80d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "技術ブログを「書いてみようかな」と思うために、私が意識していること",
-      "url": "https://zenn.dev/mossan06/articles/mossann-blog-motivate",
-      "score": 2,
+      "title": "Velo by Wix入門",
+      "url": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 04:00:05 GMT",
-      "hatena_count": 2
+      "date": "Tue, 22 Dec 2026 04:32:01 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-e54f946e7e",
@@ -6760,6 +6802,20 @@
       ],
       "date": "Tue, 22 Dec 2026 03:05:48 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-15e1875f0f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "越境が大事っぽいけどむずい",
+      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
+      "hatena_count": 6
     },
     {
       "id": "zenn-53ff3d5312",
@@ -6790,32 +6846,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-15e1875f0f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 6
-    },
-    {
       "id": "zenn-d82856781c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 40,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 40
+      "hatena_count": 41
     },
     {
       "id": "zenn-ecab6a8267",
@@ -6832,32 +6874,18 @@
       "hatena_count": 22
     },
     {
-      "id": "zenn-e0e222dbb6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "homelabはじめました",
-      "url": "https://zenn.dev/hyuba7/articles/c347a4a03c4e58",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 01:45:56 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a17acf9a83",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 140,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 140
+      "hatena_count": 141
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -6874,20 +6902,6 @@
       "hatena_count": 65
     },
     {
-      "id": "zenn-d074800171",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年のLLM系論文私的5選",
-      "url": "https://zenn.dev/mkj/articles/d3a23f94d49e63",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 12:30:05 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-e69b2cac15",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6901,20 +6915,6 @@
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
       "hatena_count": 75
-    },
-    {
-      "id": "zenn-91dcf3f951",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "データエンジニアがお家データ分析基盤を構築してみた",
-      "url": "https://zenn.dev/kyami/books/682c24e6d59b67",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 20 Dec 2026 13:05:34 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-3337aa53d9",
