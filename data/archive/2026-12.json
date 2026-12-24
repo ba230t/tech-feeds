@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 147,
+      "score": 148,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 147
+      "hatena_count": 148
     },
     {
       "id": "zenn-e69b2cac15",
@@ -164,13 +164,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 28,
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 28
+      "hatena_count": 32
     },
     {
       "id": "zenn-5a437d626b",
@@ -274,6 +274,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-708b5cf69c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-6fa4492d3c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -285,20 +299,6 @@
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-0a73743c48",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "メタフレームワークと Hono",
-      "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 08:54:25 GMT",
       "hatena_count": 3
     }
   ],
