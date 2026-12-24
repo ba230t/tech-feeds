@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-24T20:04:54.834452+00:00",
+  "updated_at": "2026-12-24T20:33:17.969986+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-8d35728915",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "GitHub Copilot Evals 入門：自作の Agent Skills を VS Code でテストする",
+      "url": "https://qiita.com/shahin0809/items/662f4ddafac261257a78?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T22:51:01+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "jpcert-be89678194",
       "source": "jpcert",
@@ -29,6 +43,20 @@
         "Qiita"
       ],
       "date": "2026-12-24T13:50:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-c8b4c7a30f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T12:23:28+09:00",
       "hatena_count": 0
     },
     {
@@ -60,6 +88,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-0d3c7f7b3c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ADK？LangGraph？今さら聞けないAIエージェントのフレームワーク11種を比べてみた【Google Cloud】",
+      "url": "https://qiita.com/na-tamura/items/f5df5b80a3ecc6fce4f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:23:37+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-86da13f2a8",
       "source": "sns",
       "sub_source": "Qiita",
@@ -88,6 +130,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-8b01ce4097",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "異なるマルチキャストIPなのにMACアドレスが同じ？ CMLでスイッチの転送を確認してみた",
+      "url": "https://qiita.com/dahina_cisco/items/33518d951c828d2eb011?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:07:47+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-9b2ef5c576",
       "source": "sns",
       "sub_source": "Qiita",
@@ -113,6 +169,20 @@
         "Qiita"
       ],
       "date": "2026-12-24T07:04:44+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-ebc119cfb5",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ネットワークエンジニアの皆さん、自分のPCからAIにラボ機器を触らせてみませんか？",
+      "url": "https://qiita.com/eiuemura/items/ddc3a353a322afc380f7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-24T07:03:05+09:00",
       "hatena_count": 0
     },
     {
@@ -267,6 +337,20 @@
         "Qiita"
       ],
       "date": "2026-12-23T13:48:08+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9230e583df",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "IXIAとCalnex Paragon-Xは何を測っている？Ciscoルーターと学ぶネットワーク測定器入門",
+      "url": "https://qiita.com/yumin4141/items/8195e42d9a526d2656c4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T11:54:29+09:00",
       "hatena_count": 0
     },
     {
@@ -769,6 +853,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-cde0b63007",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Terraform】applyしても差分が消えない！CloudWatch Logsの保持期間ポリシーと併用してみた",
+      "url": "https://qiita.com/KyoyaNishida/items/8c0198a6c415cf8faa73?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-23T00:55:51+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-a58ef8d6f4",
       "source": "sns",
       "sub_source": "Qiita",
@@ -851,6 +949,20 @@
       ],
       "date": "2026-12-22T14:12:38+09:00",
       "severity": "critical",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-b7f3e0aca2",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Meraki DashboardのAI アシスタントに自宅ネットワークのトラブルシュートをさせてみた",
+      "url": "https://qiita.com/masoba/items/bce949c25b20a88a5b2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-22T13:09:06+09:00",
       "hatena_count": 0
     },
     {
@@ -6352,118 +6464,6 @@
         "Qiita"
       ],
       "date": "2026-12-07T23:40:19+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c083a5cd0f",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【禁忌】くそ、持っていかれた。。！AIにメンバーの業務を全部！()",
-      "url": "https://qiita.com/at-ma/items/a7321147e295ff226fda?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T23:24:32+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0cbafbc4fa",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "スプシを渡さずに進捗だけ見せる。Sheets canvasのダッシュボード公開してみた",
-      "url": "https://qiita.com/sakakitani/items/d1e75cb16e2d7468df24?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T23:14:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ccfa2df9d1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "技術力という枷にハマった学生エンジニアへ",
-      "url": "https://qiita.com/Inlet-back/items/b1384c396ce80add81a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T21:18:23+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c8abb2556d",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【PHP】PEAR/PECL終了のお知らせ",
-      "url": "https://qiita.com/rana_kualu/items/4720e785840df6958d6b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T20:31:52+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-27a856a8ae",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "チャットは“ほぼ”間違った UI？ GitHub Blog「When chat is the wrong UI」を読んで、Canvas で自作ツールを作ってみた",
-      "url": "https://qiita.com/shahin0809/items/38c3709c05ae7ab3adb1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T20:08:35+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-59e88c9b1f",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "Knowledge Catalog の用語集で、AI に集計の定義を伝える！【Google Cloud で業務効率化】",
-      "url": "https://qiita.com/harunatotsuka/items/204ce69a66be7664dc84?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T15:13:07+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-a1cc2d2586",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "エンジニアになって、大学で学んだUI/UXを考え直した",
-      "url": "https://qiita.com/lee-jiwon/items/9c05d4b32689ad56beb9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T13:09:22+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ab90be5745",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ソフトウェアファクトリーをつくってわかった14の教訓(14 Lessons from Software Factory Building)",
-      "url": "https://qiita.com/uehaj/items/8fec0c0f5488007fffea?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-07T12:08:48+09:00",
       "hatena_count": 0
     },
     {
