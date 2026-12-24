@@ -121,13 +121,13 @@
       "sub_source": "Zenn",
       "title": "git worktree friendly なローカル開発環境を構築した話",
       "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "zenn-92f311eecb",
@@ -135,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 38,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 38
+      "hatena_count": 39
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -192,13 +192,13 @@
       "sub_source": "Zenn",
       "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
       "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 10:02:54 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "zenn-15e1875f0f",
@@ -274,6 +274,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-1ab71fbc84",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 15:00:06 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-6fa4492d3c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -285,20 +299,6 @@
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-0a73743c48",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "メタフレームワークと Hono",
-      "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 08:54:25 GMT",
       "hatena_count": 3
     }
   ],
