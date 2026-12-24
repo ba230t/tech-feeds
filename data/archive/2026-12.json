@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (3件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. 開発パイプラインと内製コーディングエージェントの現在\n\n5. Google Cloud の FDE について紹介",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (3件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n4. Google Cloud の FDE について紹介\n\n5. 開発パイプラインと内製コーディングエージェントの現在",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 143,
+      "score": 145,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 143
+      "hatena_count": 145
     },
     {
       "id": "zenn-e69b2cac15",
@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
       "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 53,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 53
+      "hatena_count": 54
     },
     {
       "id": "techracho-10e1220cbf",
@@ -131,6 +131,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-5a437d626b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud の FDE について紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "score": 24,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
+      "hatena_count": 24
+    },
+    {
       "id": "zenn-ecab6a8267",
       "source": "sns",
       "sub_source": "Zenn",
@@ -143,20 +157,6 @@
       ],
       "date": "Tue, 22 Dec 2026 01:51:59 GMT",
       "hatena_count": 22
-    },
-    {
-      "id": "zenn-5a437d626b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud の FDE について紹介",
-      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 19,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 19
     },
     {
       "id": "zenn-df47c87086",
@@ -173,6 +173,20 @@
       "hatena_count": 15
     },
     {
+      "id": "zenn-22174b04ce",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "hatena_count": 13
+    },
+    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -185,6 +199,20 @@
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
       "hatena_count": 6
+    },
+    {
+      "id": "zenn-92f311eecb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その処理 wasm で書く？ JS で書く？",
+      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -232,20 +260,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-22174b04ce",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "zenn-6dae991db1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -286,21 +300,6 @@
       ],
       "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "jpcert-aaca15cce0",
-      "source": "jpcert",
-      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-      "score": 2,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-17T15:50+09:00",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
