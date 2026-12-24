@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 146,
+      "score": 147,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 146
+      "hatena_count": 147
     },
     {
       "id": "zenn-e69b2cac15",
@@ -159,6 +159,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-1ab71fbc84",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "暗黙知をAIで言語化する",
+      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
+      "score": 28,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 15:00:06 GMT",
+      "hatena_count": 28
+    },
+    {
       "id": "zenn-5a437d626b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -171,20 +185,6 @@
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
       "hatena_count": 28
-    },
-    {
-      "id": "zenn-1ab71fbc84",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "暗黙知をAIで言語化する",
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 26,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 26
     },
     {
       "id": "zenn-b039b8ac43",
