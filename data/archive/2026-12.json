@@ -87,6 +87,20 @@
       "hatena_count": 55
     },
     {
+      "id": "zenn-22174b04ce",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "hatena_count": 47
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -102,32 +116,18 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-22174b04ce",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 46
-    },
-    {
       "id": "zenn-92f311eecb",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 45,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 45
+      "hatena_count": 46
     },
     {
       "id": "zenn-d82856781c",
@@ -149,13 +149,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 38,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 38
+      "hatena_count": 39
     },
     {
       "id": "ipa-bf1fb5b784",
