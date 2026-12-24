@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T01:34:26.582819+00:00",
+  "updated_at": "2026-12-24T02:06:48.089283+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
       "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
-      "score": 7,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:08 GMT",
-      "hatena_count": 7
+      "hatena_count": 8
     },
     {
       "id": "zenn-6fa4492d3c",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 18,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 18
+      "hatena_count": 27
     },
     {
       "id": "zenn-5a437d626b",
@@ -6753,13 +6753,27 @@
       "sub_source": "Zenn",
       "title": "git worktree friendly なローカル開発環境を構築した話",
       "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 22,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 22
+      "hatena_count": 27
+    },
+    {
+      "id": "zenn-e3b1bf2c3f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 01:00:07 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-b3f451aec9",
@@ -6774,20 +6788,6 @@
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
       "hatena_count": 54
-    },
-    {
-      "id": "zenn-6dae991db1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
-      "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 10:31:58 GMT",
-      "hatena_count": 4
     },
     {
       "id": "zenn-df47c87086",
@@ -6837,13 +6837,13 @@
       "sub_source": "Zenn",
       "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
       "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 07:37:36 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
     },
     {
       "id": "zenn-5788aae80d",
@@ -6879,13 +6879,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
     },
     {
       "id": "zenn-ecab6a8267",
