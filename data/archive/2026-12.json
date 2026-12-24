@@ -78,13 +78,13 @@
       "sub_source": "Zenn",
       "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
       "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 54,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 54
+      "hatena_count": 55
     },
     {
       "id": "techracho-10e1220cbf",
@@ -178,13 +178,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 22,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 22
+      "hatena_count": 23
     },
     {
       "id": "zenn-b039b8ac43",
@@ -213,6 +213,20 @@
       ],
       "date": "Tue, 22 Dec 2026 10:02:54 GMT",
       "hatena_count": 17
+    },
+    {
+      "id": "zenn-db3d8d7b77",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ペネトレーションテストを本番環境へ",
+      "url": "https://zenn.dev/cscloud_blog/articles/43f40b58b96245",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 23:30:05 GMT",
+      "hatena_count": 9
     },
     {
       "id": "zenn-15e1875f0f",
@@ -286,20 +300,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-6fa4492d3c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
-      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 3
     }
   ],
   "security_highlights": [
