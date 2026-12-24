@@ -9,7 +9,7 @@
     "techracho": 10
   },
   "severity_counts": {
-    "high": 17,
+    "high": 16,
     "info": 56,
     "critical": 2,
     "medium": 7
@@ -206,13 +206,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 10,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 10
+      "hatena_count": 11
     },
     {
       "id": "zenn-15e1875f0f",
@@ -571,21 +571,6 @@
       ],
       "severity": "high",
       "date": "2026-12-09T12:11+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-5c0051828b",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "手動診断でしか見つからない脆弱性の話",
-      "url": "https://qiita.com/OedoSheeran/items/a1de3ee9ed1821d26ca3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-06T11:27:19+09:00",
-      "severity": "high",
       "hatena_count": 0
     }
   ]
