@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T15:33:13.235873+00:00",
+  "updated_at": "2026-12-24T16:05:05.550029+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,20 +6677,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-8db2484af0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "育児を手助けする AI エージェントを作成してみた",
-      "url": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 07:08:37 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-d8c5d88ab4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6703,6 +6689,20 @@
       ],
       "date": "Thu, 24 Dec 2026 03:21:08 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-708b5cf69c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-640e5ebdde",
