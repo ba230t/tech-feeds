@@ -121,13 +121,13 @@
       "sub_source": "Zenn",
       "title": "git worktree friendly なローカル開発環境を構築した話",
       "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 41,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 41
+      "hatena_count": 42
     },
     {
       "id": "zenn-92f311eecb",
@@ -135,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 36,
+      "score": 38,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 36
+      "hatena_count": 38
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -171,20 +171,6 @@
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
       "hatena_count": 27
-    },
-    {
-      "id": "zenn-ecab6a8267",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発パイプラインと内製コーディングエージェントの現在",
-      "url": "https://zenn.dev/xtm_blog/articles/inhouse-coding-agent-now",
-      "score": 22,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 01:51:59 GMT",
-      "hatena_count": 22
     },
     {
       "id": "zenn-b039b8ac43",
@@ -288,18 +274,32 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-6dae991db1",
+      "id": "zenn-6fa4492d3c",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
-      "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
-      "score": 4,
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 10:31:58 GMT",
-      "hatena_count": 4
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
+      "id": "zenn-0a73743c48",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "メタフレームワークと Hono",
+      "url": "https://zenn.dev/morinokami/articles/hono-as-a-building-block-for-metaframeworks",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 08:54:25 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
