@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
       "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 145,
+      "score": 146,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 145
+      "hatena_count": 146
     },
     {
       "id": "zenn-e69b2cac15",
@@ -50,13 +50,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 67,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 67
+      "hatena_count": 68
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -64,13 +64,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 66,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 66
+      "hatena_count": 67
     },
     {
       "id": "zenn-b3f451aec9",
@@ -107,13 +107,13 @@
       "sub_source": "Zenn",
       "title": "git worktree friendly なローカル開発環境を構築した話",
       "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 45,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 45
+      "hatena_count": 46
     },
     {
       "id": "zenn-92f311eecb",
@@ -121,13 +121,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "zenn-d82856781c",
@@ -135,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
       "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 44,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 44
+      "hatena_count": 45
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -164,13 +164,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud の FDE について紹介",
       "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 27,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 27
+      "hatena_count": 28
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -178,13 +178,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
     },
     {
       "id": "zenn-b039b8ac43",
@@ -192,13 +192,13 @@
       "sub_source": "Zenn",
       "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
       "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:08 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-df47c87086",
@@ -215,6 +215,34 @@
       "hatena_count": 17
     },
     {
+      "id": "zenn-db3d8d7b77",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ペネトレーションテストを本番環境へ",
+      "url": "https://zenn.dev/cscloud_blog/articles/43f40b58b96245",
+      "score": 10,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 23:30:05 GMT",
+      "hatena_count": 10
+    },
+    {
+      "id": "zenn-71955ef303",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
+      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -227,20 +255,6 @@
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-71955ef303",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
-      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -286,20 +300,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-6fa4492d3c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
-      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 3
     }
   ],
   "security_highlights": [
