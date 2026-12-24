@@ -64,13 +64,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 64,
+      "score": 65,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 64
+      "hatena_count": 65
     },
     {
       "id": "zenn-b3f451aec9",
@@ -136,13 +136,13 @@
       "sub_source": "Zenn",
       "title": "Google Cloud の FDE について紹介",
       "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
     },
     {
       "id": "zenn-ecab6a8267",
@@ -159,6 +159,34 @@
       "hatena_count": 22
     },
     {
+      "id": "zenn-22174b04ce",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "git worktree friendly なローカル開発環境を構築した話",
+      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "score": 20,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "hatena_count": 20
+    },
+    {
+      "id": "zenn-92f311eecb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "その処理 wasm で書く？ JS で書く？",
+      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "score": 15,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
+      "hatena_count": 15
+    },
+    {
       "id": "zenn-df47c87086",
       "source": "sns",
       "sub_source": "Zenn",
@@ -173,20 +201,6 @@
       "hatena_count": 15
     },
     {
-      "id": "zenn-22174b04ce",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 13
-    },
-    {
       "id": "zenn-15e1875f0f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -199,20 +213,6 @@
       ],
       "date": "Tue, 22 Dec 2026 03:00:05 GMT",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-92f311eecb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -260,6 +260,20 @@
       "hatena_count": 4
     },
     {
+      "id": "zenn-b039b8ac43",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
+      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:08 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-6dae991db1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -285,20 +299,6 @@
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 09:00:07 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-71955ef303",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "型チェック・Lint・整形をRust製に替えたら、検査時間が6分から1分半になった話（tsrs・Oxlint・Oxfmt）",
-      "url": "https://zenn.dev/zozotech/articles/015c191f0ae8b8",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 3
     }
   ],
