@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-24T07:33:34.084445+00:00",
+  "updated_at": "2026-12-24T08:06:24.601140+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 1
+    },
     {
       "id": "qiita-ab54ab3aa0",
       "source": "sns",
@@ -584,21 +599,6 @@
       ],
       "date": "2026-12-22T19:53:17+09:00",
       "hatena_count": 0
-    },
-    {
-      "id": "jpcert-be89678194",
-      "source": "jpcert",
-      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-22T15:58+09:00",
-      "hatena_count": 1
     },
     {
       "id": "qiita-e40d2670b2",
@@ -6678,32 +6678,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-d8c5d88ab4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "チームビルディングとしての雑談のすすめ",
-      "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 03:21:08 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 7,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 7
+      "hatena_count": 10
     },
     {
       "id": "zenn-b039b8ac43",
@@ -6753,13 +6739,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "zenn-5a437d626b",
@@ -6788,6 +6774,20 @@
       ],
       "date": "Wed, 23 Dec 2026 04:00:18 GMT",
       "hatena_count": 44
+    },
+    {
+      "id": "zenn-e3b1bf2c3f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIがルールを守るデザインシステムへ 〜2026年にやってよかったこと〜",
+      "url": "https://zenn.dev/xtm_blog/articles/design-system-2026-retrospective",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 01:00:07 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-b3f451aec9",

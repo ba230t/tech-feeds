@@ -3,14 +3,14 @@
   "total_articles": 486,
   "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (2件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n2. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (3件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. git worktree friendly なローカル開発環境を構築した話\n\n4. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話\n\n5. その処理 wasm で書く？ JS で書く？",
   "source_counts": {
-    "sns": 405,
     "jpcert": 65,
+    "sns": 405,
     "ipa": 6,
     "techracho": 10
   },
   "severity_counts": {
-    "info": 56,
     "high": 17,
+    "info": 56,
     "critical": 2,
     "medium": 7
   },
@@ -135,13 +135,13 @@
       "sub_source": "Zenn",
       "title": "その処理 wasm で書く？ JS で書く？",
       "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -206,13 +206,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 7,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 7
+      "hatena_count": 10
     },
     {
       "id": "zenn-15e1875f0f",
@@ -319,6 +319,21 @@
       "hatena_count": 75
     },
     {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 1
+    },
+    {
       "id": "jpcert-bbadf78d72",
       "source": "jpcert",
       "title": "Weekly Report: Node.js同梱のV8が実装するJSON.parse()におけるメモリ破損の脆弱性（CVE-2026-143945）に関する注意喚起",
@@ -347,21 +362,6 @@
       "severity": "high",
       "date": "2026-12-23T09:10+09:00",
       "hatena_count": 0
-    },
-    {
-      "id": "jpcert-be89678194",
-      "source": "jpcert",
-      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "score": 1,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-22T15:58+09:00",
-      "hatena_count": 1
     },
     {
       "id": "qiita-dd12c122aa",
