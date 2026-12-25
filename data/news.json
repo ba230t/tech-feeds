@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:33:01.158614+00:00",
+  "updated_at": "2026-12-25T08:06:32.582030+00:00",
   "count": 500,
   "items": [
     {
@@ -6677,18 +6677,46 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-8b0fb2ee85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
+      "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 05:23:37 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-7ab459b202",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-eed4514ad6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
       "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "score": 66,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "hatena_count": 66
+      "hatena_count": 68
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6752,13 +6780,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 395,
+      "score": 402,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 395
+      "hatena_count": 402
     },
     {
       "id": "zenn-640e5ebdde",
@@ -6766,13 +6794,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントとライブラリの進化",
       "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-a2def926c0",
@@ -6859,20 +6887,6 @@
       "hatena_count": 28
     },
     {
-      "id": "zenn-b3f451aec9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす",
-      "url": "https://zenn.dev/yusuga/articles/macos-self-hosted-runner-user",
-      "score": 55,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 22:53:52 GMT",
-      "hatena_count": 55
-    },
-    {
       "id": "zenn-b8b74d7de1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6913,20 +6927,6 @@
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
       "hatena_count": 45
-    },
-    {
-      "id": "zenn-a17acf9a83",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った",
-      "url": "https://zenn.dev/emuni/articles/workflow-improvement-kun-agent-cli",
-      "score": 149,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 23:00:51 GMT",
-      "hatena_count": 149
     },
     {
       "id": "zenn-f61fd9ae81",
