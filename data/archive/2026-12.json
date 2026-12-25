@@ -92,13 +92,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 47,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 47
+      "hatena_count": 51
     },
     {
       "id": "zenn-22174b04ce",
@@ -201,6 +201,20 @@
       "hatena_count": 24
     },
     {
+      "id": "zenn-708b5cf69c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "score": 9,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "hatena_count": 9
+    },
+    {
       "id": "zenn-71955ef303",
       "source": "sns",
       "sub_source": "Zenn",
@@ -213,20 +227,6 @@
       ],
       "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 7
-    },
-    {
-      "id": "zenn-708b5cf69c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 6
     },
     {
       "id": "zenn-15e1875f0f",
