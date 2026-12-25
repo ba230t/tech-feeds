@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T10:32:55.496583+00:00",
+  "updated_at": "2026-12-25T11:04:29.374139+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 9,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 9
+      "hatena_count": 14
     },
     {
       "id": "zenn-eed4514ad6",
@@ -6711,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
       "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "score": 79,
+      "score": 81,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "hatena_count": 79
+      "hatena_count": 81
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6781,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 428,
+      "score": 434,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 428
+      "hatena_count": 434
     },
     {
       "id": "zenn-640e5ebdde",
