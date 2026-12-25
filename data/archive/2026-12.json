@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n6. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (3件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. その処理 wasm で書く？ JS で書く？\n\n3. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n6. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (3件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. その処理 wasm で書く？ JS で書く？\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 446,
+      "score": 449,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 446
+      "hatena_count": 449
     },
     {
       "id": "zenn-eed4514ad6",
@@ -129,6 +129,20 @@
       "hatena_count": 48
     },
     {
+      "id": "zenn-7ab459b202",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
+      "hatena_count": 47
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -158,20 +172,6 @@
       "hatena_count": 45
     },
     {
-      "id": "zenn-7ab459b202",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 40
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -185,20 +185,6 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-5a437d626b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Google Cloud の FDE について紹介",
-      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
-      "score": 28,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
-      "hatena_count": 28
     },
     {
       "id": "zenn-b039b8ac43",
@@ -293,13 +279,28 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 3,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 3
+      "hatena_count": 4
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
