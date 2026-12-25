@@ -21,13 +21,27 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 415,
+      "score": 421,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 415
+      "hatena_count": 421
+    },
+    {
+      "id": "zenn-eed4514ad6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
+      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
+      "score": 77,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 23:38:58 GMT",
+      "hatena_count": 77
     },
     {
       "id": "zenn-e69b2cac15",
@@ -43,20 +57,6 @@
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
       "hatena_count": 76
-    },
-    {
-      "id": "zenn-eed4514ad6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "score": 74,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "hatena_count": 74
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -106,13 +106,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 49,
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 49
+      "hatena_count": 50
     },
     {
       "id": "zenn-92f311eecb",
@@ -229,6 +229,20 @@
       "hatena_count": 9
     },
     {
+      "id": "zenn-7ab459b202",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
+      "hatena_count": 8
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -271,20 +285,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-7ab459b202",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 4
     },
     {
