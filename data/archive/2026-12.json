@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 71,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 71
+      "hatena_count": 75
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 67,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 67
+      "hatena_count": 68
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -105,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 54,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 54
+      "hatena_count": 55
     },
     {
       "id": "zenn-92f311eecb",
@@ -200,6 +200,20 @@
       "hatena_count": 18
     },
     {
+      "id": "zenn-8cc23973f1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "モンスト DB の Aurora 移行奮闘記",
+      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+      "score": 12,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:01:38 GMT",
+      "hatena_count": 12
+    },
+    {
       "id": "zenn-640e5ebdde",
       "source": "sns",
       "sub_source": "Zenn",
@@ -219,13 +233,28 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
+    },
+    {
+      "id": "techracho-1b08ae4a11",
+      "source": "techracho",
+      "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
+      "score": 6,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 25 Nov 2026 08:30:22 +0000",
+      "hatena_count": 6
     },
     {
       "id": "techracho-ee4018c786",
@@ -240,21 +269,6 @@
         "日本語"
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 5
-    },
-    {
-      "id": "techracho-1b08ae4a11",
-      "source": "techracho",
-      "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
-      "score": 5,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 5
     },
     {
@@ -285,21 +299,6 @@
       ],
       "severity": "high",
       "date": "2026-12-24T16:40+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "jpcert-aaca15cce0",
-      "source": "jpcert",
-      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
-      "score": 2,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-17T15:50+09:00",
       "hatena_count": 2
     }
   ],

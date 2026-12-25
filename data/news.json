@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:33:02.438677+00:00",
+  "updated_at": "2026-12-25T23:04:19.633481+00:00",
   "count": 500,
   "items": [
     {
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 2,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 2
+      "hatena_count": 12
     },
     {
       "id": "zenn-8b0fb2ee85",
@@ -6725,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 71,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 71
+      "hatena_count": 75
     },
     {
       "id": "zenn-f937afeea2",
@@ -6767,13 +6767,13 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 8,
+      "score": 9,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 8
+      "hatena_count": 9
     },
     {
       "id": "zenn-8db2484af0",
@@ -6851,13 +6851,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 54,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 54
+      "hatena_count": 55
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6949,13 +6949,13 @@
       "sub_source": "Zenn",
       "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
       "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 67,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 67
+      "hatena_count": 68
     },
     {
       "id": "techracho-a4c826cf8b",
@@ -7067,7 +7067,7 @@
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
-      "score": 5,
+      "score": 6,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -7075,7 +7075,7 @@
         "日本語"
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
-      "hatena_count": 5
+      "hatena_count": 6
     },
     {
       "id": "techracho-10e1220cbf",
