@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T03:33:26.712919+00:00",
+  "updated_at": "2026-12-25T04:05:34.857111+00:00",
   "count": 500,
   "items": [
     {
@@ -6710,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 317,
+      "score": 337,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 317
+      "hatena_count": 337
     },
     {
       "id": "zenn-640e5ebdde",
@@ -6724,13 +6724,27 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントとライブラリの進化",
       "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
+    },
+    {
+      "id": "zenn-a2def926c0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
+      "hatena_count": 47
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6759,6 +6773,20 @@
       ],
       "date": "Wed, 23 Dec 2026 09:00:08 GMT",
       "hatena_count": 24
+    },
+    {
+      "id": "zenn-6fa4492d3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 3
     },
     {
       "id": "zenn-0a73743c48",
@@ -6801,20 +6829,6 @@
       ],
       "date": "Wed, 23 Dec 2026 04:22:47 GMT",
       "hatena_count": 28
-    },
-    {
-      "id": "zenn-22174b04ce",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-      "score": 47,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
-      "hatena_count": 47
     },
     {
       "id": "zenn-b3f451aec9",
@@ -6871,20 +6885,6 @@
       ],
       "date": "Tue, 22 Dec 2026 04:32:01 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-15e1875f0f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 6
     },
     {
       "id": "zenn-d82856781c",
