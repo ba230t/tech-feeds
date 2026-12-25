@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n**技術トレンド (3件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. その処理 wasm で書く？ JS で書く？",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n6. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (3件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. その処理 wasm で書く？ JS で書く？",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 276,
+      "score": 298,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 276
+      "hatena_count": 298
     },
     {
       "id": "zenn-a17acf9a83",
@@ -115,6 +115,20 @@
       "hatena_count": 52
     },
     {
+      "id": "zenn-a2def926c0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
+      "hatena_count": 47
+    },
+    {
       "id": "zenn-92f311eecb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -142,20 +156,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-a2def926c0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 45
     },
     {
       "id": "zenn-d82856781c",
@@ -220,13 +220,13 @@
       "sub_source": "Zenn",
       "title": "社内でローカルLLMを構築して使ってみた話",
       "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "zenn-71955ef303",

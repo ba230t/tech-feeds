@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:33:47.754415+00:00",
+  "updated_at": "2026-12-25T03:05:25.736710+00:00",
   "count": 500,
   "items": [
     {
@@ -6696,13 +6696,13 @@
       "sub_source": "Zenn",
       "title": "社内でローカルLLMを構築して使ってみた話",
       "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "zenn-4b35651ffc",
@@ -6710,13 +6710,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 276,
+      "score": 298,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 276
+      "hatena_count": 298
     },
     {
       "id": "zenn-640e5ebdde",
@@ -6738,13 +6738,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 45,
+      "score": 47,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 45
+      "hatena_count": 47
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6775,6 +6775,20 @@
       "hatena_count": 24
     },
     {
+      "id": "zenn-6fa4492d3c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
+      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-0a73743c48",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6787,20 +6801,6 @@
       ],
       "date": "Wed, 23 Dec 2026 08:54:25 GMT",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-61ea93cdae",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代のテスト戦略：Playwright × Claude Code で E2E を厚めに整備する",
-      "url": "https://zenn.dev/mediba/articles/0bf19a4a4ec843",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 08:50:13 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-92f311eecb",
