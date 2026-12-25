@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (4件)**\n\n1. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n2. さようならRails\n\n3. 暗黙知をAIで言語化する\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. git worktree friendly なローカル開発環境を構築した話\n\n4. その処理 wasm で書く？ JS で書く？\n\n5. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 脆弱性対応を自律的に行うSecurity Factoryを構築する\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. Claude Code・Codex との壁打ちで業務フローを図にし、改善の打ち手を作る「業務改善くん」を作った\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n2. 普段使っている Mac に CI 用のユーザを作り、裏で GitHub Actions の self-hosted runner を動かす\n\n3. その処理 wasm で書く？ JS で書く？\n\n4. マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -15,6 +15,20 @@
     "medium": 7
   },
   "top_articles": [
+    {
+      "id": "zenn-4b35651ffc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "score": 193,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:23:26 GMT",
+      "hatena_count": 193
+    },
     {
       "id": "zenn-a17acf9a83",
       "source": "sns",
@@ -92,26 +106,26 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 51,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 51
+      "hatena_count": 52
     },
     {
-      "id": "zenn-22174b04ce",
+      "id": "zenn-92f311eecb",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "git worktree friendly なローカル開発環境を構築した話",
-      "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
+      "title": "その処理 wasm で書く？ JS で書く？",
+      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
       "score": 47,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 04:00:18 GMT",
+      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
       "hatena_count": 47
     },
     {
@@ -130,20 +144,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-92f311eecb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 46
-    },
-    {
       "id": "zenn-d82856781c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -156,6 +156,20 @@
       ],
       "date": "Tue, 22 Dec 2026 02:00:05 GMT",
       "hatena_count": 45
+    },
+    {
+      "id": "zenn-a2def926c0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+      "score": 43,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
+      "hatena_count": 43
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -206,13 +220,13 @@
       "sub_source": "Zenn",
       "title": "社内でローカルLLMを構築して使ってみた話",
       "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 9,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 9
+      "hatena_count": 11
     },
     {
       "id": "zenn-71955ef303",
@@ -227,20 +241,6 @@
       ],
       "date": "Tue, 22 Dec 2026 07:37:36 GMT",
       "hatena_count": 7
-    },
-    {
-      "id": "zenn-15e1875f0f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "越境が大事っぽいけどむずい",
-      "url": "https://zenn.dev/levtech/articles/0795f69b112afd",
-      "score": 6,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 03:00:05 GMT",
-      "hatena_count": 6
     },
     {
       "id": "techracho-ee4018c786",
@@ -288,17 +288,17 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-6fa4492d3c",
+      "id": "zenn-640e5ebdde",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "将棋で「双方負け」になる局面があることをLean 4で証明する",
-      "url": "https://zenn.dev/ymg_aq/articles/dd26b9afa43de4",
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
       "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 09:00:07 GMT",
+      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
       "hatena_count": 3
     }
   ],
