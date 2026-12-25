@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:04:42.538262+00:00",
+  "updated_at": "2026-12-25T13:33:12.869233+00:00",
   "count": 500,
   "items": [
     {
@@ -6678,20 +6678,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-8cc23973f1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-8b0fb2ee85",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6711,27 +6697,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 30,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 30
-    },
-    {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 0
+      "hatena_count": 24
     },
     {
       "id": "zenn-eed4514ad6",
@@ -6739,13 +6711,13 @@
       "sub_source": "Zenn",
       "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
       "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "score": 83,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "hatena_count": 83
+      "hatena_count": 82
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6809,13 +6781,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 443,
+      "score": 442,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 443
+      "hatena_count": 442
     },
     {
       "id": "zenn-640e5ebdde",
@@ -6837,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 52,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 52
+      "hatena_count": 51
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6874,6 +6846,20 @@
       "hatena_count": 24
     },
     {
+      "id": "zenn-61ea93cdae",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI時代のテスト戦略：Playwright × Claude Code で E2E を厚めに整備する",
+      "url": "https://zenn.dev/mediba/articles/0bf19a4a4ec843",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 08:50:13 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-92f311eecb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6886,6 +6872,20 @@
       ],
       "date": "Wed, 23 Dec 2026 07:14:35 GMT",
       "hatena_count": 48
+    },
+    {
+      "id": "zenn-5a437d626b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Google Cloud の FDE について紹介",
+      "url": "https://zenn.dev/google_cloud_jp/articles/ddee2b440b5eff",
+      "score": 28,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 23 Dec 2026 04:22:47 GMT",
+      "hatena_count": 28
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -6957,6 +6957,21 @@
       "date": "Mon, 21 Dec 2026 02:19:13 GMT",
       "severity": "high",
       "hatena_count": 76
+    },
+    {
+      "id": "techracho-a4c826cf8b",
+      "source": "techracho",
+      "title": "Ruby 4.1.0がリリースされました",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_25/163374",
+      "score": 0,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Fri, 25 Dec 2026 13:28:01 +0000",
+      "hatena_count": 0
     },
     {
       "id": "techracho-89b0d315c7",
@@ -7091,21 +7106,6 @@
         "日本語"
       ],
       "date": "Thu, 19 Nov 2026 01:18:15 +0000",
-      "hatena_count": 1
-    },
-    {
-      "id": "techracho-7d9e7aecae",
-      "source": "techracho",
-      "title": "Ruby: stackprof はプロファイラのしくみを学ぶのに最適（Euruko 2025講演）（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_17/160871",
-      "score": 1,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 17 Nov 2026 08:30:11 +0000",
       "hatena_count": 1
     }
   ]
