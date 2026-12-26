@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. さようならRails\n\n4. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n5. 暗黙知をAIで言語化する\n\n6. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n4. その処理 wasm で書く？ JS で書く？",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n4. さようならRails\n\n5. 暗黙知をAIで言語化する\n\n6. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n4. その処理 wasm で書く？ JS で書く？",
   "source_counts": {
     "sns": 416,
     "jpcert": 54,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 453,
+      "score": 455,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 453
+      "hatena_count": 455
     },
     {
       "id": "zenn-f937afeea2",
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 151,
+      "score": 186,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 151
+      "hatena_count": 186
     },
     {
       "id": "zenn-7ab459b202",
@@ -49,13 +49,27 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 88,
+      "score": 89,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 88
+      "hatena_count": 89
+    },
+    {
+      "id": "zenn-927c3aea0d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "score": 82,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
+      "hatena_count": 82
     },
     {
       "id": "zenn-8cc23973f1",
@@ -63,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 72,
+      "score": 76,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 72
+      "hatena_count": 76
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -100,32 +114,18 @@
       "hatena_count": 69
     },
     {
-      "id": "zenn-927c3aea0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 67,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 67
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 57,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 57
+      "hatena_count": 58
     },
     {
       "id": "zenn-a2def926c0",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 56,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 56
+      "hatena_count": 57
     },
     {
       "id": "zenn-92f311eecb",
@@ -171,6 +171,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-69c6c60ba4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
+      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
+      "score": 39,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 16:10:17 GMT",
+      "hatena_count": 39
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -186,32 +200,18 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-69c6c60ba4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 33
-    },
-    {
       "id": "zenn-ea695d5b49",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "zenn-708b5cf69c",
@@ -226,6 +226,20 @@
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
       "hatena_count": 20
+    },
+    {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "hatena_count": 13
     },
     {
       "id": "zenn-640e5ebdde",
@@ -284,20 +298,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-b0074d3e27",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
       "hatena_count": 4
     }
   ],
