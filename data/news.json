@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T22:04:13.890179+00:00",
+  "updated_at": "2026-12-26T22:33:01.106424+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,18 +6667,32 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-065693d9e9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-69c6c60ba4",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 69,
+      "score": 70,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 69
+      "hatena_count": 70
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6756,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 90,
+      "score": 95,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 90
+      "hatena_count": 95
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6770,13 +6784,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 124,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 124
+      "hatena_count": 125
     },
     {
       "id": "zenn-7ab459b202",
@@ -6861,20 +6875,6 @@
       ],
       "date": "Thu, 24 Dec 2026 01:21:11 GMT",
       "hatena_count": 11
-    },
-    {
-      "id": "zenn-a2def926c0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 58,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 58
     },
     {
       "id": "zenn-1ab71fbc84",
