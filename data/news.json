@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T02:33:06.559734+00:00",
+  "updated_at": "2026-12-26T03:04:59.771215+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6697,13 +6697,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 48,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 48
+      "hatena_count": 57
     },
     {
       "id": "zenn-8b0fb2ee85",
@@ -6720,18 +6720,32 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-7ab459b202",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 78,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 78
+      "hatena_count": 79
     },
     {
       "id": "zenn-f937afeea2",
@@ -6739,13 +6753,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 4,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 4
+      "hatena_count": 18
     },
     {
       "id": "zenn-eed4514ad6",
@@ -6767,27 +6781,13 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 12,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 12
-    },
-    {
-      "id": "zenn-8db2484af0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "育児を手助けする AI エージェントを作成してみた",
-      "url": "https://zenn.dev/yutakon/articles/2cf328e57dd785",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 07:08:37 GMT",
-      "hatena_count": 0
+      "hatena_count": 14
     },
     {
       "id": "zenn-d8c5d88ab4",
@@ -6823,13 +6823,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 453,
+      "score": 452,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 453
+      "hatena_count": 452
     },
     {
       "id": "zenn-640e5ebdde",
