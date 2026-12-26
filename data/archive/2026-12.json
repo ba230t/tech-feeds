@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 146,
+      "score": 151,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 146
+      "hatena_count": 151
     },
     {
       "id": "zenn-7ab459b202",
@@ -105,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 65,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 65
+      "hatena_count": 67
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -171,20 +171,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-d82856781c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 46
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -205,13 +191,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 30,
+      "score": 33,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 30
+      "hatena_count": 33
     },
     {
       "id": "zenn-ea695d5b49",
@@ -219,13 +205,13 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "zenn-708b5cf69c",
@@ -233,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "社内でローカルLLMを構築して使ってみた話",
       "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "zenn-640e5ebdde",
@@ -298,6 +284,20 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 4
+    },
+    {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
       "hatena_count": 4
     }
   ],
