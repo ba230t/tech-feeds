@@ -1,7 +1,78 @@
 {
-  "updated_at": "2026-12-26T20:04:09.156045+00:00",
+  "updated_at": "2026-12-26T20:32:54.238446+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-8aacb580d8",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "300億ベクトルを4つのAI機能に活かす ― FilevineのリーガルAI検索基盤とZilliz Cloud",
+      "url": "https://qiita.com/sphereSky/items/69bc328a7cc32fcedce2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T00:51:00+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-51659c4628",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIエージェントの検索は1回では終わらない ― Context EngineeringとMilvusによる検索基盤設計",
+      "url": "https://qiita.com/sphereSky/items/f98311394320b06f8d59?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-26T19:25:39+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-d32f319140",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2026年脆弱性報告の大幅増をデータで分析する",
+      "url": "https://qiita.com/tamura__246/items/b92c85e282d87f4a1392?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-26T15:27:57+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-c4ac8dc050",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Copilotクレジットの消費をPower Automateで毎日記録してPower BIで見える化する",
+      "url": "https://qiita.com/DaddyDaddy/items/427812264b8d718a9c93?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-26T13:12:01+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-017fae9c1d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【書評】『読んでつなげる GitHub Copilot』は GH-300 対策にも組織導入にもおすすめの一冊",
+      "url": "https://qiita.com/Takashi_Masumori/items/cb3ec6577b4b533857c5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-26T08:47:19+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-8f80be2035",
       "source": "sns",
@@ -14,6 +85,20 @@
         "Qiita"
       ],
       "date": "2026-12-26T05:32:43+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-7bb60b7806",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "KLayoutの不満点をなくしてみた",
+      "url": "https://qiita.com/Penguin-Buritin/items/6cd4a4203050ac6507d6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-26T00:44:18+09:00",
       "hatena_count": 0
     },
     {
@@ -238,6 +323,20 @@
         "Qiita"
       ],
       "date": "2026-12-25T07:11:28+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-30a2443371",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【エニプラボ】スマートウォッチを用いたスケジュール管理アプリを作成しています",
+      "url": "https://qiita.com/Yuki_Ishikawa/items/51c2baaa757c642b82e1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-25T07:10:56+09:00",
       "hatena_count": 0
     },
     {
@@ -6328,109 +6427,10 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-2a06dde8ef",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "我々新卒エンジニアは何を伸ばせばいいのか",
-      "url": "https://qiita.com/kokokoko0825/items/c99ab8ed63ffb03e6dff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-10T00:40:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-8e8ba1ebfe",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "VS Code 1.150 速報まとめ：マルチルート Agents・スマホで続き・デバッグ文脈・Inbox 優先度を一気に整理",
-      "url": "https://qiita.com/shahin0809/items/60129e68dfbc866648f2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T23:57:54+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-42ac789fec",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "『言語化のきっかけ』を言語化する",
-      "url": "https://qiita.com/KURIeIGHT/items/1d169d1a47cf27ddbc57?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T19:04:33+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-da3b2de28c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ExastroのAIアシスタントに自然言語で作業を頼み、Playbookを実行する手順",
-      "url": "https://qiita.com/Exastro-community/items/3991b7879d366c2b2ab4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T18:16:06+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-203edec65a",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI で作った画像が何度頼んでも思いどおりにならず、最初から作り直し…とはおさらば！Google Pics なら直したいところだけ直せた【Google Cloud で業務効率化】",
-      "url": "https://qiita.com/harunatotsuka/items/89da7395494f171ae1db?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T15:24:12+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-112eb81191",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIの書く文章が嫌いな私はこうやってAIに文章を書かせています",
-      "url": "https://qiita.com/4mdy/items/9f62693198832a703fb8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-09T14:13:12+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-ca2dae647e",
       "source": "jpcert",
       "title": "注意喚起: Adobe AcrobatおよびReaderの脆弱性（APSB26-204）に関する注意喚起  (公開)",
       "url": "https://www.jpcert.or.jp/at/2026/at260038.html",
-      "score": 0,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-09T12:11+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "jpcert-3392a2b9ce",
-      "source": "jpcert",
-      "title": "注意喚起: 2026年12月マイクロソフトセキュリティ更新プログラムに関する注意喚起  (公開)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260037.html",
       "score": 0,
       "author": "JPCERT/CC",
       "tags": [
