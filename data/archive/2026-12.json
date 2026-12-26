@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n6. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. モンスト DB の Aurora 移行奮闘記\n\n4. その処理 wasm で書く？ JS で書く？",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. さようならRails\n\n3. 暗黙知をAIで言語化する\n\n4. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n5. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n6. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n3. モンスト DB の Aurora 移行奮闘記\n\n4. その処理 wasm で書く？ JS で書く？",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -30,32 +30,18 @@
       "hatena_count": 452
     },
     {
-      "id": "zenn-eed4514ad6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIで実装が速くなるほど、確認が詰まる ── AI前提の開発環境にTiDBを選んだ理由",
-      "url": "https://zenn.dev/aircloset/articles/4456f7ea0a979e",
-      "score": 86,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 23:38:58 GMT",
-      "hatena_count": 86
-    },
-    {
       "id": "zenn-7ab459b202",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 82,
+      "score": 83,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 82
+      "hatena_count": 83
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -91,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 63,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 63
+      "hatena_count": 64
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -126,6 +112,20 @@
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
       "hatena_count": 56
+    },
+    {
+      "id": "zenn-f937afeea2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "score": 55,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
+      "hatena_count": 55
     },
     {
       "id": "zenn-92f311eecb",
@@ -171,20 +171,6 @@
       "hatena_count": 45
     },
     {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 42,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 42
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -200,18 +186,18 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-b039b8ac43",
+      "id": "zenn-927c3aea0d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "フロントエンドテストを速くしたいならVitestの設定を見直そう",
-      "url": "https://zenn.dev/socialplus/articles/a06277d632f76d",
-      "score": 24,
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 09:00:08 GMT",
-      "hatena_count": 24
+      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
+      "hatena_count": 27
     },
     {
       "id": "zenn-708b5cf69c",
@@ -233,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 15,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 15
+      "hatena_count": 16
     },
     {
       "id": "zenn-640e5ebdde",
@@ -299,6 +285,20 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-28d7ab0cf0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
