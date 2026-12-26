@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T11:04:07.172269+00:00",
+  "updated_at": "2026-12-26T11:32:56.331880+00:00",
   "count": 500,
   "items": [
     {
@@ -6672,13 +6672,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 41,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 41
+      "hatena_count": 44
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6686,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-28d7ab0cf0",
@@ -6756,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 14,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 14
+      "hatena_count": 18
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 87,
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 87
+      "hatena_count": 91
     },
     {
       "id": "zenn-7ab459b202",
@@ -6798,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 191,
+      "score": 198,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 191
+      "hatena_count": 198
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6812,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
       "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 21,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 21
+      "hatena_count": 22
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6854,13 +6854,13 @@
       "sub_source": "Zenn",
       "title": "コーディングエージェントとライブラリの進化",
       "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 10,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 10
+      "hatena_count": 11
     },
     {
       "id": "zenn-a2def926c0",
