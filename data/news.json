@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:32:51.073528+00:00",
+  "updated_at": "2026-12-26T10:04:21.208638+00:00",
   "count": 500,
   "items": [
     {
@@ -6672,13 +6672,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 36,
+      "score": 33,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 36
+      "hatena_count": 33
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6714,13 +6714,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 73,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 73
+      "hatena_count": 72
     },
     {
       "id": "zenn-8b0fb2ee85",
@@ -6751,18 +6751,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-927c3aea0d",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 74,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 74
+      "hatena_count": 67
     },
     {
       "id": "zenn-7ab459b202",
@@ -6784,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 166,
+      "score": 151,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 166
+      "hatena_count": 151
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6805,20 +6819,6 @@
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
       "hatena_count": 20
-    },
-    {
-      "id": "zenn-d8c5d88ab4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "チームビルディングとしての雑談のすすめ",
-      "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 03:21:08 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6840,13 +6840,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 454,
+      "score": 453,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 454
+      "hatena_count": 453
     },
     {
       "id": "zenn-640e5ebdde",
@@ -6868,13 +6868,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
       "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 57,
+      "score": 56,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 57
+      "hatena_count": 56
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6882,13 +6882,13 @@
       "sub_source": "Zenn",
       "title": "暗黙知をAIで言語化する",
       "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 58,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 58
+      "hatena_count": 57
     },
     {
       "id": "zenn-92f311eecb",
