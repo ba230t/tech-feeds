@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T07:32:57.235652+00:00",
+  "updated_at": "2026-12-26T08:05:30.096479+00:00",
   "count": 500,
   "items": [
     {
@@ -6683,13 +6683,27 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 26,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 26
+      "hatena_count": 29
+    },
+    {
+      "id": "zenn-fc0eedc79e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-28d7ab0cf0",
@@ -6711,13 +6725,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "zenn-8b0fb2ee85",
@@ -6748,18 +6762,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-927c3aea0d",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 55,
+      "score": 62,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 55
+      "hatena_count": 62
     },
     {
       "id": "zenn-7ab459b202",
@@ -6781,13 +6809,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 127,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 127
+      "hatena_count": 136
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6802,20 +6830,6 @@
       ],
       "date": "Thu, 24 Dec 2026 15:00:06 GMT",
       "hatena_count": 19
-    },
-    {
-      "id": "zenn-d8c5d88ab4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "チームビルディングとしての雑談のすすめ",
-      "url": "https://zenn.dev/gonsee/articles/28b252377563f5",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 03:21:08 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6928,20 +6942,6 @@
       ],
       "date": "Tue, 22 Dec 2026 04:32:01 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-d82856781c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 46
     },
     {
       "id": "zenn-f61fd9ae81",

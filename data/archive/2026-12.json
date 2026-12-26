@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. さようならRails\n\n4. 暗黙知をAIで言語化する\n\n5. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n6. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n4. その処理 wasm で書く？ JS で書く？",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. さようならRails\n\n4. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n5. 暗黙知をAIで言語化する\n\n6. AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n4. その処理 wasm で書く？ JS で書く？",
   "source_counts": {
     "sns": 405,
     "jpcert": 65,
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 127,
+      "score": 136,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 127
+      "hatena_count": 136
     },
     {
       "id": "zenn-7ab459b202",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -100,6 +100,20 @@
       "hatena_count": 69
     },
     {
+      "id": "zenn-927c3aea0d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
+      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
+      "score": 62,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
+      "hatena_count": 62
+    },
+    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -126,20 +140,6 @@
       ],
       "date": "Thu, 24 Dec 2026 00:00:07 GMT",
       "hatena_count": 56
-    },
-    {
-      "id": "zenn-927c3aea0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 55,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 55
     },
     {
       "id": "zenn-92f311eecb",
@@ -171,20 +171,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-d82856781c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "マネージャー兼エンジニアが、Chief of Staffを置いたら並列作業が楽になった話",
-      "url": "https://zenn.dev/moshjp/articles/95942e48e245bf",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 02:00:05 GMT",
-      "hatena_count": 46
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -205,13 +191,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 26,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 26
+      "hatena_count": 29
     },
     {
       "id": "zenn-ea695d5b49",
@@ -299,6 +285,20 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-28d7ab0cf0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
