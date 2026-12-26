@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:04:06.781006+00:00",
+  "updated_at": "2026-12-26T15:33:00.283317+00:00",
   "count": 500,
   "items": [
     {
@@ -6672,13 +6672,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 56,
+      "score": 57,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 56
+      "hatena_count": 57
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6700,13 +6700,13 @@
       "sub_source": "Zenn",
       "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
       "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 09:26:38 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-28d7ab0cf0",
@@ -6751,18 +6751,32 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-13dd9c4deb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
+      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 04:05:26 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b0074d3e27",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 57,
+      "score": 58,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 57
+      "hatena_count": 58
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6770,13 +6784,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 114,
+      "score": 117,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 114
+      "hatena_count": 117
     },
     {
       "id": "zenn-7ab459b202",
@@ -6784,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 89,
+      "score": 90,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 89
+      "hatena_count": 90
     },
     {
       "id": "zenn-f937afeea2",
@@ -6798,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 248,
+      "score": 253,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 248
+      "hatena_count": 253
     },
     {
       "id": "zenn-ea695d5b49",
@@ -6840,27 +6854,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 457,
+      "score": 458,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 457
-    },
-    {
-      "id": "zenn-640e5ebdde",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コーディングエージェントとライブラリの進化",
-      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 11
+      "hatena_count": 458
     },
     {
       "id": "zenn-a2def926c0",
