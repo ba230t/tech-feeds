@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 456,
+      "score": 457,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 456
+      "hatena_count": 457
     },
     {
       "id": "zenn-f937afeea2",
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 222,
+      "score": 231,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 222
+      "hatena_count": 231
     },
     {
       "id": "zenn-927c3aea0d",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 101,
+      "score": 106,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 101
+      "hatena_count": 106
     },
     {
       "id": "zenn-7ab459b202",
@@ -161,13 +161,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "techracho-10e1220cbf",
@@ -185,6 +185,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-b0074d3e27",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
+      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
+      "hatena_count": 36
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -197,20 +211,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 33
-    },
-    {
-      "id": "zenn-b0074d3e27",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
       "hatena_count": 33
     },
     {
@@ -240,6 +240,20 @@
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
       "hatena_count": 20
+    },
+    {
+      "id": "zenn-640e5ebdde",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "score": 11,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
+      "hatena_count": 11
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -284,20 +298,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-28d7ab0cf0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
       "hatena_count": 4
     }
   ],
