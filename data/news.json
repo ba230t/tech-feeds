@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:33:16.349377+00:00",
+  "updated_at": "2026-12-27T23:04:25.502191+00:00",
   "count": 500,
   "items": [
     {
@@ -6686,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 129,
+      "score": 140,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 129
+      "hatena_count": 140
     },
     {
       "id": "zenn-1efa640c97",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 159,
+      "score": 163,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 159
+      "hatena_count": 163
     },
     {
       "id": "zenn-baf3162c30",
@@ -6819,6 +6819,20 @@
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
       "hatena_count": 91
+    },
+    {
+      "id": "zenn-8b0fb2ee85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
+      "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 05:23:37 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-b0074d3e27",
@@ -6875,20 +6889,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
       "hatena_count": 287
-    },
-    {
-      "id": "zenn-708b5cf69c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 21
     },
     {
       "id": "zenn-4b35651ffc",

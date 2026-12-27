@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 159,
+      "score": 163,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 159
+      "hatena_count": 163
     },
     {
       "id": "zenn-927c3aea0d",
@@ -86,6 +86,20 @@
       "hatena_count": 144
     },
     {
+      "id": "zenn-716384abd4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "score": 140,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
+      "hatena_count": 140
+    },
+    {
       "id": "zenn-b0074d3e27",
       "source": "sns",
       "sub_source": "Zenn",
@@ -98,20 +112,6 @@
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
       "hatena_count": 131
-    },
-    {
-      "id": "zenn-716384abd4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 129,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 129
     },
     {
       "id": "zenn-7ab459b202",
@@ -242,20 +242,6 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-708b5cf69c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 21
-    },
-    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -299,6 +285,21 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
