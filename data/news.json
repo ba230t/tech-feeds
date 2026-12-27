@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:04:25.502191+00:00",
+  "updated_at": "2026-12-27T23:33:01.361278+00:00",
   "count": 500,
   "items": [
     {
@@ -78,13 +78,13 @@
       "sub_source": "Qiita",
       "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
       "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-ad1d5f244c",
@@ -6686,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 140,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 140
+      "hatena_count": 142
     },
     {
       "id": "zenn-1efa640c97",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 163,
+      "score": 165,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 163
+      "hatena_count": 165
     },
     {
       "id": "zenn-baf3162c30",
