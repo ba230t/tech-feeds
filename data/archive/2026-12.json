@@ -147,13 +147,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 62,
+      "score": 63,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 62
+      "hatena_count": 63
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -170,17 +170,17 @@
       "hatena_count": 59
     },
     {
-      "id": "zenn-92f311eecb",
+      "id": "zenn-fc0eedc79e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
       "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
+      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
       "hatena_count": 49
     },
     {
@@ -199,20 +199,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-fc0eedc79e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 40,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 40
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -226,6 +212,20 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
+    },
+    {
+      "id": "zenn-ea695d5b49",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 15:00:06 GMT",
+      "hatena_count": 23
     },
     {
       "id": "zenn-708b5cf69c",
