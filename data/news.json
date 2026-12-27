@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:04:46.745399+00:00",
+  "updated_at": "2026-12-27T07:33:03.738896+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-287bd4d953",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "投資界隈の「逆神」を数理モデルで考えてみた",
+      "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 02:55:35 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-065693d9e9",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6686,13 +6700,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 77,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 77
+      "hatena_count": 79
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6728,13 +6742,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 49,
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 49
+      "hatena_count": 50
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6812,13 +6826,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 92,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 92
+      "hatena_count": 93
     },
     {
       "id": "zenn-f937afeea2",
@@ -6835,18 +6849,18 @@
       "hatena_count": 282
     },
     {
-      "id": "zenn-ea695d5b49",
+      "id": "zenn-b4f0822f6e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
-      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 23,
+      "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+      "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 23
+      "date": "Fri, 25 Dec 2026 00:01:27 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6875,20 +6889,6 @@
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
       "hatena_count": 462
-    },
-    {
-      "id": "zenn-640e5ebdde",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コーディングエージェントとライブラリの進化",
-      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 11,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 11
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6933,18 +6933,18 @@
       "hatena_count": 72
     },
     {
-      "id": "zenn-5788aae80d",
+      "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Velo by Wix入門",
-      "url": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
-      "score": 0,
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 04:32:01 GMT",
-      "hatena_count": 0
+      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
+      "hatena_count": 69
     },
     {
       "id": "techracho-a4c826cf8b",
