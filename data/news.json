@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:03:48.189724+00:00",
+  "updated_at": "2026-12-27T19:33:04.300341+00:00",
   "count": 500,
   "items": [
     {
@@ -6672,13 +6672,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 106,
+      "score": 107,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 106
+      "hatena_count": 107
     },
     {
       "id": "zenn-1efa640c97",
@@ -6756,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 145,
+      "score": 148,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 145
+      "hatena_count": 148
     },
     {
       "id": "zenn-baf3162c30",
