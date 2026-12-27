@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:33:03.738896+00:00",
+  "updated_at": "2026-12-27T08:05:50.387460+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,32 +6667,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-287bd4d953",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "投資界隈の「逆神」を数理モデルで考えてみた",
-      "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 02:55:35 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-065693d9e9",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -6700,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 79,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 79
+      "hatena_count": 82
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6714,13 +6700,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 3,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 3
+      "hatena_count": 5
     },
     {
       "id": "zenn-baf3162c30",
@@ -6728,13 +6714,13 @@
       "sub_source": "Zenn",
       "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
       "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 09:26:38 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-28d7ab0cf0",
@@ -6742,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 50,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 50
+      "hatena_count": 54
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6756,13 +6742,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 88,
+      "score": 89,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 88
+      "hatena_count": 89
     },
     {
       "id": "zenn-8b0fb2ee85",
@@ -6784,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
       "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 04:05:26 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-b0074d3e27",
@@ -6798,13 +6784,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 122,
+      "score": 126,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 122
+      "hatena_count": 126
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6812,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 136,
+      "score": 140,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 136
+      "hatena_count": 140
     },
     {
       "id": "zenn-7ab459b202",
@@ -6826,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 93,
+      "score": 94,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 93
+      "hatena_count": 94
     },
     {
       "id": "zenn-f937afeea2",
@@ -6840,27 +6826,27 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 282,
+      "score": 284,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 282
+      "hatena_count": 284
     },
     {
-      "id": "zenn-b4f0822f6e",
+      "id": "zenn-ea695d5b49",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
-      "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
-      "score": 2,
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 25 Dec 2026 00:01:27 GMT",
-      "hatena_count": 2
+      "date": "Thu, 24 Dec 2026 15:00:06 GMT",
+      "hatena_count": 23
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6889,6 +6875,20 @@
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
       "hatena_count": 462
+    },
+    {
+      "id": "zenn-640e5ebdde",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コーディングエージェントとライブラリの進化",
+      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
+      "score": 11,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
+      "hatena_count": 11
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -6933,18 +6933,18 @@
       "hatena_count": 72
     },
     {
-      "id": "zenn-f61fd9ae81",
+      "id": "zenn-5788aae80d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 69,
+      "title": "Velo by Wix入門",
+      "url": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 69
+      "date": "Tue, 22 Dec 2026 04:32:01 GMT",
+      "hatena_count": 0
     },
     {
       "id": "techracho-a4c826cf8b",
