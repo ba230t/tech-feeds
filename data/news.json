@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T23:32:42.802627+00:00",
+  "updated_at": "2026-12-27T00:12:16.185058+00:00",
   "count": 500,
   "items": [
     {
@@ -6672,13 +6672,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 71,
+      "score": 72,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 71
+      "hatena_count": 72
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6756,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 97,
+      "score": 103,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 97
+      "hatena_count": 103
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 126,
+      "score": 130,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 126
+      "hatena_count": 130
     },
     {
       "id": "zenn-7ab459b202",
@@ -6784,13 +6784,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 90,
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 90
+      "hatena_count": 91
     },
     {
       "id": "zenn-f937afeea2",
@@ -6798,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 271,
+      "score": 275,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 271
+      "hatena_count": 275
     },
     {
       "id": "zenn-ea695d5b49",
