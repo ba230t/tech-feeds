@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T00:12:16.185058+00:00",
+  "updated_at": "2026-12-27T00:45:55.878619+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-065693d9e9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-69c6c60ba4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6756,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 103,
+      "score": 108,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 103
+      "hatena_count": 108
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6863,20 +6877,6 @@
       "hatena_count": 11
     },
     {
-      "id": "zenn-a2def926c0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 58,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 58
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6910,13 +6910,13 @@
       "sub_source": "Zenn",
       "title": "さようならRails",
       "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 70,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 70
+      "hatena_count": 71
     },
     {
       "id": "zenn-5788aae80d",
@@ -6951,7 +6951,7 @@
       "source": "techracho",
       "title": "Ruby 4.1.0がリリースされました",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_25/163374",
-      "score": 0,
+      "score": 1,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6959,7 +6959,7 @@
         "日本語"
       ],
       "date": "Fri, 25 Dec 2026 13:28:01 +0000",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "techracho-89b0d315c7",
