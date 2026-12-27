@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. さようならRails\n\n6. 暗黙知をAIで言語化する\n\n**技術トレンド (4件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. ダークファクトリーを作るためのメンタルモデルと実装例\n\n4. CI/CD をコツコツ改善したら、半分の時間になった",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年末、AI コーディング環境の現在地\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. さようならRails\n\n**技術トレンド (5件)**\n\n1. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n2. モンスト DB の Aurora 移行奮闘記\n\n3. ダークファクトリーを作るためのメンタルモデルと実装例\n\n4. 本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？\n\n5. CI/CD をコツコツ改善したら、半分の時間になった",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 284,
+      "score": 285,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 284
+      "hatena_count": 285
     },
     {
       "id": "zenn-927c3aea0d",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 140,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 140
+      "hatena_count": 141
     },
     {
       "id": "zenn-b0074d3e27",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 89,
+      "score": 88,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 89
+      "hatena_count": 88
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -128,6 +128,34 @@
       "hatena_count": 72
     },
     {
+      "id": "zenn-f61fd9ae81",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "score": 69,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
+      "hatena_count": 69
+    },
+    {
+      "id": "zenn-28d7ab0cf0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "score": 58,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
+      "hatena_count": 58
+    },
+    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -140,20 +168,6 @@
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
       "hatena_count": 58
-    },
-    {
-      "id": "zenn-28d7ab0cf0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 54,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 54
     },
     {
       "id": "zenn-92f311eecb",
@@ -200,46 +214,32 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-ea695d5b49",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
-      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
-      "score": 23,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 15:00:06 GMT",
-      "hatena_count": 23
-    },
-    {
       "id": "zenn-708b5cf69c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "社内でローカルLLMを構築して使ってみた話",
       "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
-      "id": "zenn-640e5ebdde",
+      "id": "zenn-fc0eedc79e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コーディングエージェントとライブラリの進化",
-      "url": "https://zenn.dev/sisiodos/articles/25b075a80f269f",
-      "score": 11,
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 24 Dec 2026 01:21:11 GMT",
-      "hatena_count": 11
+      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "hatena_count": 10
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -255,20 +255,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-fc0eedc79e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -299,6 +285,20 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-b4f0822f6e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIで作業量の差がつかなくなった今、エンジニアに何を期待するか - 開発部のグレード定義を作り直した話 -",
+      "url": "https://zenn.dev/hacobell_dev/articles/3f6717aeae29e3",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 00:01:27 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
