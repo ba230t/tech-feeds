@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n5. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n3. ping はもう setuid されていないし、raw socket も使ってない\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. ダークファクトリーを作るためのメンタルモデルと実装例",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n5. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. ダークファクトリーを作るためのメンタルモデルと実装例",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 542,
+      "score": 546,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 542
+      "hatena_count": 546
     },
     {
       "id": "zenn-4b35651ffc",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 137,
+      "score": 142,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 137
+      "hatena_count": 142
     },
     {
       "id": "zenn-b0074d3e27",
@@ -91,13 +91,27 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 130,
+      "score": 131,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 130
+      "hatena_count": 131
+    },
+    {
+      "id": "zenn-716384abd4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "score": 103,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
+      "hatena_count": 103
     },
     {
       "id": "zenn-7ab459b202",
@@ -112,20 +126,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
-    },
-    {
-      "id": "zenn-716384abd4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 94,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 94
     },
     {
       "id": "zenn-8cc23973f1",
@@ -175,13 +175,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 70,
+      "score": 71,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 70
+      "hatena_count": 71
     },
     {
       "id": "zenn-f61fd9ae81",
