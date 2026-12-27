@@ -170,20 +170,6 @@
       "hatena_count": 58
     },
     {
-      "id": "zenn-92f311eecb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "その処理 wasm で書く？ JS で書く？",
-      "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-      "score": 49,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 07:14:35 GMT",
-      "hatena_count": 49
-    },
-    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -214,6 +200,34 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-fc0eedc79e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "score": 27,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "hatena_count": 27
+    },
+    {
+      "id": "zenn-ea695d5b49",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Go 1.28 で答えが変わる、小さな変更の詰め合わせ",
+      "url": "https://zenn.dev/mattn/articles/162d0bfd272384",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 15:00:06 GMT",
+      "hatena_count": 23
+    },
+    {
       "id": "zenn-708b5cf69c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -226,20 +240,6 @@
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
       "hatena_count": 21
-    },
-    {
-      "id": "zenn-fc0eedc79e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 19,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 19
     },
     {
       "id": "techracho-1b08ae4a11",
