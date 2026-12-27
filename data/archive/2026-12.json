@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 535,
+      "score": 537,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 535
+      "hatena_count": 537
     },
     {
       "id": "zenn-4b35651ffc",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 285,
+      "score": 286,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 285
+      "hatena_count": 286
     },
     {
       "id": "zenn-927c3aea0d",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 97,
+      "score": 107,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 97
+      "hatena_count": 107
     },
     {
       "id": "zenn-7ab459b202",
@@ -105,13 +105,13 @@
       "sub_source": "Zenn",
       "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
       "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 95,
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 95
+      "hatena_count": 96
     },
     {
       "id": "zenn-8cc23973f1",
@@ -161,13 +161,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 69,
+      "score": 70,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 69
+      "hatena_count": 70
     },
     {
       "id": "zenn-f61fd9ae81",
@@ -184,6 +184,20 @@
       "hatena_count": 69
     },
     {
+      "id": "zenn-716384abd4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ping はもう setuid されていないし、raw socket も使ってない",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+      "score": 61,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
+      "hatena_count": 61
+    },
+    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -196,20 +210,6 @@
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
       "hatena_count": 59
-    },
-    {
-      "id": "zenn-716384abd4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 54,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 54
     },
     {
       "id": "techracho-10e1220cbf",
