@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 281,
+      "score": 282,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 281
+      "hatena_count": 282
     },
     {
       "id": "zenn-927c3aea0d",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 132,
+      "score": 133,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 132
+      "hatena_count": 133
     },
     {
       "id": "zenn-b0074d3e27",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 117,
+      "score": 119,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 117
+      "hatena_count": 119
     },
     {
       "id": "zenn-7ab459b202",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "モンスト DB の Aurora 移行奮闘記",
       "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 85,
+      "score": 87,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 85
+      "hatena_count": 87
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -186,6 +186,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-28d7ab0cf0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "score": 29,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
+      "hatena_count": 29
+    },
+    {
       "id": "zenn-ea695d5b49",
       "source": "sns",
       "sub_source": "Zenn",
@@ -212,20 +226,6 @@
       ],
       "date": "Thu, 24 Dec 2026 02:39:11 GMT",
       "hatena_count": 20
-    },
-    {
-      "id": "zenn-28d7ab0cf0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 16,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 16
     },
     {
       "id": "zenn-640e5ebdde",
@@ -287,19 +287,18 @@
       "hatena_count": 4
     },
     {
-      "id": "jpcert-be89678194",
-      "source": "jpcert",
-      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "score": 2,
-      "author": "JPCERT/CC",
+      "id": "zenn-fc0eedc79e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デザイナーとエンジニアは筋トレをしなさい",
+      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
+      "score": 3,
+      "author": "Zenn",
       "tags": [
-        "JPCERT",
-        "セキュリティ"
+        "Zenn"
       ],
-      "severity": "high",
-      "date": "2026-12-24T16:40+09:00",
-      "hatena_count": 2
+      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
