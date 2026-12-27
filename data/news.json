@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T01:34:18.365092+00:00",
+  "updated_at": "2026-12-27T02:06:46.989491+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-065693d9e9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-69c6c60ba4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6714,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6751,32 +6765,18 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-13dd9c4deb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "「脱React Native」の時代に、あえてネイティブアプリをReact Nativeで全部書き直した",
-      "url": "https://zenn.dev/tellernovel_inc/articles/native-to-react-native",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 04:05:26 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-b0074d3e27",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 112,
+      "score": 116,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 112
+      "hatena_count": 116
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6877,20 +6877,6 @@
       "hatena_count": 11
     },
     {
-      "id": "zenn-a2def926c0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
-      "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
-      "score": 58,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 00:00:07 GMT",
-      "hatena_count": 58
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6945,6 +6931,20 @@
       ],
       "date": "Tue, 22 Dec 2026 04:32:01 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-f61fd9ae81",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "score": 69,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
+      "hatena_count": 69
     },
     {
       "id": "techracho-a4c826cf8b",
