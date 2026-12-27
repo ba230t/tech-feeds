@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:33:07.022003+00:00",
+  "updated_at": "2026-12-27T05:04:47.370029+00:00",
   "count": 500,
   "items": [
     {
@@ -6686,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
       "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 75,
+      "score": 76,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 75
+      "hatena_count": 76
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -6728,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 33,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 33
+      "hatena_count": 41
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6784,13 +6784,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 119,
+      "score": 120,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 119
+      "hatena_count": 120
     },
     {
       "id": "zenn-927c3aea0d",
@@ -6798,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 133,
+      "score": 134,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 133
+      "hatena_count": 134
     },
     {
       "id": "zenn-7ab459b202",
@@ -6933,18 +6933,18 @@
       "hatena_count": 71
     },
     {
-      "id": "zenn-5788aae80d",
+      "id": "zenn-f61fd9ae81",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Velo by Wix入門",
-      "url": "https://zenn.dev/niibori/books/velobywix-beginner-book-0000",
-      "score": 0,
+      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
+      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
+      "score": 69,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 22 Dec 2026 04:32:01 GMT",
-      "hatena_count": 0
+      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
+      "hatena_count": 69
     },
     {
       "id": "techracho-a4c826cf8b",
