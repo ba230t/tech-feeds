@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 165,
+      "score": 166,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 165
+      "hatena_count": 166
     },
     {
       "id": "zenn-927c3aea0d",
@@ -161,13 +161,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -228,20 +228,6 @@
       "hatena_count": 33
     },
     {
-      "id": "zenn-708b5cf69c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 21
-    },
-    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -255,6 +241,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
+    },
+    {
+      "id": "zenn-065693d9e9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -287,18 +287,18 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-065693d9e9",
+      "id": "qiita-08cacc3fbb",
       "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
-      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 4,
-      "author": "Zenn",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
       "tags": [
-        "Zenn"
+        "Qiita"
       ],
-      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 4
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [

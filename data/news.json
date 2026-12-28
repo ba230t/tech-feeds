@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T04:06:47.482792+00:00",
+  "updated_at": "2026-12-28T04:36:21.643751+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-f1198d3ec8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:22:38 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-ddeae7c965",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6686,13 +6700,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 165,
+      "score": 166,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 165
+      "hatena_count": 166
     },
     {
       "id": "zenn-1efa640c97",
@@ -6742,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 4,
+      "score": 5,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 4
+      "hatena_count": 5
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -6798,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 72,
+      "score": 73,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 72
+      "hatena_count": 73
     },
     {
       "id": "zenn-8cc23973f1",
@@ -6889,20 +6903,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
       "hatena_count": 289
-    },
-    {
-      "id": "zenn-708b5cf69c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "社内でローカルLLMを構築して使ってみた話",
-      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
-      "score": 21,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
-      "hatena_count": 21
     },
     {
       "id": "zenn-4b35651ffc",
