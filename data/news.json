@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:04:56.847747+00:00",
+  "updated_at": "2026-12-28T15:33:08.801503+00:00",
   "count": 500,
   "items": [
     {
@@ -50,13 +50,13 @@
       "sub_source": "Qiita",
       "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
       "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-28T02:04:48+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-548e306d45",
@@ -6667,20 +6667,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-f9ad7e1be9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity初心者がやりがちなアンチパターン10選と直し方",
-      "url": "https://zenn.dev/tanukiring/articles/df670e0bc52146",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 07:42:26 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a9a1594712",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6707,6 +6693,20 @@
       ],
       "date": "Mon, 28 Dec 2026 00:00:06 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-f1198d3ec8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:22:38 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-9b8474e880",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 559,
+      "score": 560,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 559
+      "hatena_count": 560
     },
     {
       "id": "zenn-065693d9e9",
@@ -6924,13 +6924,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 463,
+      "score": 464,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 463
+      "hatena_count": 464
     },
     {
       "id": "zenn-1ab71fbc84",
