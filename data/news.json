@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:33:17.225338+00:00",
+  "updated_at": "2026-12-28T14:05:15.504185+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,20 +6667,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-f9ad7e1be9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Unity初心者がやりがちなアンチパターン10選と直し方",
-      "url": "https://zenn.dev/tanukiring/articles/df670e0bc52146",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 07:42:26 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-a9a1594712",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6700,12 +6686,26 @@
       "sub_source": "Zenn",
       "title": "検索レコメンドの事業貢献をどうやって実感してもらうか",
       "url": "https://zenn.dev/dmmdata/articles/854ae68ba526d9",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 00:00:06 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-f1198d3ec8",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:22:38 GMT",
       "hatena_count": 0
     },
     {
@@ -6728,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 3,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 3
+      "hatena_count": 10
     },
     {
       "id": "zenn-716384abd4",
@@ -6742,13 +6742,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 174,
+      "score": 175,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 174
+      "hatena_count": 175
     },
     {
       "id": "zenn-1efa640c97",
@@ -6882,13 +6882,13 @@
       "sub_source": "Zenn",
       "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
       "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 144,
+      "score": 143,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 144
+      "hatena_count": 143
     },
     {
       "id": "zenn-7ab459b202",
