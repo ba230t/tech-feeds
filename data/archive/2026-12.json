@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方\n\n5. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. ダークファクトリーを作るためのメンタルモデルと実装例",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. ダークファクトリーを作るためのメンタルモデルと実装例\n\n6. CI/CD をコツコツ改善したら、半分の時間になった",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -84,20 +84,6 @@
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
       "hatena_count": 176
-    },
-    {
-      "id": "zenn-927c3aea0d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Claude Projectがアップデートされたので、改めて入門してみた：概要と使い方",
-      "url": "https://zenn.dev/gemcook/articles/claude-projects-intro",
-      "score": 143,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 02:21:41 GMT",
-      "hatena_count": 143
     },
     {
       "id": "zenn-b0074d3e27",
@@ -298,6 +284,21 @@
         "Qiita"
       ],
       "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
       "hatena_count": 2
     }
   ],
