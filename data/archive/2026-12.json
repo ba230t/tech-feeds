@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 555,
+      "score": 559,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 555
+      "hatena_count": 559
     },
     {
       "id": "zenn-4b35651ffc",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 167,
+      "score": 169,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 167
+      "hatena_count": 169
     },
     {
       "id": "zenn-927c3aea0d",
@@ -161,13 +161,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "zenn-b8b74d7de1",
@@ -242,6 +242,20 @@
       "hatena_count": 21
     },
     {
+      "id": "zenn-065693d9e9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
+      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
+      "hatena_count": 8
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -255,20 +269,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-065693d9e9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
-      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:05:26.785035+00:00",
+  "updated_at": "2026-12-28T05:33:18.015640+00:00",
   "count": 500,
   "items": [
     {
@@ -6700,13 +6700,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 167,
+      "score": 169,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 167
+      "hatena_count": 169
     },
     {
       "id": "zenn-1efa640c97",
@@ -6742,13 +6742,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 555,
+      "score": 559,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 555
+      "hatena_count": 559
     },
     {
       "id": "zenn-065693d9e9",
@@ -6756,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 5,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 5
+      "hatena_count": 8
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -6798,13 +6798,13 @@
       "sub_source": "Zenn",
       "title": "マネージャーからプレイヤーに転生した僕が、2027 年に向けて押さえておきたい Google Cloud の 4 つの技術領域",
       "url": "https://zenn.dev/google_cloud_jp/articles/82a7572741c218",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 09:26:38 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-28d7ab0cf0",
@@ -6812,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 73,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 73
+      "hatena_count": 74
     },
     {
       "id": "zenn-8cc23973f1",
