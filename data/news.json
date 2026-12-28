@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:33:17.577019+00:00",
+  "updated_at": "2026-12-28T08:07:02.736687+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,17 +6667,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-e6acd911fa",
+      "id": "zenn-f1198d3ec8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "検索レコメンドの事業貢献をどうやって実感してもらうか",
-      "url": "https://zenn.dev/dmmdata/articles/854ae68ba526d9",
+      "title": "データ構造とメモリ表現によるSwiftコードの最適化",
+      "url": "https://zenn.dev/iceman/articles/e4385f9f1bd5a1",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 28 Dec 2026 00:00:06 GMT",
+      "date": "Sun, 27 Dec 2026 15:22:38 GMT",
       "hatena_count": 0
     },
     {
@@ -6742,13 +6742,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 557,
+      "score": 558,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 557
+      "hatena_count": 558
     },
     {
       "id": "zenn-065693d9e9",
@@ -6756,13 +6756,13 @@
       "sub_source": "Zenn",
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 10,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 10
+      "hatena_count": 12
     },
     {
       "id": "zenn-69c6c60ba4",
