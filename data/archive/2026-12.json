@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 171,
+      "score": 172,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 171
+      "hatena_count": 172
     },
     {
       "id": "zenn-716384abd4",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 153,
+      "score": 155,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 153
+      "hatena_count": 155
     },
     {
       "id": "zenn-927c3aea0d",
@@ -184,20 +184,6 @@
       "hatena_count": 72
     },
     {
-      "id": "zenn-f61fd9ae81",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
-      "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
-      "score": 69,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 21 Dec 2026 22:56:18 GMT",
-      "hatena_count": 69
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -240,6 +226,20 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
+    },
+    {
+      "id": "zenn-708b5cf69c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "score": 21,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "hatena_count": 21
     },
     {
       "id": "techracho-1b08ae4a11",
