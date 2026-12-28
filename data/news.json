@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T10:33:15.274121+00:00",
+  "updated_at": "2026-12-28T11:04:57.008013+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-a9a1594712",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "SNSの隅に小さな広場を作った話",
+      "url": "https://zenn.dev/betoneto/articles/1b889f15b82c84",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 07:01:26 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-e6acd911fa",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6681,18 +6695,32 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-9b8474e880",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "13年前の規格で遊ぼう ～C++でGPGPU！～",
+      "url": "https://zenn.dev/wx257osn2/articles/make_cxx_amp_great_again",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 11:47:57 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-ddeae7c965",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-716384abd4",
@@ -6700,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 172,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 172
+      "hatena_count": 173
     },
     {
       "id": "zenn-1efa640c97",
@@ -6720,20 +6748,6 @@
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:41:58 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-287bd4d953",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "投資界隈の「逆神」を数理モデルで考えてみた",
-      "url": "https://zenn.dev/ageonsen/articles/d1a97a62989d29",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 02:55:35 GMT",
       "hatena_count": 0
     },
     {
@@ -6756,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
       "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 13,
+      "score": 14,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 13
+      "hatena_count": 14
     },
     {
       "id": "zenn-69c6c60ba4",
@@ -6833,20 +6847,6 @@
       ],
       "date": "Fri, 25 Dec 2026 07:01:38 GMT",
       "hatena_count": 91
-    },
-    {
-      "id": "zenn-8b0fb2ee85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI時代のエンジニアのキャリアを考える: 計算をやめた人間は、何をするようになったか",
-      "url": "https://zenn.dev/deepgroove_blog/articles/89eb867105ef99",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 05:23:37 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-b0074d3e27",
