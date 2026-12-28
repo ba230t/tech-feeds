@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 554,
+      "score": 555,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 554
+      "hatena_count": 555
     },
     {
       "id": "zenn-4b35651ffc",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 179,
+      "score": 180,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 179
+      "hatena_count": 180
     },
     {
       "id": "zenn-716384abd4",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 166,
+      "score": 167,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 166
+      "hatena_count": 167
     },
     {
       "id": "zenn-927c3aea0d",
@@ -228,6 +228,20 @@
       "hatena_count": 33
     },
     {
+      "id": "zenn-708b5cf69c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "社内でローカルLLMを構築して使ってみた話",
+      "url": "https://zenn.dev/genda_jp/articles/fbf3d38427d8cc",
+      "score": 21,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:39:11 GMT",
+      "hatena_count": 21
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -285,20 +299,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "qiita-08cacc3fbb",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 2,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
