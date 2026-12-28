@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:05:14.350580+00:00",
+  "updated_at": "2026-12-28T01:34:21.707058+00:00",
   "count": 500,
   "items": [
     {
@@ -78,13 +78,13 @@
       "sub_source": "Qiita",
       "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
       "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
+      "score": 2,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "qiita-ad1d5f244c",
@@ -120,13 +120,13 @@
       "sub_source": "Qiita",
       "title": "「人が書きました」っていいよね",
       "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-27T09:18:53+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-411acfb52a",
@@ -793,13 +793,13 @@
       "sub_source": "Qiita",
       "title": "Ansibleを知ってみる。",
       "url": "https://qiita.com/r-haraguchi/items/e6dd67609e97f5aeca0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-25T07:05:08+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-d581ce65ac",
@@ -6686,13 +6686,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 155,
+      "score": 156,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 155
+      "hatena_count": 156
     },
     {
       "id": "zenn-1efa640c97",
@@ -6728,13 +6728,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 553,
+      "score": 554,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 553
+      "hatena_count": 554
     },
     {
       "id": "zenn-065693d9e9",
@@ -6770,13 +6770,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 172,
+      "score": 173,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 172
+      "hatena_count": 173
     },
     {
       "id": "zenn-baf3162c30",
@@ -6882,13 +6882,13 @@
       "sub_source": "Zenn",
       "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
       "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 287,
+      "score": 289,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 287
+      "hatena_count": 289
     },
     {
       "id": "zenn-708b5cf69c",
@@ -6910,13 +6910,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 461,
+      "score": 463,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 461
+      "hatena_count": 463
     },
     {
       "id": "zenn-1ab71fbc84",
