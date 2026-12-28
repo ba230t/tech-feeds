@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:04:57.008013+00:00",
+  "updated_at": "2026-12-28T11:32:59.688186+00:00",
   "count": 500,
   "items": [
     {
@@ -6667,6 +6667,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-f9ad7e1be9",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Unity初心者がやりがちなアンチパターン10選と直し方",
+      "url": "https://zenn.dev/tanukiring/articles/df670e0bc52146",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 07:42:26 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-a9a1594712",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6798,13 +6812,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 182,
+      "score": 183,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 182
+      "hatena_count": 183
     },
     {
       "id": "zenn-baf3162c30",
@@ -6931,20 +6945,6 @@
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
       "hatena_count": 60
-    },
-    {
-      "id": "zenn-b8b74d7de1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "さようならRails",
-      "url": "https://zenn.dev/iototaku/articles/deb065a8ddb58a",
-      "score": 72,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 22 Dec 2026 09:10:40 GMT",
-      "hatena_count": 72
     },
     {
       "id": "techracho-e419b86c2c",
