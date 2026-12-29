@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう\n\n6. パスキーだから安全だとは思うなよ",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう\n\n6. パスキーだから安全だとは思うなよ",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -28,20 +28,6 @@
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
       "hatena_count": 569
-    },
-    {
-      "id": "zenn-4b35651ffc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年末、AI コーディング環境の現在地",
-      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 466,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 466
     },
     {
       "id": "zenn-f937afeea2",
@@ -300,6 +286,20 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "qiita-08cacc3fbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
