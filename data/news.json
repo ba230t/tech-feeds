@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:08:17.823450+00:00",
+  "updated_at": "2026-12-29T06:40:59.553317+00:00",
   "count": 500,
   "items": [
     {
@@ -6669,31 +6669,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-2894a1994c",
+      "id": "zenn-b365b94e3b",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "2026年の生成AI総括 SQL100本ノックで比較した商用APIとオープンウェイト",
-      "url": "https://zenn.dev/jaic_pub/articles/9838623312ea89",
+      "title": "Tagless Final の由来を圏論と Lean 4 で検証してみた",
+      "url": "https://zenn.dev/nextbeat/articles/tagless-final-initial-algebra",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Tue, 29 Dec 2026 03:22:04 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-e25c1784c0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI動画5モデルでSFドラマ制作｜HappyWanが約3割を占めた理由と実践プロンプト4選",
-      "url": "https://zenn.dev/debug_queens/articles/67b8c056e0bc57",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 02:17:25 GMT",
+      "date": "Tue, 29 Dec 2026 01:19:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6709,6 +6695,20 @@
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-682fc1b0fa",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ダイアログのクローズアラートの設定を簡単にする",
+      "url": "https://zenn.dev/castingone_dev/articles/confirm_close_dialog",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 23:51:56 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-016ffda192",
@@ -6786,13 +6786,13 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 41,
+      "score": 42,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 41
+      "hatena_count": 42
     },
     {
       "id": "zenn-716384abd4",
@@ -6814,13 +6814,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 564,
+      "score": 563,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 564
+      "hatena_count": 563
     },
     {
       "id": "zenn-69c6c60ba4",
