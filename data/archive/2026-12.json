@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 562,
+      "score": 564,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 562
+      "hatena_count": 564
     },
     {
       "id": "zenn-4b35651ffc",
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "2026年末、AI コーディング環境の現在地",
       "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 464,
+      "score": 465,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 464
+      "hatena_count": 465
     },
     {
       "id": "zenn-f937afeea2",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 133,
+      "score": 134,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 133
+      "hatena_count": 134
     },
     {
       "id": "zenn-7ab459b202",
@@ -185,6 +185,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-ddeae7c965",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "score": 34,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
+      "hatena_count": 34
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -198,20 +212,6 @@
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
       "hatena_count": 33
-    },
-    {
-      "id": "zenn-ddeae7c965",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 27,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 27
     },
     {
       "id": "techracho-1b08ae4a11",
