@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. 暗黙知をAIで言語化する\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう\n\n6. パスキーだから安全だとは思うなよ",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -133,27 +133,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 78,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 78
-    },
-    {
-      "id": "zenn-1ab71fbc84",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "暗黙知をAIで言語化する",
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 62,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 62
+      "hatena_count": 82
     },
     {
       "id": "zenn-ddeae7c965",
@@ -300,6 +286,20 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "qiita-08cacc3fbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
