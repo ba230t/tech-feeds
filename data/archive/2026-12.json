@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. 暗黙知をAIで言語化する\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. CI/CD をコツコツ改善したら、半分の時間になった\n\n6. 今度こそクラウド環境に移行しよう",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -128,6 +128,34 @@
       "hatena_count": 91
     },
     {
+      "id": "zenn-28d7ab0cf0",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
+      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
+      "score": 74,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
+      "hatena_count": 74
+    },
+    {
+      "id": "zenn-339f9d22f2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "score": 62,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
+      "hatena_count": 62
+    },
+    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -140,20 +168,6 @@
       ],
       "date": "Wed, 23 Dec 2026 15:00:06 GMT",
       "hatena_count": 61
-    },
-    {
-      "id": "zenn-339f9d22f2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 53,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 53
     },
     {
       "id": "zenn-ddeae7c965",
@@ -200,32 +214,18 @@
       "hatena_count": 34
     },
     {
-      "id": "zenn-11044fcd3e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 26,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 26
-    },
-    {
       "id": "zenn-26ddd72a15",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 23,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 23
+      "hatena_count": 29
     },
     {
       "id": "techracho-1b08ae4a11",
