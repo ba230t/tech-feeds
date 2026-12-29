@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T20:33:17.007265+00:00",
+  "updated_at": "2026-12-29T21:04:56.860396+00:00",
   "count": 500,
   "items": [
     {
@@ -6685,6 +6685,20 @@
       "hatena_count": 7
     },
     {
+      "id": "zenn-51048e7a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-139bbc272b",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6935,20 +6949,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
       "hatena_count": 290
-    },
-    {
-      "id": "zenn-4b35651ffc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年末、AI コーディング環境の現在地",
-      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
-      "score": 466,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 24 Dec 2026 02:23:26 GMT",
-      "hatena_count": 466
     },
     {
       "id": "techracho-e419b86c2c",
