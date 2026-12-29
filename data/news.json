@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:34:16.827735+00:00",
+  "updated_at": "2026-12-29T11:04:31.303074+00:00",
   "count": 500,
   "items": [
     {
@@ -6671,18 +6671,32 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-c54917539a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "寝ている PC を、ラズパイがリクエストに合わせて起こす（nginx auth_request + Python）",
+      "url": "https://zenn.dev/ryuchama/articles/forge-ollama-waker",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 04:46:46 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-11044fcd3e",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
       "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 11,
+      "score": 15,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 11
+      "hatena_count": 15
     },
     {
       "id": "zenn-e2b4e91ed5",
@@ -6699,32 +6713,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-eeca5a0482",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
-      "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "zenn-339f9d22f2",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 22,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 22
+      "hatena_count": 29
     },
     {
       "id": "zenn-016ffda192",
@@ -6774,13 +6774,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "zenn-ddeae7c965",
@@ -6816,13 +6816,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 565,
+      "score": 566,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 565
+      "hatena_count": 566
     },
     {
       "id": "zenn-69c6c60ba4",
