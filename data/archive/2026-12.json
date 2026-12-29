@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. 暗黙知をAIで言語化する\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. 今度こそクラウド環境に移行しよう\n\n6. パスキーだから安全だとは思うなよ",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -140,20 +140,6 @@
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
       "hatena_count": 86
-    },
-    {
-      "id": "zenn-1ab71fbc84",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "暗黙知をAIで言語化する",
-      "url": "https://zenn.dev/mkj/articles/2a126f37f30b4a",
-      "score": 62,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 23 Dec 2026 15:00:06 GMT",
-      "hatena_count": 62
     },
     {
       "id": "zenn-ddeae7c965",
@@ -299,6 +285,21 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "techracho-e419b86c2c",
+      "source": "techracho",
+      "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
+      "score": 3,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 28 Dec 2026 03:00:54 +0000",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
