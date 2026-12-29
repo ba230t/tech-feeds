@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:04:35.528365+00:00",
+  "updated_at": "2026-12-29T10:34:16.827735+00:00",
   "count": 500,
   "items": [
     {
@@ -6585,7 +6585,7 @@
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261021.html",
-      "score": 100,
+      "score": 101,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -6593,7 +6593,7 @@
       ],
       "severity": "medium",
       "date": "2026-10-21T00:00:00+09:00",
-      "hatena_count": 100
+      "hatena_count": 101
     },
     {
       "id": "ipa-88e47602f8",
@@ -6676,13 +6676,13 @@
       "sub_source": "Zenn",
       "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
       "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 3,
+      "score": 11,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 3
+      "hatena_count": 11
     },
     {
       "id": "zenn-e2b4e91ed5",
@@ -6718,13 +6718,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 12,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 12
+      "hatena_count": 22
     },
     {
       "id": "zenn-016ffda192",
@@ -6774,13 +6774,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 10,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 10
+      "hatena_count": 17
     },
     {
       "id": "zenn-ddeae7c965",
@@ -6788,13 +6788,13 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 45,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 45
+      "hatena_count": 48
     },
     {
       "id": "zenn-716384abd4",
@@ -6844,13 +6844,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 186,
+      "score": 185,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 186
+      "hatena_count": 185
     },
     {
       "id": "zenn-28d7ab0cf0",

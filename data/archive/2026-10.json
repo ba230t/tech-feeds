@@ -29,7 +29,7 @@
       "source": "ipa",
       "title": "【事前準備のお願い】PHPのセキュリティリリース公開予定について",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/pre-alert20261021.html",
-      "score": 100,
+      "score": 101,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -37,7 +37,7 @@
       ],
       "severity": "medium",
       "date": "2026-10-21T00:00:00+09:00",
-      "hatena_count": 100
+      "hatena_count": 101
     },
     {
       "id": "ipa-88e47602f8",

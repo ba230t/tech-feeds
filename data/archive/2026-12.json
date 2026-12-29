@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 186,
+      "score": 185,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 186
+      "hatena_count": 185
     },
     {
       "id": "zenn-716384abd4",
@@ -170,6 +170,20 @@
       "hatena_count": 61
     },
     {
+      "id": "zenn-ddeae7c965",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "score": 48,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
+      "hatena_count": 48
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -183,20 +197,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-ddeae7c965",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 45
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -219,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 12,
+      "score": 22,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 12
+      "hatena_count": 22
     },
     {
       "id": "zenn-26ddd72a15",
@@ -233,13 +233,27 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 10,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 10
+      "hatena_count": 17
+    },
+    {
+      "id": "zenn-11044fcd3e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+      "score": 11,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
+      "hatena_count": 11
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -285,20 +299,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-11044fcd3e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 3
     }
   ],
   "security_highlights": [
