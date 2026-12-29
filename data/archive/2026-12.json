@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. ダークファクトリーを作るためのメンタルモデルと実装例\n\n6. CI/CD をコツコツ改善したら、半分の時間になった",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. 暗黙知をAIで言語化する\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. パスキーだから安全だとは思うなよ",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 566,
+      "score": 567,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 566
+      "hatena_count": 567
     },
     {
       "id": "zenn-4b35651ffc",
@@ -128,34 +128,6 @@
       "hatena_count": 91
     },
     {
-      "id": "zenn-69c6c60ba4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ダークファクトリーを作るためのメンタルモデルと実装例",
-      "url": "https://zenn.dev/ito/articles/a1631a5b666a67",
-      "score": 86,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 16:10:17 GMT",
-      "hatena_count": 86
-    },
-    {
-      "id": "zenn-28d7ab0cf0",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "CI/CD をコツコツ改善したら、半分の時間になった",
-      "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 74,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 74
-    },
-    {
       "id": "zenn-1ab71fbc84",
       "source": "sns",
       "sub_source": "Zenn",
@@ -199,6 +171,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-339f9d22f2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "score": 44,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
+      "hatena_count": 44
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -214,18 +200,18 @@
       "hatena_count": 34
     },
     {
-      "id": "zenn-339f9d22f2",
+      "id": "zenn-11044fcd3e",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 33,
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 33
+      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
+      "hatena_count": 24
     },
     {
       "id": "zenn-26ddd72a15",
@@ -233,27 +219,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 20,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 20
-    },
-    {
-      "id": "zenn-11044fcd3e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 19,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 19
+      "hatena_count": 23
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -299,6 +271,35 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
+    },
+    {
+      "id": "techracho-e419b86c2c",
+      "source": "techracho",
+      "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
+      "score": 3,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 28 Dec 2026 03:00:54 +0000",
+      "hatena_count": 3
+    },
+    {
+      "id": "qiita-08cacc3fbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
