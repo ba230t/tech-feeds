@@ -9,10 +9,10 @@
     "techracho": 10
   },
   "severity_counts": {
+    "high": 18,
+    "medium": 8,
     "critical": 3,
-    "high": 17,
-    "info": 45,
-    "medium": 7
+    "info": 45
   },
   "top_articles": [
     {
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 177,
+      "score": 178,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 177
+      "hatena_count": 178
     },
     {
       "id": "zenn-b0074d3e27",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
       "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 134,
+      "score": 135,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 134
+      "hatena_count": 135
     },
     {
       "id": "zenn-7ab459b202",
@@ -190,20 +190,20 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
       "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-ms.html",
-      "score": 33,
+      "score": 34,
       "author": "IPA",
       "tags": [
         "IPA",
@@ -211,7 +211,7 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 33
+      "hatena_count": 34
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -227,6 +227,20 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
+    },
+    {
+      "id": "zenn-26ddd72a15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発を行うためのタスク管理方針",
+      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
+      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -259,17 +273,17 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-26ddd72a15",
+      "id": "zenn-339f9d22f2",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AI駆動開発を行うためのタスク管理方針",
-      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
       "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
+      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
       "hatena_count": 4
     },
     {
@@ -286,23 +300,24 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
-    },
+    }
+  ],
+  "security_highlights": [
     {
-      "id": "qiita-08cacc3fbb",
+      "id": "qiita-51f719426c",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 2,
+      "title": "「えっ？正規表現でメール検証...CPU暴走するかも...」脆弱性を攻撃してみよう！ - ReDoS攻撃編",
+      "url": "https://qiita.com/tamura__246/items/f0e37b10af792e152b13?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
-      "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 2
-    }
-  ],
-  "security_highlights": [
+      "date": "2026-12-29T15:58:52+09:00",
+      "severity": "high",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-98fffc6278",
       "source": "sns",
