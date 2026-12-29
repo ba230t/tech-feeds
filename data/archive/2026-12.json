@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 564,
+      "score": 565,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 564
+      "hatena_count": 565
     },
     {
       "id": "zenn-4b35651ffc",
@@ -214,6 +214,34 @@
       "hatena_count": 34
     },
     {
+      "id": "zenn-339f9d22f2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今度こそクラウド環境に移行しよう",
+      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
+      "hatena_count": 8
+    },
+    {
+      "id": "zenn-26ddd72a15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発を行うためのタスク管理方針",
+      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
+      "hatena_count": 8
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -227,20 +255,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-26ddd72a15",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発を行うためのタスク管理方針",
-      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -270,20 +284,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-339f9d22f2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
       "hatena_count": 4
     },
     {
