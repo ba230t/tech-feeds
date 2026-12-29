@@ -147,13 +147,13 @@
       "sub_source": "Zenn",
       "title": "CI/CD をコツコツ改善したら、半分の時間になった",
       "url": "https://zenn.dev/my_vision/articles/2026-ci-improvement",
-      "score": 75,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 07:41:16 GMT",
-      "hatena_count": 75
+      "hatena_count": 74
     },
     {
       "id": "zenn-1ab71fbc84",
@@ -190,13 +190,13 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 43,
+      "score": 45,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 43
+      "hatena_count": 45
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -219,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 8,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 8
+      "hatena_count": 12
     },
     {
       "id": "zenn-26ddd72a15",
@@ -233,13 +233,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発を行うためのタスク管理方針",
       "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 8,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 8
+      "hatena_count": 10
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -287,18 +287,17 @@
       "hatena_count": 4
     },
     {
-      "id": "techracho-e419b86c2c",
-      "source": "techracho",
-      "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
+      "id": "zenn-11044fcd3e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
+      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
       "score": 3,
-      "author": "Techracho",
+      "author": "Zenn",
       "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
+        "Zenn"
       ],
-      "date": "Mon, 28 Dec 2026 03:00:54 +0000",
+      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
       "hatena_count": 3
     }
   ],
