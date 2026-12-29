@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:09:25.733288+00:00",
+  "updated_at": "2026-12-29T01:41:51.426073+00:00",
   "count": 500,
   "items": [
     {
@@ -6953,7 +6953,7 @@
       "source": "techracho",
       "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
       "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
-      "score": 1,
+      "score": 3,
       "author": "Techracho",
       "tags": [
         "Ruby",
@@ -6961,7 +6961,7 @@
         "日本語"
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
-      "hatena_count": 1
+      "hatena_count": 3
     },
     {
       "id": "techracho-a4c826cf8b",
