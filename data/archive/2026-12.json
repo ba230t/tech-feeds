@@ -205,27 +205,13 @@
       "sub_source": "Zenn",
       "title": "パスキーだから安全だとは思うなよ",
       "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 26,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 26
-    },
-    {
-      "id": "zenn-065693d9e9",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ISTQB の AI 試験はいいぞ。2つの AI 系の試験に合格してみました",
-      "url": "https://zenn.dev/bun913/articles/8445f7db219f2f",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 26 Dec 2026 08:05:24 GMT",
-      "hatena_count": 14
+      "hatena_count": 27
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -299,6 +285,21 @@
       ],
       "severity": "high",
       "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "jpcert-aaca15cce0",
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-17T15:50+09:00",
       "hatena_count": 2
     }
   ],
