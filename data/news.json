@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T22:04:19.935664+00:00",
+  "updated_at": "2026-12-30T22:32:48.041608+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,31 +6670,45 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-d9899881af",
+      "id": "zenn-aba8d22043",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否",
-      "url": "https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal",
+      "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
+      "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 16:36:20 GMT",
+      "date": "Wed, 30 Dec 2026 18:14:03 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-ce07d92c66",
+      "id": "zenn-a77091acdc",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える",
-      "url": "https://zenn.dev/acntechjp/articles/0442ace51e45c3",
+      "title": "AIでブラウザゲームを作ってみた。戦闘機の3Dモデル生成からCloudflareでの公開まで",
+      "url": "https://zenn.dev/fmbro0203/articles/8c7f9a3187b629",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 12:20:03 GMT",
+      "date": "Wed, 30 Dec 2026 17:54:23 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-1fdba436cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 08:27:30 GMT",
       "hatena_count": 0
     },
     {
@@ -6773,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 320,
+      "score": 321,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 320
+      "hatena_count": 321
     },
     {
       "id": "zenn-3b0f858866",
@@ -6824,34 +6838,6 @@
       "hatena_count": 309
     },
     {
-      "id": "zenn-11044fcd3e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 45
-    },
-    {
-      "id": "zenn-870390e60c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Haskellで競プロを1年ちょっとやっての雑感",
-      "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:20:14 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-eeca5a0482",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6885,13 +6871,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 74,
+      "score": 75,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 74
+      "hatena_count": 75
     },
     {
       "id": "zenn-716384abd4",
@@ -6948,6 +6934,20 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
+    },
+    {
+      "id": "zenn-f937afeea2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "score": 291,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
+      "hatena_count": 291
     },
     {
       "id": "techracho-e419b86c2c",
