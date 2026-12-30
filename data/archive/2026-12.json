@@ -49,13 +49,27 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 186,
+      "score": 187,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 186
+      "hatena_count": 187
+    },
+    {
+      "id": "zenn-b99636dfbc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "score": 179,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 05:06:29 GMT",
+      "hatena_count": 179
     },
     {
       "id": "zenn-716384abd4",
@@ -72,32 +86,18 @@
       "hatena_count": 177
     },
     {
-      "id": "zenn-b99636dfbc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
-      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 166,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 166
-    },
-    {
       "id": "zenn-51048e7a71",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 142,
+      "score": 158,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 142
+      "hatena_count": 158
     },
     {
       "id": "zenn-b0074d3e27",
@@ -233,13 +233,13 @@
       "sub_source": "Zenn",
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 27,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 27
+      "hatena_count": 28
     },
     {
       "id": "zenn-eeca5a0482",
