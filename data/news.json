@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T15:04:33.432651+00:00",
+  "updated_at": "2026-12-30T15:32:59.308436+00:00",
   "count": 500,
   "items": [
     {
@@ -6689,13 +6689,13 @@
       "sub_source": "Zenn",
       "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
       "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 07:29:13 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6717,13 +6717,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 22,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 22
+      "hatena_count": 23
     },
     {
       "id": "zenn-08ca3a979a",
@@ -6745,13 +6745,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 305,
+      "score": 307,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 305
+      "hatena_count": 307
     },
     {
       "id": "zenn-3b0f858866",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 297,
+      "score": 300,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 297
+      "hatena_count": 300
     },
     {
       "id": "zenn-11044fcd3e",
@@ -6857,13 +6857,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 61,
+      "score": 64,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 61
+      "hatena_count": 64
     },
     {
       "id": "zenn-26ddd72a15",
