@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. 今度こそクラウド環境に移行しよう\n\n5. モンスト DB の Aurora 移行奮闘記",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年末、AI コーディング環境の現在地\n\n3. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n4. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n5. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n6. 2026年 AIハーネスの学びをまとめてみた\n\n**技術トレンド (4件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n4. 今度こそクラウド環境に移行しよう",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -105,13 +105,27 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 109,
+      "score": 128,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 109
+      "hatena_count": 128
+    },
+    {
+      "id": "zenn-51048e7a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "score": 107,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
+      "hatena_count": 107
     },
     {
       "id": "zenn-7ab459b202",
@@ -156,34 +170,6 @@
       "hatena_count": 91
     },
     {
-      "id": "zenn-51048e7a71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年 AIハーネスの学びをまとめてみた",
-      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 90,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 90
-    },
-    {
-      "id": "zenn-ddeae7c965",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 48,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 48
-    },
-    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -204,13 +190,13 @@
       "sub_source": "Zenn",
       "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
       "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 42,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 42
+      "hatena_count": 43
     },
     {
       "id": "zenn-26ddd72a15",
@@ -247,13 +233,13 @@
       "sub_source": "Zenn",
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 23,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 23
+      "hatena_count": 25
     },
     {
       "id": "zenn-eeca5a0482",
@@ -261,13 +247,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
       "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "score": 16,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "hatena_count": 16
+      "hatena_count": 17
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -298,6 +284,21 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "jpcert-373cdb7433",
+      "source": "jpcert",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "score": 4,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 4
     }
   ],
   "security_highlights": [
