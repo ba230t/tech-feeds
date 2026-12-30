@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T19:33:04.015039+00:00",
+  "updated_at": "2026-12-30T20:05:08.626944+00:00",
   "count": 500,
   "items": [
     {
@@ -6698,17 +6698,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-773290c49f",
+      "id": "zenn-147159257a",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
-      "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
+      "title": "TLA+で分散システムの協調処理に潜むバグを見つける",
+      "url": "https://zenn.dev/cybergarage/articles/a70ce269b78f00",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 07:33:42 GMT",
+      "date": "Wed, 30 Dec 2026 11:47:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6838,20 +6838,6 @@
       "hatena_count": 45
     },
     {
-      "id": "zenn-870390e60c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Haskellで競プロを1年ちょっとやっての雑感",
-      "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:20:14 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-eeca5a0482",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6948,6 +6934,20 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
+    },
+    {
+      "id": "zenn-f937afeea2",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
+      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
+      "score": 291,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
+      "hatena_count": 291
     },
     {
       "id": "techracho-e419b86c2c",
