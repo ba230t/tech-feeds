@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T06:08:11.009284+00:00",
+  "updated_at": "2026-12-30T06:40:46.878361+00:00",
   "count": 500,
   "items": [
     {
@@ -6690,13 +6690,13 @@
       "sub_source": "Zenn",
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "zenn-51048e7a71",
@@ -6704,13 +6704,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 158,
+      "score": 168,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 158
+      "hatena_count": 168
     },
     {
       "id": "zenn-63cd80ffa1",
@@ -6727,32 +6727,18 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-2c6ebd0510",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "リプレイスのE2Eテストで「旧システムと同じ動きをする」をどう確かめたか：ゴールデンマスターテストの実践",
-      "url": "https://zenn.dev/appleworld/articles/7022c06ac6d82e",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 07:00:06 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-b99636dfbc",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 179,
+      "score": 189,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 179
+      "hatena_count": 189
     },
     {
       "id": "zenn-11044fcd3e",
@@ -6783,6 +6769,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-e2b4e91ed5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "妻のアイスを勝手に食べてしまう問題を、CとRustのメモリ管理で説明する",
+      "url": "https://zenn.dev/kndtolilly/articles/mtwtom-ice-ownership-c-rust",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 23:00:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-eeca5a0482",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6802,13 +6802,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 97,
+      "score": 99,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 97
+      "hatena_count": 99
     },
     {
       "id": "zenn-bafe371d55",
@@ -6837,20 +6837,6 @@
       ],
       "date": "Sun, 27 Dec 2026 15:00:00 GMT",
       "hatena_count": 42
-    },
-    {
-      "id": "zenn-ddeae7c965",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 49,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 49
     },
     {
       "id": "zenn-716384abd4",
@@ -6949,6 +6935,20 @@
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
       "hatena_count": 290
+    },
+    {
+      "id": "zenn-4b35651ffc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年末、AI コーディング環境の現在地",
+      "url": "https://zenn.dev/route06/articles/ada3490bde22a4",
+      "score": 466,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 24 Dec 2026 02:23:26 GMT",
+      "hatena_count": 466
     },
     {
       "id": "techracho-e419b86c2c",
