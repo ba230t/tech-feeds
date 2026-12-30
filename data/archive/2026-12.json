@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. 2026年 AIハーネスの学びをまとめてみた\n\n5. AI 時代のソフトウェアエンジニアの生き方と学び方\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. モンスト DB の Aurora 移行奮闘記",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. 2026年 AIハーネスの学びをまとめてみた\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 571,
+      "score": 572,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 571
+      "hatena_count": 572
     },
     {
       "id": "zenn-f937afeea2",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 226,
+      "score": 237,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 226
+      "hatena_count": 237
     },
     {
       "id": "zenn-51048e7a71",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 205,
+      "score": 221,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 205
+      "hatena_count": 221
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -100,20 +100,6 @@
       "hatena_count": 177
     },
     {
-      "id": "zenn-b0074d3e27",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI 時代のソフトウェアエンジニアの生き方と学び方",
-      "url": "https://zenn.dev/knowledgework/articles/5ac6eb1e8ad4b2",
-      "score": 135,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 03:26:07 GMT",
-      "hatena_count": 135
-    },
-    {
       "id": "zenn-339f9d22f2",
       "source": "sns",
       "sub_source": "Zenn",
@@ -140,34 +126,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
-    },
-    {
-      "id": "zenn-8cc23973f1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 91,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 91
-    },
-    {
-      "id": "zenn-ddeae7c965",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "パスキーだから安全だとは思うなよ",
-      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
-      "score": 49,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
-      "hatena_count": 49
     },
     {
       "id": "techracho-10e1220cbf",
@@ -233,13 +191,13 @@
       "sub_source": "Zenn",
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 29,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 29
+      "hatena_count": 30
     },
     {
       "id": "zenn-eeca5a0482",
@@ -261,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 11,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 11
+      "hatena_count": 17
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -285,6 +243,20 @@
       "hatena_count": 6
     },
     {
+      "id": "zenn-71bd51b502",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "振る舞いを保証するテストツールの比較",
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -298,6 +270,36 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "jpcert-373cdb7433",
+      "source": "jpcert",
+      "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260039.html",
+      "score": 4,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-15T13:43+09:00",
+      "hatena_count": 4
+    },
+    {
+      "id": "techracho-e419b86c2c",
+      "source": "techracho",
+      "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
+      "score": 3,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Mon, 28 Dec 2026 03:00:54 +0000",
+      "hatena_count": 3
     }
   ],
   "security_highlights": [
