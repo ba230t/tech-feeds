@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. 2026年 AIハーネスの学びをまとめてみた\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. 2026年 AIハーネスの学びをまとめてみた\n\n4. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -30,6 +30,34 @@
       "hatena_count": 571
     },
     {
+      "id": "zenn-b99636dfbc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
+      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
+      "score": 293,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 05:06:29 GMT",
+      "hatena_count": 293
+    },
+    {
+      "id": "zenn-51048e7a71",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年 AIハーネスの学びをまとめてみた",
+      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
+      "score": 291,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
+      "hatena_count": 291
+    },
+    {
       "id": "zenn-f937afeea2",
       "source": "sns",
       "sub_source": "Zenn",
@@ -42,34 +70,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:06:59 GMT",
       "hatena_count": 291
-    },
-    {
-      "id": "zenn-b99636dfbc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
-      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 288,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 288
-    },
-    {
-      "id": "zenn-51048e7a71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年 AIハーネスの学びをまとめてみた",
-      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 287,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 287
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -91,13 +91,13 @@
       "sub_source": "Zenn",
       "title": "ping はもう setuid されていないし、raw socket も使ってない",
       "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 177,
+      "score": 178,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 177
+      "hatena_count": 178
     },
     {
       "id": "zenn-339f9d22f2",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 52,
+      "score": 55,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 52
+      "hatena_count": 55
     },
     {
       "id": "techracho-10e1220cbf",
@@ -169,6 +169,20 @@
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
       "hatena_count": 45
+    },
+    {
+      "id": "zenn-26ddd72a15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発を行うためのタスク管理方針",
+      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+      "score": 44,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
+      "hatena_count": 44
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -219,13 +233,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 20,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 20
+      "hatena_count": 21
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -286,20 +300,6 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "qiita-08cacc3fbb",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
-      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 2,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 2
     }
   ],
   "security_highlights": [
