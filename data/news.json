@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T17:04:21.497122+00:00",
+  "updated_at": "2026-12-30T17:33:15.676280+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,34 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-ce07d92c66",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える",
+      "url": "https://zenn.dev/acntechjp/articles/0442ace51e45c3",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 12:20:03 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-147159257a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "TLA+で分散システムの協調処理に潜むバグを見つける",
+      "url": "https://zenn.dev/cybergarage/articles/a70ce269b78f00",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 11:47:13 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-773290c49f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6684,18 +6712,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-8b00d33a79",
+      "id": "zenn-915a94caa1",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
-      "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
-      "score": 8,
+      "title": "CYCOMPE 2026 で優勝した話",
+      "url": "https://zenn.dev/risu729/articles/92737987abb92c",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 07:29:13 GMT",
-      "hatena_count": 8
+      "date": "Wed, 30 Dec 2026 05:45:50 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6866,20 +6894,6 @@
       "hatena_count": 70
     },
     {
-      "id": "zenn-26ddd72a15",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発を行うためのタスク管理方針",
-      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 44,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 44
-    },
-    {
       "id": "zenn-716384abd4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6934,20 +6948,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
-    },
-    {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 291,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 291
     },
     {
       "id": "techracho-e419b86c2c",
