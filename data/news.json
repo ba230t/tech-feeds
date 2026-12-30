@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:05:52.288651+00:00",
+  "updated_at": "2026-12-30T04:33:22.042255+00:00",
   "count": 500,
   "items": [
     {
@@ -6671,32 +6671,18 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-71bd51b502",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-08ca3a979a",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
       "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 25,
+      "score": 27,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 25
+      "hatena_count": 27
     },
     {
       "id": "zenn-51048e7a71",
@@ -6704,13 +6690,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 107,
+      "score": 118,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 107
+      "hatena_count": 118
     },
     {
       "id": "zenn-63cd80ffa1",
@@ -6732,13 +6718,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 128,
+      "score": 141,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 128
+      "hatena_count": 141
     },
     {
       "id": "zenn-11044fcd3e",
@@ -6839,6 +6825,20 @@
       "hatena_count": 42
     },
     {
+      "id": "zenn-ddeae7c965",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "パスキーだから安全だとは思うなよ",
+      "url": "https://zenn.dev/ncdc/articles/ba2ef5c7d6edbf",
+      "score": 49,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sun, 27 Dec 2026 09:00:08 GMT",
+      "hatena_count": 49
+    },
+    {
       "id": "zenn-716384abd4",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6858,13 +6858,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 570,
+      "score": 571,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 570
+      "hatena_count": 571
     },
     {
       "id": "zenn-fc0eedc79e",
