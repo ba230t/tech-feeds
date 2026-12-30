@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 281,
+      "score": 284,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 281
+      "hatena_count": 284
     },
     {
       "id": "zenn-51048e7a71",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 277,
+      "score": 280,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 277
+      "hatena_count": 280
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -128,6 +128,20 @@
       "hatena_count": 96
     },
     {
+      "id": "zenn-bafe371d55",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FFT のアルゴリズムを数学的に改善した話",
+      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "score": 48,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 16:48:04 GMT",
+      "hatena_count": 48
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -141,20 +155,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-bafe371d55",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FFT のアルゴリズムを数学的に改善した話",
-      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 46
     },
     {
       "id": "zenn-11044fcd3e",
@@ -233,13 +233,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "techracho-1b08ae4a11",
