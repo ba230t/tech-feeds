@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話\n\n6. AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -56,20 +56,6 @@
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
       "hatena_count": 309
-    },
-    {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 291,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 291
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -133,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 72,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 72
+      "hatena_count": 74
     },
     {
       "id": "techracho-10e1220cbf",
@@ -205,13 +191,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 27,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 27
+      "hatena_count": 28
     },
     {
       "id": "zenn-eeca5a0482",
@@ -299,6 +285,21 @@
         "Qiita"
       ],
       "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
       "hatena_count": 2
     }
   ],
