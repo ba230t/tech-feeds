@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:33:09.832430+00:00",
+  "updated_at": "2026-12-30T08:06:47.629461+00:00",
   "count": 500,
   "items": [
     {
@@ -6690,13 +6690,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-08ca3a979a",
@@ -6718,13 +6718,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 186,
+      "score": 194,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 186
+      "hatena_count": 194
     },
     {
       "id": "zenn-3b0f858866",
@@ -6760,13 +6760,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 210,
+      "score": 219,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 210
+      "hatena_count": 219
     },
     {
       "id": "zenn-11044fcd3e",
@@ -6830,13 +6830,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 3,
+      "score": 6,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 3
+      "hatena_count": 6
     },
     {
       "id": "zenn-26ddd72a15",
