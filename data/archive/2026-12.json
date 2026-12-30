@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 284,
+      "score": 288,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 284
+      "hatena_count": 288
     },
     {
       "id": "zenn-51048e7a71",
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 280,
+      "score": 287,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 280
+      "hatena_count": 287
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -77,13 +77,13 @@
       "sub_source": "Zenn",
       "title": "デザイナーとエンジニアは筋トレをしなさい",
       "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 188,
+      "score": 189,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 188
+      "hatena_count": 189
     },
     {
       "id": "zenn-716384abd4",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 48,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 48
+      "hatena_count": 52
     },
     {
       "id": "techracho-10e1220cbf",
@@ -169,20 +169,6 @@
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
       "hatena_count": 45
-    },
-    {
-      "id": "zenn-26ddd72a15",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発を行うためのタスク管理方針",
-      "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
-      "score": 44,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 15:00:00 GMT",
-      "hatena_count": 44
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -219,13 +205,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
       "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "score": 22,
+      "score": 23,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "hatena_count": 22
+      "hatena_count": 23
     },
     {
       "id": "zenn-71bd51b502",
@@ -233,13 +219,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 19,
+      "score": 20,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 19
+      "hatena_count": 20
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -300,6 +286,20 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "qiita-08cacc3fbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
