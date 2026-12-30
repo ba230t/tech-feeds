@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T18:33:57.486319+00:00",
+  "updated_at": "2026-12-30T19:04:39.687558+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-d9899881af",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Ubuntu 26.04 の Pod で nslookup が落ちる: AppArmor の仕組みと stack による拒否",
+      "url": "https://zenn.dev/yuta7/articles/ubuntu2604-apparmor-stack-signal",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 16:36:20 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-ce07d92c66",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6681,20 +6695,6 @@
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 12:20:03 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-147159257a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "TLA+で分散システムの協調処理に潜むバグを見つける",
-      "url": "https://zenn.dev/cybergarage/articles/a70ce269b78f00",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 11:47:13 GMT",
       "hatena_count": 0
     },
     {
@@ -6712,18 +6712,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-8b00d33a79",
+      "id": "zenn-915a94caa1",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
-      "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
-      "score": 12,
+      "title": "CYCOMPE 2026 で優勝した話",
+      "url": "https://zenn.dev/risu729/articles/92737987abb92c",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 07:29:13 GMT",
-      "hatena_count": 12
+      "date": "Wed, 30 Dec 2026 05:45:50 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 304,
+      "score": 307,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 304
+      "hatena_count": 307
     },
     {
       "id": "zenn-11044fcd3e",
@@ -6836,6 +6836,20 @@
       ],
       "date": "Tue, 29 Dec 2026 00:28:32 GMT",
       "hatena_count": 45
+    },
+    {
+      "id": "zenn-870390e60c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Haskellで競プロを1年ちょっとやっての雑感",
+      "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 00:20:14 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-eeca5a0482",
@@ -6934,20 +6948,6 @@
       ],
       "date": "Fri, 25 Dec 2026 01:08:34 GMT",
       "hatena_count": 96
-    },
-    {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 291,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 291
     },
     {
       "id": "techracho-e419b86c2c",

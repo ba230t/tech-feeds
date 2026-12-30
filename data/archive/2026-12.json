@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話\n\n6. AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -49,27 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 304,
+      "score": 307,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 304
-    },
-    {
-      "id": "zenn-f937afeea2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デジタル庁デザインシステムを Claude に渡したら、色を名前で話せるようになった",
-      "url": "https://zenn.dev/gixo/articles/ai-digital-design-system",
-      "score": 291,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 01:06:59 GMT",
-      "hatena_count": 291
+      "hatena_count": 307
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -228,20 +214,6 @@
       "hatena_count": 23
     },
     {
-      "id": "zenn-8b00d33a79",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIにE2Eを任せると不具合を見逃すのか？ 20体分の依頼でPlaywrightとe2eを比べた",
-      "url": "https://zenn.dev/egu777/articles/e2e-analyzer-ai-replay",
-      "score": 12,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 07:29:13 GMT",
-      "hatena_count": 12
-    },
-    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -300,6 +272,35 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "qiita-08cacc3fbb",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "みんな何かを作っているけど、誰も何も使っていない【個人開発】",
+      "url": "https://qiita.com/yangon/items/5dee7bc92749e8f714a1?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 2,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T10:25:29+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "jpcert-be89678194",
+      "source": "jpcert",
+      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 2
     }
   ],
   "security_highlights": [
