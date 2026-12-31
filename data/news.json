@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T02:06:34.410607+00:00",
+  "updated_at": "2026-12-31T02:33:53.745660+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,59 +6670,31 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-488040e6a7",
+      "id": "zenn-baa9bbf03d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "自動テストで Cloudflare のチャレンジページをどう扱うか",
-      "url": "https://zenn.dev/kaptra/articles/e8a33b77c75f9c",
+      "title": "歯止めを3つ足しても素通りした — 同期先の削除で、元データを消さないと決めるまで",
+      "url": "https://zenn.dev/umunet/articles/af691d41277d98",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 01:28:02 GMT",
+      "date": "Wed, 30 Dec 2026 23:00:06 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-77db0cba18",
+      "id": "zenn-c0da1bbfab",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Supabaseの最大接続数は200なのに、なぜ15本で上限に達したのか",
-      "url": "https://zenn.dev/akashi92511017/articles/d9d83b48481f80",
+      "title": "/goalの完了条件を、件数とミュータントで比べる",
+      "url": "https://zenn.dev/liatris/articles/20261231-goal-stop-condition",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 01:25:14 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-8a5fc1f080",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-8d97061b85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "廃止した決まりが1行残った確認役は、試験で12回中12回まちがえた｜サブエージェントの指示の点検",
-      "url": "https://zenn.dev/aijitsuyolab/articles/02c3168b8204e7",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 00:33:53 GMT",
+      "date": "Wed, 30 Dec 2026 22:00:06 GMT",
       "hatena_count": 0
     },
     {
@@ -6731,13 +6703,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6754,6 +6726,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-773290c49f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
+      "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 07:33:42 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-915a94caa1",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6766,20 +6752,6 @@
       ],
       "date": "Wed, 30 Dec 2026 05:45:50 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-1c8fde8897",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
-      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6801,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 29,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 29
+      "hatena_count": 30
     },
     {
       "id": "zenn-08ca3a979a",
@@ -6829,13 +6801,41 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 328,
+      "score": 329,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 328
+      "hatena_count": 329
+    },
+    {
+      "id": "zenn-3b0f858866",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
+      "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 08:25:59 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-63cd80ffa1",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "オープンウェイトモデルはClaudeの代わりになるか：QwenとMuseを動かし、50問で比べた",
+      "url": "https://zenn.dev/mediiiiium/articles/open-weights-vs-claude-50-questions",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Tue, 29 Dec 2026 07:03:41 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 312,
+      "score": 314,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 312
+      "hatena_count": 314
     },
     {
       "id": "zenn-eeca5a0482",
@@ -6885,13 +6885,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 81,
+      "score": 82,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 81
+      "hatena_count": 82
     },
     {
       "id": "zenn-716384abd4",
@@ -6936,18 +6936,18 @@
       "hatena_count": 189
     },
     {
-      "id": "zenn-8cc23973f1",
+      "id": "zenn-7ab459b202",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "モンスト DB の Aurora 移行奮闘記",
-      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-      "score": 91,
+      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
+      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
+      "score": 96,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 25 Dec 2026 07:01:38 GMT",
-      "hatena_count": 91
+      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
+      "hatena_count": 96
     },
     {
       "id": "techracho-e419b86c2c",
