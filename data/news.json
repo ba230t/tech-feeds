@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:32:45.379448+00:00",
+  "updated_at": "2026-12-31T22:04:26.635529+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-c4e6656e1b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "増えすぎたタスクの進み具合を、Notion のタイムラインで一覧する",
+      "url": "https://zenn.dev/ag_tb_yn7o/articles/atyt-notion-timeline-gantt",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 16:16:13 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6710,20 +6724,6 @@
       ],
       "date": "Thu, 31 Dec 2026 08:38:19 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-9fd003c55e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
-      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:30:48 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-ced0394394",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 28,
+      "score": 30,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 28
+      "hatena_count": 30
     },
     {
       "id": "zenn-c649c1c17f",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 23,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 23
+      "hatena_count": 24
     },
     {
       "id": "zenn-71bd51b502",
