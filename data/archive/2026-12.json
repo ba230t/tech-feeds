@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか\n\n5. FFT のアルゴリズムを数学的に改善した話",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. モンスト DB の Aurora 移行奮闘記\n\n5. FFT のアルゴリズムを数学的に改善した話",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 329,
+      "score": 328,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 329
+      "hatena_count": 328
     },
     {
       "id": "zenn-b99636dfbc",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 314,
+      "score": 312,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 314
+      "hatena_count": 312
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -100,18 +100,18 @@
       "hatena_count": 103
     },
     {
-      "id": "zenn-7ab459b202",
+      "id": "zenn-8cc23973f1",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "なぜ「全部E2Eにする」という考えにこれほど心を躍らされているのか",
-      "url": "https://zenn.dev/ubie_dev/articles/42b611fb439c4b",
-      "score": 96,
+      "title": "モンスト DB の Aurora 移行奮闘記",
+      "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
+      "score": 91,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 25 Dec 2026 01:08:34 GMT",
-      "hatena_count": 96
+      "date": "Fri, 25 Dec 2026 07:01:38 GMT",
+      "hatena_count": 91
     },
     {
       "id": "zenn-bafe371d55",
@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 82,
+      "score": 81,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 82
+      "hatena_count": 81
     },
     {
       "id": "techracho-10e1220cbf",
@@ -158,20 +158,6 @@
       "hatena_count": 34
     },
     {
-      "id": "zenn-71bd51b502",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 30,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 30
-    },
-    {
       "id": "zenn-08ca3a979a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -184,6 +170,20 @@
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
       "hatena_count": 30
+    },
+    {
+      "id": "zenn-71bd51b502",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "振る舞いを保証するテストツールの比較",
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "score": 29,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
+      "hatena_count": 29
     },
     {
       "id": "zenn-eeca5a0482",
@@ -245,20 +245,6 @@
       "hatena_count": 4
     },
     {
-      "id": "zenn-c649c1c17f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "techracho-e419b86c2c",
       "source": "techracho",
       "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
@@ -300,6 +286,21 @@
       ],
       "severity": "high",
       "date": "2026-12-24T16:40+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "jpcert-aaca15cce0",
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-17T15:50+09:00",
       "hatena_count": 2
     }
   ],
