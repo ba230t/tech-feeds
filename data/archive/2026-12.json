@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 60,
+      "score": 67,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 60
+      "hatena_count": 67
     },
     {
       "id": "zenn-1c8fde8897",
@@ -133,13 +133,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 53,
+      "score": 66,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 53
+      "hatena_count": 66
     },
     {
       "id": "techracho-10e1220cbf",
@@ -229,6 +229,20 @@
       "hatena_count": 6
     },
     {
+      "id": "zenn-1fdba436cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+      "score": 5,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 08:27:30 GMT",
+      "hatena_count": 5
+    },
+    {
       "id": "techracho-ee4018c786",
       "source": "techracho",
       "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
@@ -285,21 +299,6 @@
         "Qiita"
       ],
       "date": "2026-12-27T10:25:29+09:00",
-      "hatena_count": 2
-    },
-    {
-      "id": "jpcert-be89678194",
-      "source": "jpcert",
-      "title": "注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)",
-      "url": "https://www.jpcert.or.jp/at/2026/at260042.html",
-      "score": 2,
-      "author": "JPCERT/CC",
-      "tags": [
-        "JPCERT",
-        "セキュリティ"
-      ],
-      "severity": "high",
-      "date": "2026-12-24T16:40+09:00",
       "hatena_count": 2
     }
   ],
