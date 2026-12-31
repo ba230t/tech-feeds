@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:32:52.751408+00:00",
+  "updated_at": "2026-12-31T00:11:31.707335+00:00",
   "count": 500,
   "items": [
     {
@@ -6684,6 +6684,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-a77091acdc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIでブラウザゲームを作ってみた。戦闘機の3Dモデル生成からCloudflareでの公開まで",
+      "url": "https://zenn.dev/fmbro0203/articles/8c7f9a3187b629",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 17:54:23 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-1fdba436cb",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6815,27 +6829,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 310,
+      "score": 312,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 310
-    },
-    {
-      "id": "zenn-11044fcd3e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-      "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
-      "score": 45,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 00:28:32 GMT",
-      "hatena_count": 45
+      "hatena_count": 312
     },
     {
       "id": "zenn-eeca5a0482",
@@ -6871,13 +6871,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 75,
+      "score": 79,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 75
+      "hatena_count": 79
     },
     {
       "id": "zenn-716384abd4",
