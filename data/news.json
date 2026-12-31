@@ -1,7 +1,91 @@
 {
-  "updated_at": "2026-12-31T20:04:39.428725+00:00",
+  "updated_at": "2026-12-31T20:33:10.382594+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-8832e5d917",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
+      "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T00:18:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a533cdd69e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI Builders Day 2026を開催しました！",
+      "url": "https://qiita.com/har1101/items/d6987ec63d34d3e4e584?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T18:35:13+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3a76736e54",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2026年の振り返りと2027年の抱負",
+      "url": "https://qiita.com/ryu0947/items/f177cc7192416a58ea51?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T18:28:26+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-cf72431f98",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIのコードをほとんど読まなくなった今、ボトルネックは「理解」だった",
+      "url": "https://qiita.com/nic-gorilla/items/31d1fef482c3a12bce40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T17:54:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-4b60ceae06",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+      "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T16:45:36+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-887b4f13e7",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ClaudeCodeの(ﾟДﾟ)ﾊｧ?ってなる質問を改善する。",
+      "url": "https://qiita.com/masachaco/items/0f3a59575ad44f2b7f2c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T14:29:44+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-307a7eda0b",
       "source": "sns",
@@ -59,6 +143,20 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-b425f43f24",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "息子にクソアプリを学んだ話",
+      "url": "https://qiita.com/glico800/items/8590bec2b9aad672566f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T09:14:21+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-37ff5d881d",
       "source": "sns",
       "sub_source": "Qiita",
@@ -70,6 +168,20 @@
         "Qiita"
       ],
       "date": "2026-12-31T02:56:13+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-3ccbf69e34",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Copilot in Excel】3つの組み込みスキルを活用！Power Queryによるデータ結合から差異分析、インタラクティブダッシュボード作成まで",
+      "url": "https://qiita.com/makinono/items/1cc4f6b904275046a796?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T01:49:01+09:00",
       "hatena_count": 0
     },
     {
@@ -364,6 +476,20 @@
         "Qiita"
       ],
       "date": "2026-12-30T11:08:21+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-483b574ea9",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "寝坊するクソムーブを殴って起こすアプリ「早押しアラーム」",
+      "url": "https://qiita.com/ampersand/items/63e1ce7766491a5c6f04?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-30T10:14:32+09:00",
       "hatena_count": 0
     },
     {
@@ -6274,132 +6400,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-a4746c3244",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "既存画面の小さなほつれは、UI/UX 改善の途中で直す",
-      "url": "https://qiita.com/t-kajimoto/items/16fd5788ee690069a736?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:05:15+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-7645f9cc75",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【OCI】誰でも簡単！Terraformで一からリージョン間RPC接続を構築してみた",
-      "url": "https://qiita.com/m3-kawashima/items/8383c40de165f8dfcb29?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:04:40+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ef560a34da",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【Nano Banana 3】構成図の文字崩れから卒業！SVGで出して手で書き換えてみた",
-      "url": "https://qiita.com/KyoyaNishida/items/73d4bc60863bf8275587?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T01:38:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-ed544283c8",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "技術記事が死んだ今、俺はお前の魂の文章が読みたい",
-      "url": "https://qiita.com/sybtxt/items/8753e0bc4f9f43088ac9?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T01:18:19+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e0100e8706",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIエージェント時代のTROCCO活用（いまやっていることと、考えていること）",
-      "url": "https://qiita.com/takaHAL/items/d4eda311cf287ccddf40?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T01:00:05+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-7e985fa699",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "テスト計画があれば大掃除もできるはず！",
-      "url": "https://qiita.com/zushi_ryota/items/52fd6c2bb33320c730bc?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T00:23:14+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-935073d43b",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "PDFの広告がうざいので調べていたら入れた覚えのないVPNが動いてて流石に激鬱",
-      "url": "https://qiita.com/Sabakan0123/items/cc7fee4a8901f321d8b8?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-14T23:27:57+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d7cc6657c9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "チャット1ターンを使わない判定処理：Copilot の Decision models を `copilot -p --decision` と SDK で試した",
-      "url": "https://qiita.com/shahin0809/items/2f1bf910d091792cb255?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-14T22:17:31+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-c8fea3331e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「新人の僕たちはどう生きる？」",
-      "url": "https://qiita.com/mh-2568/items/f76b9cc32cfd034d4d1b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-14T22:04:09+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -6754,20 +6754,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-760ed0eacd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "大学生エンジニアが2026年を振り返った",
-      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6787,13 +6773,27 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 26,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 26
+      "hatena_count": 28
+    },
+    {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-c649c1c17f",
