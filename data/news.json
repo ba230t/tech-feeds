@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T18:05:20.239951+00:00",
+  "updated_at": "2026-12-31T18:33:05.509804+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,20 +6670,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-694a7eedcd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "レジデンシー要件にあわせたBedrock ガードレールの方式案",
-      "url": "https://zenn.dev/heiyo/articles/da244835c4753d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 12:53:58 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6703,13 +6689,13 @@
       "sub_source": "Zenn",
       "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
       "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 10:01:53 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-f4a3771ee3",
@@ -6726,6 +6712,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-9fd003c55e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 08:30:48 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-ced0394394",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6737,6 +6737,20 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 08:23:38 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-cca72f23ff",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "mise が便利だからみんなで使おう",
+      "url": "https://zenn.dev/kariya_mitsuru/articles/14191a1da5b253",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 07:42:46 GMT",
       "hatena_count": 0
     },
     {
@@ -6773,27 +6787,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 25,
+      "score": 26,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 25
-    },
-    {
-      "id": "zenn-8a5fc1f080",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
-      "hatena_count": 2
+      "hatena_count": 26
     },
     {
       "id": "zenn-c649c1c17f",
