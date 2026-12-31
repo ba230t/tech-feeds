@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:33:13.350939+00:00",
+  "updated_at": "2026-12-31T16:04:59.860611+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,20 +6670,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-694a7eedcd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "レジデンシー要件にあわせたBedrock ガードレールの方式案",
-      "url": "https://zenn.dev/heiyo/articles/da244835c4753d",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 12:53:58 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6695,20 +6681,6 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 10:02:05 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-fbbfb754a4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
       "hatena_count": 1
     },
     {
@@ -6724,6 +6696,20 @@
       ],
       "date": "Thu, 31 Dec 2026 08:38:19 GMT",
       "hatena_count": 1
+    },
+    {
+      "id": "zenn-b7c45c792d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "pg_parallel_bulkloadをどう速くしたか：AIと進めた計測と改善",
+      "url": "https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 08:27:05 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-ced0394394",
@@ -6754,6 +6740,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-3e66227d7b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
+      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 03:55:01 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6773,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 10,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 10
+      "hatena_count": 16
     },
     {
       "id": "zenn-8a5fc1f080",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 18,
+      "score": 19,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 18
+      "hatena_count": 19
     },
     {
       "id": "zenn-71bd51b502",
