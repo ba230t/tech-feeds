@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:08:05.066204+00:00",
+  "updated_at": "2026-12-31T06:41:46.353329+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,62 +6670,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-760ed0eacd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "大学生エンジニアが2026年を振り返った",
-      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-98f059b0f1",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Oracle Data Safe を試す 第1章：OCI Compute 上の Oracle Database をData Safe登録する",
-      "url": "https://zenn.dev/ora_beginner/articles/a54622c5add499",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 04:14:34 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-3e66227d7b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
-      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 03:55:01 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-9b0950636c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
-      "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 02:57:49 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9e32457772",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6754,18 +6698,74 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-747b6804dc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年末最新のローカルLLM、イチオシはGemma 4!",
+      "url": "https://zenn.dev/acntechjp/articles/zenn-local-llm-2026-ranking",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 02:29:33 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-2eeef91b00",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIに研究を任せるということ― 研究エージェントの権限設計・手順統制・適合性検証 ―①",
+      "url": "https://zenn.dev/schutzz/articles/1a3f9c4fd7fb22",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 02:21:41 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-6e847b2b69",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "1.0 の前に、名前の決まりを書いた ― 頭に tg- を付けただけでは、そろわなかった",
+      "url": "https://zenn.dev/tssdev/articles/tssgrid-naming-rules",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 01:57:20 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-b718618026",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Amazon BedrockでClaude Opus/Sonnet 5.6を使う前に — データ保持・国内推論・コストを検証",
+      "url": "https://zenn.dev/kashiwabaray/articles/3a6ee324d07fe3",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 01:56:27 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-c649c1c17f",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 35,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 35
+      "hatena_count": 37
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 5,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 5
+      "hatena_count": 12
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 33,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 33
+      "hatena_count": 34
     },
     {
       "id": "zenn-08ca3a979a",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 333,
+      "score": 335,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 333
+      "hatena_count": 335
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6857,13 +6857,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 317,
+      "score": 319,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 317
+      "hatena_count": 319
     },
     {
       "id": "zenn-eeca5a0482",
@@ -6871,13 +6871,13 @@
       "sub_source": "Zenn",
       "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
       "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "score": 23,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "hatena_count": 23
+      "hatena_count": 24
     },
     {
       "id": "zenn-339f9d22f2",
@@ -6899,13 +6899,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 84,
+      "score": 86,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 84
+      "hatena_count": 86
     },
     {
       "id": "zenn-716384abd4",
