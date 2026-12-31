@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T11:33:02.448785+00:00",
+  "updated_at": "2026-12-31T12:06:41.419658+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,45 +6670,59 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-7e92f2c1d8",
+      "id": "zenn-f4a3771ee3",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Django 6.1のDB_CASCADEで3行消したら、delete()の戻り値は1件だった",
-      "url": "https://zenn.dev/mohaku/articles/django-db-models-fields-related",
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 07:38:27 GMT",
+      "date": "Thu, 31 Dec 2026 08:38:19 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-991ab35d53",
+      "id": "zenn-b7c45c792d",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AIが出しがちなCORSの修正案6つを試したら、直ったのは2つ、うち1つは危険だった",
-      "url": "https://zenn.dev/tsukurutonari/articles/b601f2c6964e38",
+      "title": "pg_parallel_bulkloadをどう速くしたか：AIと進めた計測と改善",
+      "url": "https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 07:11:57 GMT",
+      "date": "Thu, 31 Dec 2026 08:27:05 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-496f0d83d1",
+      "id": "zenn-668541c6d5",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Next.jsでrouter.replaceを続けて呼ぶと、先に変えた検索条件が消える",
-      "url": "https://zenn.dev/qluqlu/articles/8f7679f82d2932",
+      "title": "Azure VMとNetherNetProxyでNintendo Switchから入れるマイクラサーバーを作る",
+      "url": "https://zenn.dev/yotan/articles/minecraft-bedrock-azure-vm-nethernetproxy",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 06:33:05 GMT",
+      "date": "Thu, 31 Dec 2026 07:44:54 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-760ed0eacd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "大学生エンジニアが2026年を振り返った",
+      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
       "hatena_count": 0
     },
     {
@@ -6740,6 +6754,20 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-050ddc2910",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-8a5fc1f080",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6759,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 67,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 67
+      "hatena_count": 68
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6787,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 66,
+      "score": 68,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 66
+      "hatena_count": 68
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6801,13 +6829,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 2,
+      "score": 4,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 2
+      "hatena_count": 4
     },
     {
       "id": "zenn-71bd51b502",
@@ -6843,13 +6871,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 336,
+      "score": 337,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 336
+      "hatena_count": 337
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6864,20 +6892,6 @@
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
       "hatena_count": 322
-    },
-    {
-      "id": "zenn-eeca5a0482",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "RTX 3060 12GB の Muse Glimmer 1.5 30B：公式GGUFで約21分半の返事が, 2bit＋下書き役で約79秒に",
-      "url": "https://zenn.dev/bpf/articles/85034f5e11c30e",
-      "score": 24,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 19:34:40 GMT",
-      "hatena_count": 24
     },
     {
       "id": "zenn-339f9d22f2",
@@ -6906,20 +6920,6 @@
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
       "hatena_count": 86
-    },
-    {
-      "id": "zenn-716384abd4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ping はもう setuid されていないし、raw socket も使ってない",
-      "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
-      "score": 179,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sun, 27 Dec 2026 07:43:48 GMT",
-      "hatena_count": 179
     },
     {
       "id": "zenn-59d41afc15",
