@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 105,
+      "score": 108,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 105
+      "hatena_count": 108
     },
     {
       "id": "zenn-339f9d22f2",
@@ -129,6 +129,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-71bd51b502",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "振る舞いを保証するテストツールの比較",
+      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+      "score": 35,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
+      "hatena_count": 35
+    },
+    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -141,20 +155,6 @@
       ],
       "severity": "medium",
       "date": "2026-12-11T00:00:00+09:00",
-      "hatena_count": 34
-    },
-    {
-      "id": "zenn-71bd51b502",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 34,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
       "hatena_count": 34
     },
     {
@@ -172,32 +172,32 @@
       "hatena_count": 32
     },
     {
-      "id": "zenn-1a31042ea7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 19,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 19
-    },
-    {
       "id": "zenn-050ddc2910",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 16,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 16
+      "hatena_count": 21
+    },
+    {
+      "id": "zenn-1a31042ea7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "score": 21,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
+      "hatena_count": 21
     },
     {
       "id": "zenn-1fdba436cb",
