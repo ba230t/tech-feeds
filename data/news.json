@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T03:33:35.710365+00:00",
+  "updated_at": "2026-12-31T04:05:47.325830+00:00",
   "count": 500,
   "items": [
     {
@@ -6703,13 +6703,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 3,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 3
+      "hatena_count": 16
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6717,13 +6717,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 0,
+      "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "zenn-773290c49f",
@@ -6773,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-08ca3a979a",
@@ -6801,13 +6801,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 329,
+      "score": 331,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 329
+      "hatena_count": 331
     },
     {
       "id": "zenn-3b0f858866",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 314,
+      "score": 315,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 314
+      "hatena_count": 315
     },
     {
       "id": "zenn-eeca5a0482",
@@ -6913,13 +6913,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 572,
+      "score": 571,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 572
+      "hatena_count": 571
     },
     {
       "id": "zenn-fc0eedc79e",

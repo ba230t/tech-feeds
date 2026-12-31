@@ -21,13 +21,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 572,
+      "score": 571,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 572
+      "hatena_count": 571
     },
     {
       "id": "zenn-51048e7a71",
@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 329,
+      "score": 331,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 329
+      "hatena_count": 331
     },
     {
       "id": "zenn-b99636dfbc",
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 314,
+      "score": 315,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 314
+      "hatena_count": 315
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -163,13 +163,13 @@
       "sub_source": "Zenn",
       "title": "振る舞いを保証するテストツールの比較",
       "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 30,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 30
+      "hatena_count": 31
     },
     {
       "id": "zenn-08ca3a979a",
@@ -198,6 +198,20 @@
       ],
       "date": "Mon, 28 Dec 2026 19:34:40 GMT",
       "hatena_count": 23
+    },
+    {
+      "id": "zenn-c649c1c17f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "開発環境現状確認 2026/12",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "score": 16,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
+      "hatena_count": 16
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -243,20 +257,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-c649c1c17f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 3
     },
     {
       "id": "techracho-e419b86c2c",
