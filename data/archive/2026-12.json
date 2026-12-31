@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (4件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. FFT のアルゴリズムを数学的に改善した話\n\n5. 開発環境現状確認 2026/12",
+  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n**技術トレンド (5件)**\n\n1. デザイナーとエンジニアは筋トレをしなさい\n\n2. ping はもう setuid されていないし、raw socket も使ってない\n\n3. 今度こそクラウド環境に移行しよう\n\n4. FFT のアルゴリズムを数学的に改善した話\n\n5. 開発環境現状確認 2026/12",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -49,13 +49,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 320,
+      "score": 321,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 320
+      "hatena_count": 321
     },
     {
       "id": "zenn-fc0eedc79e",
@@ -119,13 +119,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 51,
+      "score": 54,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 51
+      "hatena_count": 54
     },
     {
       "id": "techracho-10e1220cbf",
@@ -141,6 +141,20 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
+    },
+    {
+      "id": "zenn-1c8fde8897",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+      "score": 41,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 04:34:18 GMT",
+      "hatena_count": 41
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -184,20 +198,6 @@
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
       "hatena_count": 31
-    },
-    {
-      "id": "zenn-1c8fde8897",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
-      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 29,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 29
     },
     {
       "id": "zenn-eeca5a0482",
