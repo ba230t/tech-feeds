@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:33:00.599750+00:00",
+  "updated_at": "2026-12-31T14:05:14.604805+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-3334670d80",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 10:02:05 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-f4a3771ee3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6698,17 +6712,17 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-668541c6d5",
+      "id": "zenn-ced0394394",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Azure VMとNetherNetProxyでNintendo Switchから入れるマイクラサーバーを作る",
-      "url": "https://zenn.dev/yotan/articles/minecraft-bedrock-azure-vm-nethernetproxy",
+      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 07:44:54 GMT",
+      "date": "Thu, 31 Dec 2026 08:23:38 GMT",
       "hatena_count": 0
     },
     {
@@ -6726,6 +6740,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-3e66227d7b",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
+      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 03:55:01 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6738,20 +6766,6 @@
       ],
       "date": "Thu, 31 Dec 2026 02:57:49 GMT",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-cfd8e8d063",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Chromium の中のプロセス分離",
-      "url": "https://zenn.dev/a_kawashiro/articles/b68d53f200ab35",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 02:39:30 GMT",
-      "hatena_count": 1
     },
     {
       "id": "zenn-050ddc2910",
@@ -6787,13 +6801,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 80,
+      "score": 85,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 80
+      "hatena_count": 85
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6801,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 9,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 9
+      "hatena_count": 10
     },
     {
       "id": "zenn-1c8fde8897",
@@ -6815,13 +6829,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 89,
+      "score": 93,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 89
+      "hatena_count": 93
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6871,13 +6885,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 339,
+      "score": 341,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 339
+      "hatena_count": 341
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6885,13 +6899,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 323,
+      "score": 324,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 323
+      "hatena_count": 324
     },
     {
       "id": "zenn-339f9d22f2",
@@ -6899,13 +6913,13 @@
       "sub_source": "Zenn",
       "title": "今度こそクラウド環境に移行しよう",
       "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 103,
+      "score": 104,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 103
+      "hatena_count": 104
     },
     {
       "id": "zenn-bafe371d55",
@@ -6934,20 +6948,6 @@
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
       "hatena_count": 571
-    },
-    {
-      "id": "zenn-fc0eedc79e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "デザイナーとエンジニアは筋トレをしなさい",
-      "url": "https://zenn.dev/appleworld/articles/53a1b755ef810c",
-      "score": 189,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 25 Dec 2026 11:32:04 GMT",
-      "hatena_count": 189
     },
     {
       "id": "techracho-e419b86c2c",
