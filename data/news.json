@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T10:33:16.019356+00:00",
+  "updated_at": "2026-12-31T11:04:30.289638+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,45 +6670,45 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-760ed0eacd",
+      "id": "zenn-7e92f2c1d8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "大学生エンジニアが2026年を振り返った",
-      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "title": "Django 6.1のDB_CASCADEで3行消したら、delete()の戻り値は1件だった",
+      "url": "https://zenn.dev/mohaku/articles/django-db-models-fields-related",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
+      "date": "Thu, 31 Dec 2026 07:38:27 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-98f059b0f1",
+      "id": "zenn-991ab35d53",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "Oracle Data Safe を試す 第1章：OCI Compute 上の Oracle Database をData Safe登録する",
-      "url": "https://zenn.dev/ora_beginner/articles/a54622c5add499",
+      "title": "AIが出しがちなCORSの修正案6つを試したら、直ったのは2つ、うち1つは危険だった",
+      "url": "https://zenn.dev/tsukurutonari/articles/b601f2c6964e38",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 04:14:34 GMT",
+      "date": "Thu, 31 Dec 2026 07:11:57 GMT",
       "hatena_count": 0
     },
     {
-      "id": "zenn-3e66227d7b",
+      "id": "zenn-496f0d83d1",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
-      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
+      "title": "Next.jsでrouter.replaceを続けて呼ぶと、先に変えた検索条件が消える",
+      "url": "https://zenn.dev/qluqlu/articles/8f7679f82d2932",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 03:55:01 GMT",
+      "date": "Thu, 31 Dec 2026 06:33:05 GMT",
       "hatena_count": 0
     },
     {
@@ -6726,20 +6726,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-9e32457772",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "WAFのブロックがCORSエラーに見える問題の直し方を、API Gateway・ALB・CloudFrontで比較する",
-      "url": "https://zenn.dev/myatti/articles/c41d7e90ab52f3",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 02:57:35 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-cfd8e8d063",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6754,18 +6740,32 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-c649c1c17f",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 61,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 61
+      "hatena_count": 60
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 55,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 55
+      "hatena_count": 53
     },
     {
       "id": "zenn-1a31042ea7",
