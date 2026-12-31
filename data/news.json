@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T09:33:08.800584+00:00",
+  "updated_at": "2026-12-31T10:04:43.154503+00:00",
   "count": 500,
   "items": [
     {
@@ -6759,13 +6759,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 54,
+      "score": 60,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 54
+      "hatena_count": 60
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6773,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-1c8fde8897",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 41,
+      "score": 53,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 41
+      "hatena_count": 53
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 335,
+      "score": 336,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 335
+      "hatena_count": 336
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6857,13 +6857,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 321,
+      "score": 322,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 321
+      "hatena_count": 322
     },
     {
       "id": "zenn-eeca5a0482",
