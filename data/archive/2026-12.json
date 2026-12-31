@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 今度こそクラウド環境に移行しよう\n\n2. 開発環境現状確認 2026/12\n\n3. FFT のアルゴリズムを数学的に改善した話\n\n4. 神の存在証明に学ぶLeanの活用と限界について\n\n5. 振る舞いを保証するテストツールの比較",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. 今度こそクラウド環境に移行しよう\n\n2. 開発環境現状確認 2026/12\n\n3. FFT のアルゴリズムを数学的に改善した話\n\n4. 振る舞いを保証するテストツールの比較",
   "source_counts": {
     "sns": 417,
     "jpcert": 53,
@@ -63,13 +63,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 114,
+      "score": 113,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 114
+      "hatena_count": 113
     },
     {
       "id": "zenn-339f9d22f2",
@@ -129,20 +129,6 @@
       "hatena_count": 47
     },
     {
-      "id": "zenn-050ddc2910",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "神の存在証明に学ぶLeanの活用と限界について",
-      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 35,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 35
-    },
-    {
       "id": "zenn-71bd51b502",
       "source": "sns",
       "sub_source": "Zenn",
@@ -186,18 +172,32 @@
       "hatena_count": 32
     },
     {
+      "id": "zenn-050ddc2910",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "score": 31,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
+      "hatena_count": 31
+    },
+    {
       "id": "zenn-1a31042ea7",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 27,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 27
+      "hatena_count": 25
     },
     {
       "id": "zenn-1fdba436cb",
