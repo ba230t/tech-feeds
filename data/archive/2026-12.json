@@ -35,13 +35,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 337,
+      "score": 338,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 337
+      "hatena_count": 338
     },
     {
       "id": "zenn-b99636dfbc",
@@ -100,32 +100,32 @@
       "hatena_count": 86
     },
     {
-      "id": "zenn-c649c1c17f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 68,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 68
-    },
-    {
       "id": "zenn-1c8fde8897",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 68,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 68
+      "hatena_count": 74
+    },
+    {
+      "id": "zenn-c649c1c17f",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "開発環境現状確認 2026/12",
+      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
+      "score": 69,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
+      "hatena_count": 69
     },
     {
       "id": "techracho-10e1220cbf",
@@ -186,6 +186,34 @@
       "hatena_count": 31
     },
     {
+      "id": "zenn-1a31042ea7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "score": 8,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
+      "hatena_count": 8
+    },
+    {
+      "id": "zenn-1fdba436cb",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 08:27:30 GMT",
+      "hatena_count": 6
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -199,20 +227,6 @@
       ],
       "date": "Wed, 25 Nov 2026 08:30:22 +0000",
       "hatena_count": 6
-    },
-    {
-      "id": "zenn-1fdba436cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
-      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 5,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 5
     },
     {
       "id": "techracho-ee4018c786",
@@ -242,20 +256,6 @@
       ],
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
-      "hatena_count": 4
-    },
-    {
-      "id": "zenn-1a31042ea7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
       "hatena_count": 4
     },
     {
