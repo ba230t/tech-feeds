@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T15:04:51.118131+00:00",
+  "updated_at": "2026-12-31T15:33:13.350939+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-694a7eedcd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "レジデンシー要件にあわせたBedrock ガードレールの方式案",
+      "url": "https://zenn.dev/heiyo/articles/da244835c4753d",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 12:53:58 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6681,6 +6695,20 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 10:02:05 GMT",
+      "hatena_count": 1
+    },
+    {
+      "id": "zenn-fbbfb754a4",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
       "hatena_count": 1
     },
     {
@@ -6696,20 +6724,6 @@
       ],
       "date": "Thu, 31 Dec 2026 08:38:19 GMT",
       "hatena_count": 1
-    },
-    {
-      "id": "zenn-b7c45c792d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "pg_parallel_bulkloadをどう速くしたか：AIと進めた計測と改善",
-      "url": "https://zenn.dev/xtakei/articles/pg-parallel-bulkload-2",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:27:05 GMT",
-      "hatena_count": 0
     },
     {
       "id": "zenn-ced0394394",
@@ -6740,20 +6754,6 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-3e66227d7b",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "LOG_LEVEL=DEBUG にしたら、boto3 がパスワードをログに残していた",
-      "url": "https://zenn.dev/peishim/articles/57db4a419282d9",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 03:55:01 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6773,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 2,
+      "score": 10,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 2
+      "hatena_count": 10
     },
     {
       "id": "zenn-8a5fc1f080",
@@ -6801,13 +6801,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 85,
+      "score": 90,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 85
+      "hatena_count": 90
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 10,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 10
+      "hatena_count": 12
     },
     {
       "id": "zenn-1c8fde8897",
@@ -6829,13 +6829,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 93,
+      "score": 105,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 93
+      "hatena_count": 105
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 12,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 12
+      "hatena_count": 18
     },
     {
       "id": "zenn-71bd51b502",
@@ -6885,13 +6885,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 341,
+      "score": 342,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 341
+      "hatena_count": 342
     },
     {
       "id": "zenn-b99636dfbc",
@@ -6899,13 +6899,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 324,
+      "score": 325,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 324
+      "hatena_count": 325
     },
     {
       "id": "zenn-339f9d22f2",
@@ -6927,13 +6927,13 @@
       "sub_source": "Zenn",
       "title": "FFT のアルゴリズムを数学的に改善した話",
       "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 87,
+      "score": 88,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 87
+      "hatena_count": 88
     },
     {
       "id": "zenn-59d41afc15",
@@ -6941,13 +6941,13 @@
       "sub_source": "Zenn",
       "title": "さよならローカルCLI、Claude Projectsへようこそ",
       "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 571,
+      "score": 572,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 571
+      "hatena_count": 572
     },
     {
       "id": "techracho-e419b86c2c",
