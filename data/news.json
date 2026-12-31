@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:33:10.382594+00:00",
+  "updated_at": "2026-12-31T21:04:25.107793+00:00",
   "count": 500,
   "items": [
     {
@@ -6754,6 +6754,20 @@
       "hatena_count": 0
     },
     {
+      "id": "zenn-760ed0eacd",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "大学生エンジニアが2026年を振り返った",
+      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6780,20 +6794,6 @@
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
       "hatena_count": 28
-    },
-    {
-      "id": "zenn-8a5fc1f080",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
-      "hatena_count": 2
     },
     {
       "id": "zenn-c649c1c17f",
