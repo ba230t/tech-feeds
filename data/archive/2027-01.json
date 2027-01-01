@@ -141,13 +141,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 34,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 34
+      "hatena_count": 35
     },
     {
       "id": "zenn-08ca3a979a",
@@ -169,13 +169,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 14,
+      "score": 16,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 14
+      "hatena_count": 16
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -208,17 +208,17 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-314308a91d",
+      "id": "zenn-fbbfb754a4",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AWSで通知しておくべきセキュリティ設定",
-      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
+      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
       "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
+      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
       "hatena_count": 3
     },
     {
@@ -251,17 +251,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-fbbfb754a4",
+      "id": "zenn-96c3af75a6",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
       "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
+      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
       "hatena_count": 2
     },
     {
@@ -280,17 +280,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-96c3af75a6",
+      "id": "zenn-71b998a732",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
+      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
       "hatena_count": 1
     }
   ],
