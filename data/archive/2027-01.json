@@ -28,13 +28,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 327,
+      "score": 328,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 327
+      "hatena_count": 328
     },
     {
       "id": "zenn-1c8fde8897",
@@ -84,13 +84,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
     },
     {
       "id": "techracho-10e1220cbf",
@@ -150,32 +150,32 @@
       "hatena_count": 32
     },
     {
-      "id": "zenn-314308a91d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWSで通知しておくべきセキュリティ設定",
-      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 20,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 20
-    },
-    {
       "id": "zenn-96c3af75a6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 18,
+      "score": 24,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 18
+      "hatena_count": 24
+    },
+    {
+      "id": "zenn-314308a91d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWSで通知しておくべきセキュリティ設定",
+      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "score": 23,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
+      "hatena_count": 23
     },
     {
       "id": "zenn-1fdba436cb",
@@ -183,13 +183,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 17,
+      "score": 18,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 17
+      "hatena_count": 18
     },
     {
       "id": "techracho-1b08ae4a11",
