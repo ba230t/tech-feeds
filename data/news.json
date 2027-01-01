@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T08:33:22.345106+00:00",
+  "updated_at": "2027-01-01T09:05:20.924234+00:00",
   "count": 500,
   "items": [
     {
@@ -6698,20 +6698,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-2685ed150c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
-      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6754,6 +6740,34 @@
       "hatena_count": 1
     },
     {
+      "id": "zenn-9fd003c55e",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
+      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 08:30:48 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-ced0394394",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
+      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 08:23:38 GMT",
+      "hatena_count": 1
+    },
+    {
       "id": "zenn-cca72f23ff",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6766,20 +6780,6 @@
       ],
       "date": "Thu, 31 Dec 2026 07:42:46 GMT",
       "hatena_count": 0
-    },
-    {
-      "id": "zenn-314308a91d",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AWSで通知しておくべきセキュリティ設定",
-      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 8,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 8
     },
     {
       "id": "zenn-9b0950636c",
@@ -6899,13 +6899,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 343,
+      "score": 344,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 343
+      "hatena_count": 344
     },
     {
       "id": "zenn-b99636dfbc",
