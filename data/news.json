@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T05:05:07.537328+00:00",
+  "updated_at": "2027-01-01T05:32:50.510209+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,20 +6670,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-96c3af75a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6768,18 +6754,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-314308a91d",
+      "id": "zenn-760ed0eacd",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "AWSで通知しておくべきセキュリティ設定",
-      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 3,
+      "title": "大学生エンジニアが2026年を振り返った",
+      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
+      "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 3
+      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
+      "hatena_count": 0
     },
     {
       "id": "zenn-9b0950636c",
@@ -6801,13 +6787,27 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
+    },
+    {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-c649c1c17f",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 124,
+      "score": 125,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 124
+      "hatena_count": 125
     },
     {
       "id": "zenn-1a31042ea7",
