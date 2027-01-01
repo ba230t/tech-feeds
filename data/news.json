@@ -1,7 +1,175 @@
 {
-  "updated_at": "2027-01-01T20:04:34.953381+00:00",
+  "updated_at": "2027-01-01T20:32:49.655314+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-64814fb871",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "年間100万PV読まれた年に、480時間かけた個人開発はユーザー0人で終わった",
+      "url": "https://qiita.com/teppei19980914/items/7ac4981ac31b5d3124d0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T21:48:33+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-fab992fa35",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "error 172/369を分母から消さない。定期ジョブの『完了』を4段階に分けて読み戻す設計【AIエージェント運用】",
+      "url": "https://qiita.com/kizashilab/items/3779ae2d72e8c9e7b353?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T19:00:02+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-bb8106045c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【Vitest】vi.mockでデータ取得関数をモックしてテストする",
+      "url": "https://qiita.com/hiroshi_buildup/items/c9dd0f6e93bca321282d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T17:53:25+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-fa749697bd",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【テスト】TypeScriptの環境にJest + React Testing Libraryをインストールする",
+      "url": "https://qiita.com/ryu0947/items/83ea22a34b6a456d823e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T17:22:38+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a7afcd1a23",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【個人開発】毎朝LINEに英語のニュースが届くアプリ「DailyEnglish」を作りました！【Hono/Cloudflare Workers/D1/Workers AI/Drizzle/LINE Messaging API】",
+      "url": "https://qiita.com/keikeigo/items/3fb9cf2fc4bdb851b4ff?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T17:01:25+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-9ed5f54be1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AI専門部署への依頼書を書き終えたら、プロンプトができていた",
+      "url": "https://qiita.com/kkwork/items/3fc6c609c520daa91050?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T16:16:29+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-24b344cc8b",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "AIエージェントに行列積のバイナリを最適化させたら、最大3.4倍速くなった: NoCompiler と Lean 4 による等価性証明付き",
+      "url": "https://qiita.com/Koukyosyumei/items/74a6b19e0e87fa54a268?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T15:34:32+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-0f9296d2de",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Windows PC のデスクトップマスコットに話しかけて Muse との音声対話を始める — Muse Gadget SDK × 専用 WSL 構成の実装記録",
+      "url": "https://qiita.com/yuji-arakawa/items/84496c12f7109da7649e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T15:16:22+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-b6865f958d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Databricks の Unity Catalog とは (2027年版): 2022年の記事から変わったもの、変わっていないもの",
+      "url": "https://qiita.com/taka_yayoi/items/968e66da95880c07903d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T15:05:41+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-a737bf99ff",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+      "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T13:51:12+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-29fa9aebf0",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【謹賀新年】去年INSERTして今年COMMITしたデータは、いつのデータ？ Oracle Databaseで年越ししてみてみた",
+      "url": "https://qiita.com/shirok/items/650fba26e825581c4e0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T08:46:29+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-1a4708c126",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【GitHub日報】MCPで操れる表計算gridcraftが登場、cursor/pluginsは+2,121 — 2027-01-01",
+      "url": "https://qiita.com/Git_Dayori/items/185cc5edab1c466632a2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T07:31:33+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-a81b1f2958",
       "source": "sns",
@@ -28,6 +196,20 @@
         "Qiita"
       ],
       "date": "2027-01-01T00:18:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-95efd833df",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Pythonで自動売買ルールを10年分バックテストしたら「ずっと持つ」に勝てなかった｜売買コストとデータ誤りの落とし穴",
+      "url": "https://qiita.com/engineer_sei2220/items/20b3ae9665795d5489c6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T22:34:46+09:00",
       "hatena_count": 0
     },
     {
@@ -6203,132 +6385,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-a6fa8ddc64",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AI駆動開発は、経験の浅いエンジニアにとって「優しい敵」となりえる。",
-      "url": "https://qiita.com/DXO-Miyoshi/items/829a7c52addf606974f4?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T07:05:09+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6dc8896def",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "OpenClaw×Meraki MCP×Spotifyで未知端末の接続を音楽で通知してみた",
-      "url": "https://qiita.com/mtateish/items/8d365b6a8e30ed4406d6?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T07:04:11+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d986941972",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "2026年12月現在の Muse の活用状況",
-      "url": "https://qiita.com/legokichi/items/75bfff15b3b8e565f17a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T05:16:26+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-5c945c2cca",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIに自然な日本語を書かせるためにやったこと2026",
-      "url": "https://qiita.com/udonrm/items/6c3cabbae7ee7c058dab?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-16T02:02:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-1174340065",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "VS Code 1.151 速報まとめ：GitHub environments が GA・Automations はクライアントなしで動く・Markdown は図のまま編集",
-      "url": "https://qiita.com/shahin0809/items/0bd4177f6fee39348736?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T22:42:38+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-297f1e1fb9",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "ExastroのドライランでAnsible Playbookを本番前に安全に確認する手順",
-      "url": "https://qiita.com/Exastro-community/items/058dc819f7f86575ff0e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T18:09:24+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-28116fbab5",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "データサイエンティストの私が愛用するAgent Skills 3選",
-      "url": "https://qiita.com/ALeX_EXVS/items/1b6bb7792a5220468cd2?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T17:49:55+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-6eb016da3c",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "頭に浮かぶのは文章？図？記号？ ― 思考の「データ形式」と変換コストの話",
-      "url": "https://qiita.com/matsuya-mo12/items/f52ddb28d29a7e91e1b7?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T17:05:47+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-2e0aba144b",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "テニスを始めて実感した「成長にもフィードバックループが必要」",
-      "url": "https://qiita.com/sa_be/items/796ba4243c3627273b00?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T15:20:21+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -6342,62 +6398,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "qiita-31f7dd3dcd",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "「運用・開発全てを任せる」AI 時代の競馬 AI",
-      "url": "https://qiita.com/mazrean/items/70b6197de332991eac98?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T10:01:40+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0cb6fae85e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "私生活はMuseに賭けろ 〜AIに「企業システムみたいに統治しようとする人」と言われた設定集〜",
-      "url": "https://qiita.com/john-Q/items/819c3c343439caf19cc0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T08:25:18+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-2d9e484272",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "SnowflakeのデータをコピーせずにOracle AI Data Platform（AIDP）の外部カタログからSQLで読んでみてみた",
-      "url": "https://qiita.com/shirok/items/abc040a3c1a95492dc6c?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:50:17+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-e0f510825a",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "JWT を手元でデコードしてみる",
-      "url": "https://qiita.com/futomaru/items/7641a672977590698f83?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:48:35+09:00",
-      "hatena_count": 0
     },
     {
       "id": "ipa-bf1fb5b784",
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-11f6becf23",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2027 年は Applied AI と Anything Factory の元年になる",
+      "url": "https://zenn.dev/riita10069/articles/applied-ai-anything-factory-2027",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 16:42:30 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-b27daf3f85",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6740,20 +6754,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-2685ed150c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
-      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "zenn-f4a3771ee3",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6765,20 +6765,6 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 08:38:19 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-ced0394394",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:23:38 GMT",
       "hatena_count": 1
     },
     {
@@ -6948,6 +6934,20 @@
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
       "hatena_count": 328
+    },
+    {
+      "id": "zenn-bafe371d55",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "FFT のアルゴリズムを数学的に改善した話",
+      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
+      "score": 88,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Mon, 28 Dec 2026 16:48:04 GMT",
+      "hatena_count": 88
     },
     {
       "id": "techracho-e419b86c2c",
