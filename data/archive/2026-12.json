@@ -264,20 +264,6 @@
       "hatena_count": 1
     },
     {
-      "id": "qiita-0cef10e916",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:10:11+09:00",
-      "hatena_count": 1
-    },
-    {
       "id": "ipa-b124d0be6a",
       "source": "ipa",
       "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
@@ -291,6 +277,20 @@
       "severity": "medium",
       "date": "2026-12-09T00:00:00+09:00",
       "hatena_count": 1
+    },
+    {
+      "id": "qiita-a81b1f2958",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "学習におけるアウトプットについてのメモ",
+      "url": "https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T01:18:22+09:00",
+      "hatena_count": 0
     },
     {
       "id": "qiita-8832e5d917",

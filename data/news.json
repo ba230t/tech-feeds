@@ -1,7 +1,21 @@
 {
-  "updated_at": "2027-01-01T08:06:18.704297+00:00",
+  "updated_at": "2027-01-01T08:33:22.345106+00:00",
   "count": 500,
   "items": [
+    {
+      "id": "qiita-a81b1f2958",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "学習におけるアウトプットについてのメモ",
+      "url": "https://qiita.com/J-T_ky2g/items/1c1887f90c89eb537f0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T01:18:22+09:00",
+      "hatena_count": 0
+    },
     {
       "id": "qiita-8832e5d917",
       "source": "sns",
@@ -14,6 +28,48 @@
         "Qiita"
       ],
       "date": "2027-01-01T00:18:51+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-e183c76e5c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "NIST曲線P-256はいつまで使えるのか？：NISTの新しい暗号移行タイムラインを解説",
+      "url": "https://qiita.com/satokan3/items/ad51db0e73351d2ef92d?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T22:08:44+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-adae887713",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "ElixirChipの鼓動⑧ 製造業／海運業がElixirChipでクラウド事業者に化ける ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+      "url": "https://qiita.com/piacerex/items/3acad0784713d0caed1f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T20:47:10+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-b69269936c",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2026年の振り返り！",
+      "url": "https://qiita.com/kuracchi_enj/items/7a113ebd47e21be3a0a3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T20:37:52+09:00",
       "hatena_count": 0
     },
     {
@@ -59,6 +115,34 @@
       "hatena_count": 0
     },
     {
+      "id": "qiita-142487fab1",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "2026年を振り返り",
+      "url": "https://qiita.com/o68606007/items/4170c23aa55eef2f0da3?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T17:08:37+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-c585a4328d",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "React + Supabase で名刺アプリを作りました",
+      "url": "https://qiita.com/hiroshi_buildup/items/a552b289330e1b037138?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T17:00:41+09:00",
+      "hatena_count": 0
+    },
+    {
       "id": "qiita-4b60ceae06",
       "source": "sns",
       "sub_source": "Qiita",
@@ -70,6 +154,20 @@
         "Qiita"
       ],
       "date": "2026-12-31T16:45:36+09:00",
+      "hatena_count": 0
+    },
+    {
+      "id": "qiita-5af459318f",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "データエンジニアが年末年始に読みたい、2026年発売のオライリー本10冊",
+      "url": "https://qiita.com/y-tsuritani/items/161758998a8330edf3ba?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T15:36:13+09:00",
       "hatena_count": 0
     },
     {
@@ -6302,104 +6400,6 @@
       "hatena_count": 0
     },
     {
-      "id": "qiita-bbd2e66ae8",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "AIを導入しても、チームはなぜ強くならないのか",
-      "url": "https://qiita.com/KYoshiyama/items/cb733806d0dcc7fa306b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:12:52+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-0cef10e916",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
-      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 1,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:10:11+09:00",
-      "hatena_count": 1
-    },
-    {
-      "id": "qiita-0b544b4c5e",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "【OCI】RPC接続で通信トラブルが発生したらどうする？Network Visualizer・Path Analyzer・Flow Logを原因調査の観点で比較してみた",
-      "url": "https://qiita.com/m3-kawashima/items/7a8a508437545ef15c86?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:09:33+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-96c604c934",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "VIVANT駆動開発",
-      "url": "https://qiita.com/RealFlair/items/be8931f6af7a2791d10f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:08:28+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-20f44a3d40",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "新規タイトルのリリースに関わって気がついたこと",
-      "url": "https://qiita.com/TakaGame11/items/47c742e331427fe1e553?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:07:33+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d578872bbb",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "デザインと実装の分断を壊したい。1人目デザイナーがCursorとMCPでAIデザインを自動化し、次はコードと繋ぐまで",
-      "url": "https://qiita.com/k_ando/items/1f48415ae53748e5102e?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:06:05+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-d7544a36a1",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "メダカ屋を営むPdMがAIで「好きに熱狂できる場所」を作っている話",
-      "url": "https://qiita.com/HUM1YA/items/89bf11e9474848911df0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2026-12-15T07:05:41+09:00",
-      "hatena_count": 0
-    },
-    {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
       "title": "更新：Microsoft 製品の脆弱性対策について(2026年12月)",
@@ -6773,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 6,
+      "score": 8,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 6
+      "hatena_count": 8
     },
     {
       "id": "zenn-9b0950636c",
