@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:04:24.975741+00:00",
+  "updated_at": "2027-01-01T23:32:38.331266+00:00",
   "count": 500,
   "items": [
     {
@@ -146,7 +146,7 @@
       "id": "qiita-29fa9aebf0",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "【謹賀新年】去年INSERTして今年COMMITしたデータは、いつのデータ？ Oracle Databaseで年越ししてみてみた",
+      "title": "【謹賀新年】大晦日にINSERTした年賀状は元日に届くのか？ Oracle Databaseで年越ししてみてみた",
       "url": "https://qiita.com/shirok/items/650fba26e825581c4e0a?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -6731,13 +6731,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 36,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 36
+      "hatena_count": 37
     },
     {
       "id": "zenn-6b17e8629a",
