@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 30,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. 生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと\n\n**技術トレンド (4件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. 振る舞いを保証するテストツールの比較",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. 振る舞いを保証するテストツールの比較\n\n5. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
   "source_counts": {
     "sns": 20,
     "techracho": 10
@@ -70,13 +70,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 93,
+      "score": 94,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 93
+      "hatena_count": 94
     },
     {
       "id": "zenn-bafe371d55",
@@ -113,13 +113,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 41,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 41
+      "hatena_count": 43
     },
     {
       "id": "zenn-71bd51b502",
@@ -136,6 +136,20 @@
       "hatena_count": 35
     },
     {
+      "id": "zenn-1a31042ea7",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
+      "score": 33,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
+      "hatena_count": 33
+    },
+    {
       "id": "zenn-08ca3a979a",
       "source": "sns",
       "sub_source": "Zenn",
@@ -148,20 +162,6 @@
       ],
       "date": "Tue, 29 Dec 2026 12:06:37 GMT",
       "hatena_count": 32
-    },
-    {
-      "id": "zenn-1a31042ea7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 31
     },
     {
       "id": "zenn-1fdba436cb",
