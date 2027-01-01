@@ -1,13 +1,27 @@
 {
   "month": "2027-01",
   "total_articles": 30,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと\n\n**技術トレンド (5件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n5. 振る舞いを保証するテストツールの比較",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n5. 振る舞いを保証するテストツールの比較",
   "source_counts": {
     "sns": 20,
     "techracho": 10
   },
   "severity_counts": {},
   "top_articles": [
+    {
+      "id": "zenn-59d41afc15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "score": 572,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:42:17 GMT",
+      "hatena_count": 572
+    },
     {
       "id": "zenn-51048e7a71",
       "source": "sns",
@@ -79,6 +93,20 @@
       "hatena_count": 88
     },
     {
+      "id": "zenn-050ddc2910",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "神の存在証明に学ぶLeanの活用と限界について",
+      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
+      "score": 47,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
+      "hatena_count": 47
+    },
+    {
       "id": "techracho-10e1220cbf",
       "source": "techracho",
       "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
@@ -92,20 +120,6 @@
       ],
       "date": "Tue, 24 Nov 2026 08:30:04 +0000",
       "hatena_count": 47
-    },
-    {
-      "id": "zenn-050ddc2910",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "神の存在証明に学ぶLeanの活用と限界について",
-      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 46,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 46
     },
     {
       "id": "zenn-1a31042ea7",
@@ -169,12 +183,26 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 10,
+      "score": 12,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
+      "hatena_count": 12
+    },
+    {
+      "id": "zenn-96c3af75a6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "score": 10,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
       "hatena_count": 10
     },
     {
@@ -206,20 +234,6 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 5
-    },
-    {
-      "id": "zenn-96c3af75a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 3
     },
     {
       "id": "zenn-2685ed150c",
@@ -277,21 +291,6 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "techracho-35cef3b03b",
-      "source": "techracho",
-      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
-      "score": 2,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
-      "hatena_count": 2
     }
   ],
   "security_highlights": []
