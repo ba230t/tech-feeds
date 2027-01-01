@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 40,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n5. 振る舞いを保証するテストツールの比較\n\n6. 2027年のエンジニアの生き残り戦略を考えてみた",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n5. 2027年のエンジニアの生き残り戦略を考えてみた\n\n6. 振る舞いを保証するテストツールの比較",
   "source_counts": {
     "sns": 30,
     "techracho": 10
@@ -122,6 +122,20 @@
       "hatena_count": 37
     },
     {
+      "id": "zenn-96c3af75a6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "score": 36,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
+      "hatena_count": 36
+    },
+    {
       "id": "zenn-71bd51b502",
       "source": "sns",
       "sub_source": "Zenn",
@@ -134,20 +148,6 @@
       ],
       "date": "Wed, 30 Dec 2026 00:53:30 GMT",
       "hatena_count": 36
-    },
-    {
-      "id": "zenn-96c3af75a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 33,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 33
     },
     {
       "id": "zenn-08ca3a979a",
@@ -169,13 +169,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 26,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 26
+      "hatena_count": 28
     },
     {
       "id": "zenn-1fdba436cb",
