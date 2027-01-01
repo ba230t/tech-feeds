@@ -1,7 +1,7 @@
 {
   "month": "2026-12",
   "total_articles": 456,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (6件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n2. 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)\n\n3. 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)\n\n4. 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)\n\n5. 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について\n\n6. Weekly Report: Google Chromeに複数の脆弱性\n\n**AI・機械学習動向 (1件)**\n\n1. 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した\n\n**技術トレンド (3件)**\n\n1. みんな何かを作っているけど、誰も何も使っていない【個人開発】\n\n2. 「人が書きました」っていいよね\n\n3. Ansibleを知ってみる。",
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (5件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n2. 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)\n\n3. 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)\n\n4. 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)\n\n5. 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について\n\n**AI・機械学習動向 (2件)**\n\n1. Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術\n\n2. 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した\n\n**技術トレンド (3件)**\n\n1. みんな何かを作っているけど、誰も何も使っていない【個人開発】\n\n2. 「人が書きました」っていいよね\n\n3. Ansibleを知ってみる。",
   "source_counts": {
     "sns": 397,
     "jpcert": 53,
@@ -102,6 +102,20 @@
       "severity": "medium",
       "date": "2026-12-17T00:00:00+09:00",
       "hatena_count": 2
+    },
+    {
+      "id": "qiita-4b60ceae06",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
+      "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-31T16:45:36+09:00",
+      "hatena_count": 1
     },
     {
       "id": "qiita-6930956ba2",
@@ -290,20 +304,6 @@
         "Qiita"
       ],
       "date": "2027-01-01T01:18:22+09:00",
-      "hatena_count": 0
-    },
-    {
-      "id": "qiita-8832e5d917",
-      "source": "sns",
-      "sub_source": "Qiita",
-      "title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
-      "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
-      "author": "Qiita",
-      "tags": [
-        "Qiita"
-      ],
-      "date": "2027-01-01T00:18:51+09:00",
       "hatena_count": 0
     }
   ],

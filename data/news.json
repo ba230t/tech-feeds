@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:35:31.078176+00:00",
+  "updated_at": "2027-01-01T13:04:37.306004+00:00",
   "count": 500,
   "items": [
     {
@@ -148,13 +148,13 @@
       "sub_source": "Qiita",
       "title": "Claude Codeがあるのに、Dotsも使うの？ みのるん式の使い分け術",
       "url": "https://qiita.com/minorun365/items/e32f889f2303914ec0b0?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
-      "score": 0,
+      "score": 1,
       "author": "Qiita",
       "tags": [
         "Qiita"
       ],
       "date": "2026-12-31T16:45:36+09:00",
-      "hatena_count": 0
+      "hatena_count": 1
     },
     {
       "id": "qiita-5af459318f",
@@ -6689,13 +6689,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 13,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 13
+      "hatena_count": 17
     },
     {
       "id": "zenn-2685ed150c",
@@ -6754,20 +6754,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-ced0394394",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:23:38 GMT",
-      "hatena_count": 1
-    },
-    {
       "id": "zenn-cca72f23ff",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6787,13 +6773,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 15,
+      "score": 17,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 15
+      "hatena_count": 17
     },
     {
       "id": "zenn-9b0950636c",
@@ -6948,6 +6934,20 @@
       ],
       "date": "Mon, 28 Dec 2026 16:48:04 GMT",
       "hatena_count": 88
+    },
+    {
+      "id": "zenn-59d41afc15",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "さよならローカルCLI、Claude Projectsへようこそ",
+      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
+      "score": 572,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 26 Dec 2026 08:42:17 GMT",
+      "hatena_count": 572
     },
     {
       "id": "techracho-e419b86c2c",
