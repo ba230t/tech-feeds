@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T14:04:55.304252+00:00",
+  "updated_at": "2027-01-01T14:33:01.743004+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-0b59ff9099",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "今年の生成AIのテーマは「局所と大域」である",
+      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 01:38:39 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-71b998a732",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6689,13 +6703,27 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
+    },
+    {
+      "id": "zenn-6b17e8629a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+      "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 22:05:06 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-2685ed150c",
@@ -6709,34 +6737,6 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 10:48:00 GMT",
-      "hatena_count": 3
-    },
-    {
-      "id": "zenn-3334670d80",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
-      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:02:05 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-fbbfb754a4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
       "hatena_count": 3
     },
     {
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 48,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 48
+      "hatena_count": 49
     },
     {
       "id": "zenn-c649c1c17f",

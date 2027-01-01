@@ -84,13 +84,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 48,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 48
+      "hatena_count": 49
     },
     {
       "id": "techracho-10e1220cbf",
@@ -155,13 +155,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 24,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 24
+      "hatena_count": 25
     },
     {
       "id": "zenn-314308a91d",
@@ -264,20 +264,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-fbbfb754a4",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "自己改善型AIエージェントの設計思想と全体像｜Agent Architecture（1/4）",
-      "url": "https://zenn.dev/y8dectir/articles/61e0756987b143",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:01:53 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "techracho-e419b86c2c",
       "source": "techracho",
       "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
@@ -291,6 +277,21 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
+    },
+    {
+      "id": "techracho-35cef3b03b",
+      "source": "techracho",
+      "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
+      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_02/161939",
+      "score": 2,
+      "author": "Techracho",
+      "tags": [
+        "Ruby",
+        "Rails",
+        "日本語"
+      ],
+      "date": "Wed, 02 Dec 2026 08:30:09 +0000",
+      "hatena_count": 2
     }
   ],
   "security_highlights": []
