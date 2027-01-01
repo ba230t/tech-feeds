@@ -250,20 +250,6 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-2685ed150c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
-      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
-      "hatena_count": 3
-    },
-    {
       "id": "techracho-e419b86c2c",
       "source": "techracho",
       "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
@@ -292,6 +278,20 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 1
     }
   ],
   "security_highlights": []
