@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 30,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 今度こそクラウド環境に移行しよう\n\n2. 開発環境現状確認 2026/12\n\n3. FFT のアルゴリズムを数学的に改善した話\n\n4. 神の存在証明に学ぶLeanの活用と限界について\n\n5. 振る舞いを保証するテストツールの比較",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n6. 生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと\n\n**技術トレンド (4件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. 振る舞いを保証するテストツールの比較",
   "source_counts": {
     "sns": 20,
     "techracho": 10
@@ -63,20 +63,6 @@
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
       "hatena_count": 121
-    },
-    {
-      "id": "zenn-339f9d22f2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 104,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 104
     },
     {
       "id": "zenn-c649c1c17f",
@@ -262,6 +248,20 @@
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 10:01:53 GMT",
+      "hatena_count": 2
+    },
+    {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
       "hatena_count": 2
     },
     {

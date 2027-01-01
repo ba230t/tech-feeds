@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T02:06:30.592565+00:00",
+  "updated_at": "2027-01-01T02:33:50.197930+00:00",
   "count": 500,
   "items": [
     {
@@ -6796,6 +6796,20 @@
       "hatena_count": 41
     },
     {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
+      "hatena_count": 2
+    },
+    {
       "id": "zenn-c649c1c17f",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6906,20 +6920,6 @@
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
       "hatena_count": 325
-    },
-    {
-      "id": "zenn-339f9d22f2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 104,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 104
     },
     {
       "id": "zenn-bafe371d55",
