@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:32:44.483913+00:00",
+  "updated_at": "2027-01-01T00:13:09.403376+00:00",
   "count": 500,
   "items": [
     {
@@ -300,7 +300,7 @@
       "id": "qiita-798479eacc",
       "source": "sns",
       "sub_source": "Qiita",
-      "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
+      "title": "ElixirChipの鼓動⑦ 2つのデータセンターがElixirChipで動き始める ～君は高速分散データ処理とエッジコンピューティングの未来を見る",
       "url": "https://qiita.com/piacerex/items/681239c933d8f81a21d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
       "score": 0,
       "author": "Qiita",
@@ -6754,32 +6754,18 @@
       "hatena_count": 0
     },
     {
-      "id": "zenn-760ed0eacd",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "大学生エンジニアが2026年を振り返った",
-      "url": "https://zenn.dev/takapom/articles/d223cdb10e5c00",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 04:23:24 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2027年に来るとされるAgent SwarmでOSSを作ってみた話",
       "url": "https://zenn.dev/holy_fox/articles/agent-swarm-message-board",
-      "score": 2,
+      "score": 3,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 02:57:49 GMT",
-      "hatena_count": 2
+      "hatena_count": 3
     },
     {
       "id": "zenn-050ddc2910",
@@ -6787,13 +6773,27 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 31,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 31
+      "hatena_count": 41
+    },
+    {
+      "id": "zenn-8a5fc1f080",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
+      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
+      "score": 2,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
+      "hatena_count": 2
     },
     {
       "id": "zenn-c649c1c17f",
@@ -6801,13 +6801,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 91,
+      "score": 92,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 91
+      "hatena_count": 92
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
       "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 12,
+      "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 12
+      "hatena_count": 13
     },
     {
       "id": "zenn-1c8fde8897",
@@ -6829,13 +6829,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 113,
+      "score": 119,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 113
+      "hatena_count": 119
     },
     {
       "id": "zenn-1a31042ea7",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 25,
+      "score": 28,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 25
+      "hatena_count": 28
     },
     {
       "id": "zenn-71bd51b502",

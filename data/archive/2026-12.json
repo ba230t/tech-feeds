@@ -1,12 +1,11 @@
 {
   "month": "2026-12",
-  "total_articles": 486,
-  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (1件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n**AI・機械学習動向 (5件)**\n\n1. さよならローカルCLI、Claude Projectsへようこそ\n\n2. 2026年 AIハーネスの学びをまとめてみた\n\n3. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n4. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (4件)**\n\n1. 今度こそクラウド環境に移行しよう\n\n2. 開発環境現状確認 2026/12\n\n3. FFT のアルゴリズムを数学的に改善した話\n\n4. 振る舞いを保証するテストツールの比較",
+  "total_articles": 456,
+  "summary": "# 2026-12の技術動向レポート\n\n**セキュリティ動向 (6件)**\n\n1. 更新：Microsoft 製品の脆弱性対策について(2026年12月)\n\n2. 注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)\n\n3. 注意喚起: Movable Typeにおける複数の脆弱性（CVE-2026-139968、CVE-2026-144980、CVE-2026-150519、CVE-2026-154040）に関する注意喚起  (更新)\n\n4. 注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)\n\n5. 【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について\n\n6. Weekly Report: Google Chromeに複数の脆弱性\n\n**AI・機械学習動向 (1件)**\n\n1. 実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した\n\n**技術トレンド (3件)**\n\n1. みんな何かを作っているけど、誰も何も使っていない【個人開発】\n\n2. 「人が書きました」っていいよね\n\n3. Ansibleを知ってみる。",
   "source_counts": {
-    "sns": 417,
+    "sns": 397,
     "jpcert": 53,
-    "ipa": 6,
-    "techracho": 10
+    "ipa": 6
   },
   "severity_counts": {
     "high": 17,
@@ -15,133 +14,6 @@
     "info": 45
   },
   "top_articles": [
-    {
-      "id": "zenn-59d41afc15",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "さよならローカルCLI、Claude Projectsへようこそ",
-      "url": "https://zenn.dev/karamage/articles/0ef44d8437e7b7",
-      "score": 572,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Sat, 26 Dec 2026 08:42:17 GMT",
-      "hatena_count": 572
-    },
-    {
-      "id": "zenn-51048e7a71",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年 AIハーネスの学びをまとめてみた",
-      "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 343,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 343
-    },
-    {
-      "id": "zenn-b99636dfbc",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
-      "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 325,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 325
-    },
-    {
-      "id": "zenn-1c8fde8897",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
-      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 113,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 113
-    },
-    {
-      "id": "zenn-339f9d22f2",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今度こそクラウド環境に移行しよう",
-      "url": "https://zenn.dev/kotosearch/articles/57131cd72a43f8",
-      "score": 104,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 18:53:37 GMT",
-      "hatena_count": 104
-    },
-    {
-      "id": "zenn-c649c1c17f",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発環境現状確認 2026/12",
-      "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 91,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 91
-    },
-    {
-      "id": "zenn-bafe371d55",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FFT のアルゴリズムを数学的に改善した話",
-      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 88,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 88
-    },
-    {
-      "id": "techracho-10e1220cbf",
-      "source": "techracho",
-      "title": "Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_24/161424",
-      "score": 47,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Tue, 24 Nov 2026 08:30:04 +0000",
-      "hatena_count": 47
-    },
-    {
-      "id": "zenn-71bd51b502",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 35,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 35
-    },
     {
       "id": "ipa-bf1fb5b784",
       "source": "ipa",
@@ -158,92 +30,6 @@
       "hatena_count": 34
     },
     {
-      "id": "zenn-08ca3a979a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
-      "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-      "score": 32,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Tue, 29 Dec 2026 12:06:37 GMT",
-      "hatena_count": 32
-    },
-    {
-      "id": "zenn-050ddc2910",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "神の存在証明に学ぶLeanの活用と限界について",
-      "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 31,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 31
-    },
-    {
-      "id": "zenn-1a31042ea7",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
-      "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 25,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 25
-    },
-    {
-      "id": "zenn-1fdba436cb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
-      "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
-      "score": 12,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Wed, 30 Dec 2026 08:27:30 GMT",
-      "hatena_count": 12
-    },
-    {
-      "id": "techracho-1b08ae4a11",
-      "source": "techracho",
-      "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_25/159868",
-      "score": 6,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Wed, 25 Nov 2026 08:30:22 +0000",
-      "hatena_count": 6
-    },
-    {
-      "id": "techracho-ee4018c786",
-      "source": "techracho",
-      "title": "TERAZ: Rails とTone.jsで構築した観客参加型アンビエントミュージック体験（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_11_30/161413",
-      "score": 5,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Mon, 30 Nov 2026 08:30:57 +0000",
-      "hatena_count": 5
-    },
-    {
       "id": "jpcert-373cdb7433",
       "source": "jpcert",
       "title": "注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (更新)",
@@ -257,21 +43,6 @@
       "severity": "high",
       "date": "2026-12-15T13:43+09:00",
       "hatena_count": 4
-    },
-    {
-      "id": "techracho-e419b86c2c",
-      "source": "techracho",
-      "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
-      "url": "https://techracho.bpsinc.jp/hachi8833/2026_12_28/163386",
-      "score": 3,
-      "author": "Techracho",
-      "tags": [
-        "Ruby",
-        "Rails",
-        "日本語"
-      ],
-      "date": "Mon, 28 Dec 2026 03:00:54 +0000",
-      "hatena_count": 3
     },
     {
       "id": "qiita-08cacc3fbb",
@@ -301,6 +72,239 @@
       "severity": "high",
       "date": "2026-12-24T16:40+09:00",
       "hatena_count": 2
+    },
+    {
+      "id": "jpcert-aaca15cce0",
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起  (公開)",
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html",
+      "score": 2,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "high",
+      "date": "2026-12-17T15:50+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "ipa-a7c1745772",
+      "source": "ipa",
+      "title": "【再度周知】IISとASP.NETに関連する脆弱性「NemesIIS」（CVE-2026-142748）に関する対応について",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261217.html",
+      "score": 2,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-17T00:00:00+09:00",
+      "hatena_count": 2
+    },
+    {
+      "id": "qiita-6930956ba2",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "実在の日本の町を車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "url": "https://qiita.com/poruruba/items/8c5c90881d557707a49f?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-28T02:04:48+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-570bbd3c39",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-27T09:18:53+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-214a06088e",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "Ansibleを知ってみる。",
+      "url": "https://qiita.com/r-haraguchi/items/e6dd67609e97f5aeca0b?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-25T07:05:08+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "jpcert-7bc19fcf50",
+      "source": "jpcert",
+      "title": "Weekly Report: Google Chromeに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#1",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "jpcert-9d8e999e0c",
+      "source": "jpcert",
+      "title": "Weekly Report: 複数のSonicWall製品に脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#2",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "jpcert-e78bb5a6e8",
+      "source": "jpcert",
+      "title": "Weekly Report: ServiceNow AI Platformに複数の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#3",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "jpcert-d6bee67899",
+      "source": "jpcert",
+      "title": "Weekly Report: WordPress用プラグインMeta Box AIOなどに不適切な権限管理の脆弱性",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261223.html#4",
+      "score": 1,
+      "author": "JPCERT/CC",
+      "tags": [
+        "JPCERT",
+        "セキュリティ"
+      ],
+      "severity": "info",
+      "date": "2026-12-23T09:10+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-4e1a694844",
+      "source": "ipa",
+      "title": "「Movable Type」における複数の脆弱性について（JVN#87281170）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/20261222-jvn.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-22T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-48b05e3be3",
+      "source": "ipa",
+      "title": "PHPの脆弱性対策について（2026年12月）",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/alert20261218.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-18T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f1a3a2ca11",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "【脱・「大丈夫です」】人事が教える、1on1で本当の状況が見える聞き方",
+      "url": "https://qiita.com/ryoTSS/items/54ad322e83fc90ba12d5?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:10:40+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-f79e8bd656",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "非エンジニアが「デキるふり」できた n8n × AI活用法",
+      "url": "https://qiita.com/shin_otsuka/items/bd5f25eec227ba6a4516?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-17T07:06:46+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-0cef10e916",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "確信した。「日本人はAIに対する考え方を間違えている」",
+      "url": "https://qiita.com/stella44/items/e477bcd2042477273b66?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 1,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2026-12-15T07:10:11+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "ipa-b124d0be6a",
+      "source": "ipa",
+      "title": "Adobe Acrobat および Reader の脆弱性対策について(2026年12月)",
+      "url": "https://www.ipa.go.jp/security/security-alert/2026/1209-adobereader.html",
+      "score": 1,
+      "author": "IPA",
+      "tags": [
+        "IPA",
+        "セキュリティ"
+      ],
+      "severity": "medium",
+      "date": "2026-12-09T00:00:00+09:00",
+      "hatena_count": 1
+    },
+    {
+      "id": "qiita-8832e5d917",
+      "source": "sns",
+      "sub_source": "Qiita",
+      "title": "CRYPTREC暗号リスト改定：「Category 3以上を推奨」でML-DSA-44は使えなくなるのか",
+      "url": "https://qiita.com/satokan3/items/236c064dc12b5b55d351?utm_campaign=popular_items&utm_medium=feed&utm_source=popular_items",
+      "score": 0,
+      "author": "Qiita",
+      "tags": [
+        "Qiita"
+      ],
+      "date": "2027-01-01T00:18:51+09:00",
+      "hatena_count": 0
     }
   ],
   "security_highlights": [
