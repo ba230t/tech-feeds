@@ -56,13 +56,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 119,
+      "score": 121,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 119
+      "hatena_count": 121
     },
     {
       "id": "zenn-339f9d22f2",
@@ -169,13 +169,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "zenn-1fdba436cb",
@@ -265,20 +265,6 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-8a5fc1f080",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "とあるプロジェクトのバックエンド開発振り返り②開発プロセスとAPI設計編",
-      "url": "https://zenn.dev/ncdc/articles/7fe346b2a75c9b",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 00:34:47 GMT",
-      "hatena_count": 2
-    },
-    {
       "id": "techracho-35cef3b03b",
       "source": "techracho",
       "title": "Ruby: RubyGems 4.1.0が「content-addressable」なネイティブgemに対応した",
@@ -292,6 +278,20 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-3334670d80",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AIエージェントの記憶基盤の設計と実装｜Agent Architecture（2/4）",
+      "url": "https://zenn.dev/y8dectir/articles/c14aa08333c8fe",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 10:02:05 GMT",
+      "hatena_count": 1
     }
   ],
   "security_highlights": []
