@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:32:48.877493+00:00",
+  "updated_at": "2027-01-01T08:06:18.704297+00:00",
   "count": 500,
   "items": [
     {
@@ -6698,6 +6698,20 @@
       "hatena_count": 2
     },
     {
+      "id": "zenn-2685ed150c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
+      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "zenn-3334670d80",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6740,34 +6754,6 @@
       "hatena_count": 1
     },
     {
-      "id": "zenn-9fd003c55e",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "IT備品の交換・貸与を「iPadで受け取るだけ」にした話（Slackワークフロー × Notion × AWS Lambda）",
-      "url": "https://zenn.dev/walnut_963/articles/16ddb36e146045",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:30:48 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-ced0394394",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2026年、オンプレミスLLMは実務で使えるまでに進化した",
-      "url": "https://zenn.dev/neoai/articles/2832d92c146f4b",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:23:38 GMT",
-      "hatena_count": 0
-    },
-    {
       "id": "zenn-cca72f23ff",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6780,6 +6766,20 @@
       ],
       "date": "Thu, 31 Dec 2026 07:42:46 GMT",
       "hatena_count": 0
+    },
+    {
+      "id": "zenn-314308a91d",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AWSで通知しておくべきセキュリティ設定",
+      "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
+      "score": 6,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 07:29:02 GMT",
+      "hatena_count": 6
     },
     {
       "id": "zenn-9b0950636c",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "開発環境現状確認 2026/12",
       "url": "https://zenn.dev/smartcamp/articles/ee8b50090c294b",
-      "score": 94,
+      "score": 95,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 13:56:34 GMT",
-      "hatena_count": 94
+      "hatena_count": 95
     },
     {
       "id": "zenn-1fdba436cb",
@@ -6857,13 +6857,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 35,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 35
+      "hatena_count": 37
     },
     {
       "id": "zenn-71bd51b502",
