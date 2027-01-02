@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 40,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. 開発環境現状確認 2026/12\n\n2. FFT のアルゴリズムを数学的に改善した話\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. 2027年のエンジニアの生き残り戦略を考えてみた\n\n5. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n6. 振る舞いを保証するテストツールの比較",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (6件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n5. 開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境\n\n6. 生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと\n\n**技術トレンド (4件)**\n\n1. 開発環境現状確認 2026/12\n\n2. 神の存在証明に学ぶLeanの活用と限界について\n\n3. 2027年のエンジニアの生き残り戦略を考えてみた\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
   "source_counts": {
     "sns": 30,
     "techracho": 10
@@ -65,32 +65,18 @@
       "hatena_count": 97
     },
     {
-      "id": "zenn-bafe371d55",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "FFT のアルゴリズムを数学的に改善した話",
-      "url": "https://zenn.dev/genf740/articles/ef51af57052140",
-      "score": 88,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Mon, 28 Dec 2026 16:48:04 GMT",
-      "hatena_count": 88
-    },
-    {
       "id": "zenn-050ddc2910",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 50,
+      "score": 51,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 50
+      "hatena_count": 51
     },
     {
       "id": "techracho-10e1220cbf",
@@ -113,13 +99,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 43,
+      "score": 44,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 43
+      "hatena_count": 44
     },
     {
       "id": "zenn-1a31042ea7",
@@ -127,27 +113,27 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 37,
+      "score": 39,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 37
+      "hatena_count": 39
     },
     {
-      "id": "zenn-71bd51b502",
+      "id": "zenn-71b998a732",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "振る舞いを保証するテストツールの比較",
-      "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
-      "score": 36,
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "score": 32,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Wed, 30 Dec 2026 00:53:30 GMT",
-      "hatena_count": 36
+      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
+      "hatena_count": 32
     },
     {
       "id": "zenn-08ca3a979a",
@@ -169,13 +155,27 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 29,
+      "score": 31,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 29
+      "hatena_count": 31
+    },
+    {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 19,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 19
     },
     {
       "id": "zenn-1fdba436cb",
@@ -190,20 +190,6 @@
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
       "hatena_count": 18
-    },
-    {
-      "id": "zenn-71b998a732",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
-      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 13,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 13
     },
     {
       "id": "techracho-1b08ae4a11",
@@ -236,20 +222,6 @@
       "hatena_count": 5
     },
     {
-      "id": "zenn-b27daf3f85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
-      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 4,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 4
-    },
-    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -262,6 +234,20 @@
       ],
       "date": "Thu, 31 Dec 2026 02:57:49 GMT",
       "hatena_count": 4
+    },
+    {
+      "id": "zenn-2f6962b500",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "データアナリストの仕事と生成AI時代の立ち回り方",
+      "url": "https://zenn.dev/hawkymisc/articles/data-analyst-genai-era",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 15:18:13 GMT",
+      "hatena_count": 3
     },
     {
       "id": "techracho-e419b86c2c",
@@ -292,6 +278,20 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
+    },
+    {
+      "id": "zenn-f4a3771ee3",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 08:38:19 GMT",
+      "hatena_count": 1
     }
   ],
   "security_highlights": []
