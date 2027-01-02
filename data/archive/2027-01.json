@@ -113,13 +113,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 44,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 44
+      "hatena_count": 43
     },
     {
       "id": "zenn-1a31042ea7",
@@ -127,13 +127,13 @@
       "sub_source": "Zenn",
       "title": "ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
       "url": "https://zenn.dev/loglass/articles/acbc2877bf6d42",
-      "score": 39,
+      "score": 37,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
-      "hatena_count": 39
+      "hatena_count": 37
     },
     {
       "id": "zenn-71bd51b502",
@@ -169,27 +169,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 30,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 30
-    },
-    {
-      "id": "zenn-71b998a732",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
-      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 24,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 24
+      "hatena_count": 29
     },
     {
       "id": "zenn-1fdba436cb",
@@ -206,17 +192,17 @@
       "hatena_count": 18
     },
     {
-      "id": "zenn-b27daf3f85",
+      "id": "zenn-71b998a732",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
-      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
       "score": 13,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
       "hatena_count": 13
     },
     {
@@ -248,6 +234,20 @@
       ],
       "date": "Mon, 30 Nov 2026 08:30:57 +0000",
       "hatena_count": 5
+    },
+    {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 4
     },
     {
       "id": "zenn-9b0950636c",
