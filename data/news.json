@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:33:00.963634+00:00",
+  "updated_at": "2027-01-02T06:06:49.719816+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,31 +6670,17 @@
       "hatena_count": 3
     },
     {
-      "id": "zenn-c2a5b3c509",
+      "id": "zenn-d1dd424bc8",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "町丁・字のベクトルタイルを1枚抜いたら、6,678件消えても元の件数を上回った",
-      "url": "https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b",
+      "title": "Databricksのトークンが14日で切れる。3月15日までにCIでやること",
+      "url": "https://zenn.dev/y0shidahr/articles/c69a6e70a3a6db",
       "score": 0,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Sat, 02 Jan 2027 01:20:51 GMT",
-      "hatena_count": 0
-    },
-    {
-      "id": "zenn-6e4a0736e5",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "ChatGPTにおみくじを作ってもらったら、PNGの仕様を読むことになった",
-      "url": "https://zenn.dev/takahashin/articles/5b7a4c7a6154ca",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 23:00:05 GMT",
+      "date": "Sat, 02 Jan 2027 01:39:57 GMT",
       "hatena_count": 0
     },
     {
@@ -6745,13 +6731,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 34,
+      "score": 36,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 34
+      "hatena_count": 36
     },
     {
       "id": "zenn-71b998a732",
@@ -6759,13 +6745,13 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 49,
+      "score": 50,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 49
+      "hatena_count": 50
     },
     {
       "id": "zenn-96c3af75a6",
@@ -6773,13 +6759,27 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 47,
+      "score": 48,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 47
+      "hatena_count": 48
+    },
+    {
+      "id": "zenn-6b17e8629a",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+      "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+      "score": 1,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 22:05:06 GMT",
+      "hatena_count": 1
     },
     {
       "id": "zenn-f4a3771ee3",
