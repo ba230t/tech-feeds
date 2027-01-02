@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:10:46.395922+00:00",
+  "updated_at": "2027-01-02T00:42:12.797919+00:00",
   "count": 500,
   "items": [
     {
@@ -6731,13 +6731,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 41,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 41
+      "hatena_count": 43
     },
     {
       "id": "zenn-6b17e8629a",
@@ -6787,13 +6787,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 28,
+      "score": 29,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 28
+      "hatena_count": 29
     },
     {
       "id": "zenn-9b0950636c",
