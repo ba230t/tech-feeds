@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 40,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. 開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 開発環境現状確認 2026/12\n\n2. 神の存在証明に学ぶLeanの活用と限界について\n\n3. 2027年のエンジニアの生き残り戦略を考えてみた\n\n4. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか\n\n5. コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. 開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 開発環境現状確認 2026/12\n\n2. 神の存在証明に学ぶLeanの活用と限界について\n\n3. 2027年のエンジニアの生き残り戦略を考えてみた\n\n4. コードベースが唯一の正なら関数型ドメインモデリングを採用したい\n\n5. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
   "source_counts": {
     "sns": 30,
     "techracho": 10
@@ -14,13 +14,13 @@
       "sub_source": "Zenn",
       "title": "2026年 AIハーネスの学びをまとめてみた",
       "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-      "score": 344,
+      "score": 345,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 12:00:05 GMT",
-      "hatena_count": 344
+      "hatena_count": 345
     },
     {
       "id": "zenn-b99636dfbc",
@@ -28,13 +28,13 @@
       "sub_source": "Zenn",
       "title": "AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年",
       "url": "https://zenn.dev/tenkei/articles/f38419c42e18ab",
-      "score": 328,
+      "score": 329,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 05:06:29 GMT",
-      "hatena_count": 328
+      "hatena_count": 329
     },
     {
       "id": "zenn-1c8fde8897",
@@ -65,6 +65,20 @@
       "hatena_count": 97
     },
     {
+      "id": "zenn-71b998a732",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "score": 58,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
+      "hatena_count": 58
+    },
+    {
       "id": "zenn-050ddc2910",
       "source": "sns",
       "sub_source": "Zenn",
@@ -79,32 +93,18 @@
       "hatena_count": 51
     },
     {
-      "id": "zenn-71b998a732",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
-      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 50,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 50
-    },
-    {
       "id": "zenn-96c3af75a6",
       "source": "sns",
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 48,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 48
+      "hatena_count": 49
     },
     {
       "id": "techracho-10e1220cbf",
@@ -122,6 +122,20 @@
       "hatena_count": 47
     },
     {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 41,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 41
+    },
+    {
       "id": "zenn-1a31042ea7",
       "source": "sns",
       "sub_source": "Zenn",
@@ -134,20 +148,6 @@
       ],
       "date": "Wed, 30 Dec 2026 02:08:33 GMT",
       "hatena_count": 39
-    },
-    {
-      "id": "zenn-b27daf3f85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
-      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 36,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 36
     },
     {
       "id": "zenn-314308a91d",
@@ -280,17 +280,17 @@
       "hatena_count": 2
     },
     {
-      "id": "zenn-6b17e8629a",
+      "id": "zenn-f4a3771ee3",
       "source": "sns",
       "sub_source": "Zenn",
-      "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
-      "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
+      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
       "score": 1,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
-      "date": "Thu, 31 Dec 2026 22:05:06 GMT",
+      "date": "Thu, 31 Dec 2026 08:38:19 GMT",
       "hatena_count": 1
     }
   ],
