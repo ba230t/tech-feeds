@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:38:07.398861+00:00",
+  "updated_at": "2027-01-02T07:04:18.547407+00:00",
   "count": 500,
   "items": [
     {
@@ -6745,13 +6745,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 41,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 41
+      "hatena_count": 43
     },
     {
       "id": "zenn-71b998a732",
@@ -6759,13 +6759,13 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 58,
+      "score": 61,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 58
+      "hatena_count": 61
     },
     {
       "id": "zenn-96c3af75a6",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 35,
+      "score": 36,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 35
+      "hatena_count": 36
     },
     {
       "id": "zenn-9b0950636c",
@@ -6843,13 +6843,13 @@
       "sub_source": "Zenn",
       "title": "神の存在証明に学ぶLeanの活用と限界について",
       "url": "https://zenn.dev/uzuraming/articles/22b705a5d94195",
-      "score": 51,
+      "score": 52,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
-      "hatena_count": 51
+      "hatena_count": 52
     },
     {
       "id": "zenn-c649c1c17f",
