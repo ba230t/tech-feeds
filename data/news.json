@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T05:04:33.542867+00:00",
+  "updated_at": "2027-01-02T05:33:00.963634+00:00",
   "count": 500,
   "items": [
     {
@@ -6670,6 +6670,48 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-c2a5b3c509",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "町丁・字のベクトルタイルを1枚抜いたら、6,678件消えても元の件数を上回った",
+      "url": "https://zenn.dev/penguin_2026/articles/cfd2ac36d8fb8b",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Sat, 02 Jan 2027 01:20:51 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-6e4a0736e5",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "ChatGPTにおみくじを作ってもらったら、PNGの仕様を読むことになった",
+      "url": "https://zenn.dev/takahashin/articles/5b7a4c7a6154ca",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 23:00:05 GMT",
+      "hatena_count": 0
+    },
+    {
+      "id": "zenn-c523b02ccc",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "RTX 3060 12GB の Nemotron Cascade-3：Q3は15問中8問で答えが出ず, Q4は1問だけ",
+      "url": "https://zenn.dev/bpf/articles/e8ffddc9bd0ac6",
+      "score": 0,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 18:53:19 GMT",
+      "hatena_count": 0
+    },
+    {
       "id": "zenn-11f6becf23",
       "source": "sns",
       "sub_source": "Zenn",
@@ -6703,27 +6745,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 25,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 25
-    },
-    {
-      "id": "zenn-0b59ff9099",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "今年の生成AIのテーマは「局所と大域」である",
-      "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
-      "score": 0,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 01:38:39 GMT",
-      "hatena_count": 0
+      "hatena_count": 34
     },
     {
       "id": "zenn-71b998a732",
@@ -6731,13 +6759,13 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 43,
+      "score": 49,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 43
+      "hatena_count": 49
     },
     {
       "id": "zenn-96c3af75a6",
@@ -6745,41 +6773,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 46,
+      "score": 47,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 46
-    },
-    {
-      "id": "zenn-6b17e8629a",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
-      "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 22:05:06 GMT",
-      "hatena_count": 1
-    },
-    {
-      "id": "zenn-2685ed150c",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
-      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
-      "hatena_count": 3
+      "hatena_count": 47
     },
     {
       "id": "zenn-f4a3771ee3",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 33,
+      "score": 35,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 33
+      "hatena_count": 35
     },
     {
       "id": "zenn-9b0950636c",
