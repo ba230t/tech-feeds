@@ -1,7 +1,7 @@
 {
   "month": "2027-01",
   "total_articles": 47,
-  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (4件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. 開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境\n\n4. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (6件)**\n\n1. 妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」\n\n2. 開発環境現状確認 2026/12\n\n3. 神の存在証明に学ぶLeanの活用と限界について\n\n4. コードベースが唯一の正なら関数型ドメインモデリングを採用したい\n\n5. 2027年のエンジニアの生き残り戦略を考えてみた\n\n6. ワンタイムパスワードはフィッシングを防げないのに、パスキーはなぜ防げるのか",
+  "summary": "# 2027-01の技術動向レポート\n\n**AI・機械学習動向 (5件)**\n\n1. 2026年 AIハーネスの学びをまとめてみた\n\n2. AI前提の開発が辛すぎるので、生き残るために色々と工夫した2026年\n\n3. AI駆動開発をリードする6人と振り返る、激動の2026年\n\n4. 開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境\n\n5. Rails: 37signalsのコード品質を支える独自のエンジニアリング戦略（翻訳）\n\n**技術トレンド (5件)**\n\n1. 妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」\n\n2. 開発環境現状確認 2026/12\n\n3. コードベースが唯一の正なら関数型ドメインモデリングを採用したい\n\n4. 2027年のエンジニアの生き残り戦略を考えてみた\n\n5. 神の存在証明に学ぶLeanの活用と限界について",
   "source_counts": {
     "sns": 37,
     "techracho": 10
@@ -42,13 +42,27 @@
       "sub_source": "Zenn",
       "title": "妻「離乳食アプリ作ったよ」ワイ「HTML1枚！？」",
       "url": "https://zenn.dev/naokimat/articles/a8226c5a1ddc9f",
-      "score": 200,
+      "score": 222,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Tue, 29 Dec 2026 11:56:36 GMT",
-      "hatena_count": 200
+      "hatena_count": 222
+    },
+    {
+      "id": "zenn-1c8fde8897",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
+      "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
+      "score": 127,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Wed, 30 Dec 2026 04:34:18 GMT",
+      "hatena_count": 127
     },
     {
       "id": "zenn-c649c1c17f",
@@ -70,13 +84,41 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 72,
+      "score": 74,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 72
+      "hatena_count": 74
+    },
+    {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 53,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 53
+    },
+    {
+      "id": "zenn-96c3af75a6",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
+      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
+      "score": 53,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
+      "hatena_count": 53
     },
     {
       "id": "zenn-050ddc2910",
@@ -91,34 +133,6 @@
       ],
       "date": "Thu, 31 Dec 2026 01:02:40 GMT",
       "hatena_count": 53
-    },
-    {
-      "id": "zenn-b27daf3f85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
-      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 52,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 52
-    },
-    {
-      "id": "zenn-96c3af75a6",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "2027年のエンジニアの生き残り戦略を考えてみた",
-      "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 51,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 51
     },
     {
       "id": "techracho-10e1220cbf",
@@ -176,20 +190,6 @@
       ],
       "date": "Wed, 30 Dec 2026 08:27:30 GMT",
       "hatena_count": 18
-    },
-    {
-      "id": "zenn-5311d86feb",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "誰でも機械学習モデルを最適化できる「Kiri」CLIとランタイムを公開します",
-      "url": "https://zenn.dev/yieldspace/articles/b8edf85f257309",
-      "score": 14,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 09:00:06 GMT",
-      "hatena_count": 14
     },
     {
       "id": "techracho-1b08ae4a11",
