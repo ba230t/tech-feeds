@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T03:33:38.040554+00:00",
+  "updated_at": "2027-01-02T04:05:07.324564+00:00",
   "count": 500,
   "items": [
     {
@@ -6703,13 +6703,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 21,
+      "score": 25,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 21
+      "hatena_count": 25
     },
     {
       "id": "zenn-0b59ff9099",
@@ -6731,13 +6731,13 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 34,
+      "score": 43,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 34
+      "hatena_count": 43
     },
     {
       "id": "zenn-96c3af75a6",
@@ -6745,13 +6745,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 44,
+      "score": 46,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 44
+      "hatena_count": 46
     },
     {
       "id": "zenn-6b17e8629a",
@@ -6815,13 +6815,13 @@
       "sub_source": "Zenn",
       "title": "AWSで通知しておくべきセキュリティ設定",
       "url": "https://zenn.dev/hiyanger/articles/1b07db2e85f6da",
-      "score": 31,
+      "score": 33,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Thu, 31 Dec 2026 07:29:02 GMT",
-      "hatena_count": 31
+      "hatena_count": 33
     },
     {
       "id": "zenn-9b0950636c",
