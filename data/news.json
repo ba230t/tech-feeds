@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:32:38.331266+00:00",
+  "updated_at": "2027-01-02T00:10:46.395922+00:00",
   "count": 500,
   "items": [
     {
@@ -6689,13 +6689,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 1,
+      "score": 2,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 1
+      "hatena_count": 2
     },
     {
       "id": "zenn-0b59ff9099",
@@ -6731,13 +6731,13 @@
       "sub_source": "Zenn",
       "title": "2027年のエンジニアの生き残り戦略を考えてみた",
       "url": "https://zenn.dev/polysoft/articles/9ac1c3b647c6c3",
-      "score": 37,
+      "score": 41,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 00:14:42 GMT",
-      "hatena_count": 37
+      "hatena_count": 41
     },
     {
       "id": "zenn-6b17e8629a",
