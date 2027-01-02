@@ -42,13 +42,13 @@
       "sub_source": "Zenn",
       "title": "AI駆動開発をリードする6人と振り返る、激動の2026年",
       "url": "https://zenn.dev/isamisushi/articles/597133d71880c6",
-      "score": 126,
+      "score": 127,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Wed, 30 Dec 2026 04:34:18 GMT",
-      "hatena_count": 126
+      "hatena_count": 127
     },
     {
       "id": "zenn-c649c1c17f",
@@ -127,13 +127,13 @@
       "sub_source": "Zenn",
       "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
       "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 32,
+      "score": 34,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 32
+      "hatena_count": 34
     },
     {
       "id": "zenn-08ca3a979a",
@@ -169,13 +169,13 @@
       "sub_source": "Zenn",
       "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
       "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 19,
+      "score": 21,
       "author": "Zenn",
       "tags": [
         "Zenn"
       ],
       "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 19
+      "hatena_count": 21
     },
     {
       "id": "zenn-1fdba436cb",
@@ -250,6 +250,20 @@
       "hatena_count": 3
     },
     {
+      "id": "zenn-2685ed150c",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "Copilot code reviewの課金先が12月30日から組織に変わった、休み明けに確認する設定と予算",
+      "url": "https://zenn.dev/headwaters/articles/copilot-code-review-billing-organization",
+      "score": 3,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Thu, 31 Dec 2026 10:48:00 GMT",
+      "hatena_count": 3
+    },
+    {
       "id": "techracho-e419b86c2c",
       "source": "techracho",
       "title": "Ruby 4.1はRuby史上最もメモリ効率の高いバージョンになる（翻訳）",
@@ -278,20 +292,6 @@
       ],
       "date": "Wed, 02 Dec 2026 08:30:09 +0000",
       "hatena_count": 2
-    },
-    {
-      "id": "zenn-f4a3771ee3",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "詳解 筑波大学学園祭を支えた生配信インフラの全貌",
-      "url": "https://zenn.dev/sohosai/articles/9701b483ebd0e0",
-      "score": 1,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Thu, 31 Dec 2026 08:38:19 GMT",
-      "hatena_count": 1
     }
   ],
   "security_highlights": []
