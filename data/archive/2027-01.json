@@ -192,6 +192,20 @@
       "hatena_count": 18
     },
     {
+      "id": "zenn-71b998a732",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
+      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
+      "score": 13,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
+      "hatena_count": 13
+    },
+    {
       "id": "techracho-1b08ae4a11",
       "source": "techracho",
       "title": "Ruby のインストールとバージョン管理を rbenv から rv に切り替えた（翻訳）",
@@ -222,6 +236,20 @@
       "hatena_count": 5
     },
     {
+      "id": "zenn-b27daf3f85",
+      "source": "sns",
+      "sub_source": "Zenn",
+      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
+      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
+      "score": 4,
+      "author": "Zenn",
+      "tags": [
+        "Zenn"
+      ],
+      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
+      "hatena_count": 4
+    },
+    {
       "id": "zenn-9b0950636c",
       "source": "sns",
       "sub_source": "Zenn",
@@ -234,20 +262,6 @@
       ],
       "date": "Thu, 31 Dec 2026 02:57:49 GMT",
       "hatena_count": 4
-    },
-    {
-      "id": "zenn-71b998a732",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "開発・情報収集・記憶共有まで、T3 CodeとVPSで作る個人用AI環境",
-      "url": "https://zenn.dev/pagoragi/articles/t3-code-vps-ai-workspace",
-      "score": 3,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 01:32:34 GMT",
-      "hatena_count": 3
     },
     {
       "id": "techracho-e419b86c2c",
@@ -263,20 +277,6 @@
       ],
       "date": "Mon, 28 Dec 2026 03:00:54 +0000",
       "hatena_count": 3
-    },
-    {
-      "id": "zenn-b27daf3f85",
-      "source": "sns",
-      "sub_source": "Zenn",
-      "title": "コードベースが唯一の正なら関数型ドメインモデリングを採用したい",
-      "url": "https://zenn.dev/polyco/articles/cd1c9f6991aa7d",
-      "score": 2,
-      "author": "Zenn",
-      "tags": [
-        "Zenn"
-      ],
-      "date": "Fri, 01 Jan 2027 14:43:55 GMT",
-      "hatena_count": 2
     },
     {
       "id": "techracho-35cef3b03b",
